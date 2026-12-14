@@ -80,6 +80,29 @@ button.ghost:hover{border-color:var(--accent);color:var(--accent)}
   padding:8px 11px;margin-top:8px;font-size:.84rem;color:#6a5526}
 mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
 .empty{padding:40px;text-align:center;color:var(--muted)}
+.tgroup{background:var(--panel);border:1px solid var(--line);border-radius:11px;
+  padding:14px 16px 16px;margin-bottom:12px}
+.tgroup h3{margin:0 0 4px;font-size:.82rem;color:var(--muted);font-weight:600;
+  letter-spacing:.5px;text-transform:uppercase}
+.tgroup .hint{color:var(--muted);font-size:.8rem;margin-bottom:10px}
+.cloud{display:flex;flex-wrap:wrap;gap:7px}
+.ctag{display:inline-flex;align-items:center;gap:7px;background:var(--chip);
+  border:1px solid transparent;border-radius:20px;padding:4px 12px;cursor:pointer;
+  font-size:.92rem;transition:.12s}
+.ctag:hover{border-color:var(--accent);background:var(--soft)}
+.ctag .c{background:var(--panel);border-radius:10px;padding:0 7px;font-size:.76rem;
+  color:var(--muted);font-weight:600}
+.ctag.big{font-size:1.02rem;font-weight:600}
+.ctag.dl{background:#e8eef0;color:#2c5667}
+.ctag.trn{background:var(--soft);color:var(--accent);font-weight:600}
+#rd .tlist{margin-top:4px}
+#rd .trow{display:flex;gap:10px;align-items:baseline;padding:9px 12px;
+  border-radius:8px;cursor:pointer;border-bottom:1px solid var(--line)}
+#rd .trow:hover{background:var(--soft)}
+#rd .trow .tt{font-weight:600}
+#rd .trow .au{color:var(--accent);font-size:.88rem}
+#rd .trow .mt{margin-inline-start:auto;color:var(--muted);font-size:.78rem;white-space:nowrap}
+.backlink{display:inline-block;margin-top:14px;color:var(--accent);cursor:pointer;font-size:.9rem}
 #ov{position:fixed;inset:0;background:rgba(20,16,12,.55);z-index:50;display:none;
   align-items:flex-start;justify-content:center;padding:26px 14px;overflow:auto}
 #ov.on{display:flex}
@@ -114,6 +137,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 50px;color:var(--muted);fon
     <button class="tab" data-m="idx">پێڕست · Index <span class="b" id="cIdx"></span></button>
     <button class="tab" data-m="art">دەقی وتار · Article text <span class="b" id="cArt"></span></button>
     <button class="tab" data-m="bio">ژیاننامە · Biographies <span class="b" id="cBio"></span></button>
+    <button class="tab" data-m="topic">بابەتەکان · Topics</button>
   </div>
   <div class="stats" id="stats" hidden></div>
   <div class="bar">
@@ -131,7 +155,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 50px;color:var(--muted);fon
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-14f.</b> Each article here was read in full and tagged by hand:
+  <p><b>build 2026-12-14g.</b> Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
   <p>Article text is a <b>normalised reading edition</b> — modern Kurdish orthography,
@@ -160,6 +184,7 @@ fetch('corpus.json').then(r=>r.json()).then(d=>{
   D.articles.forEach(a=>{a._s=norm([a.title,a.author,a.text,(a.form||[]).join(' '),
     (a.subj||[]).join(' '),a.dial,a.note,a.year,a.month].join(' '));});
   D.bios.forEach(b=>{b._s=norm(b.author_key+' '+b.real_name+' '+b.text);});
+  buildTags();
   $('nA').textContent=D.articles.length;
   $('nI').textContent=D.issues.length;
   run();
@@ -174,6 +199,34 @@ $('clear').onclick=()=>{Q='';$('q').value='';run();};
 $('expand').onclick=()=>{const o=document.querySelectorAll('#list details');
   const anyClosed=[...o].some(d=>!d.open); o.forEach(d=>d.open=anyClosed);};
 
+const KINDS=[
+  {k:'form', label:'جۆری نووسین · Genre', hint:'چ جۆرە نووسینێکە'},
+  {k:'subj', label:'بابەت · Subject',     hint:'لە سەر چی قسە دەکات'},
+  {k:'dial', label:'زمان · Language variety', hint:'بە چ شێوەزارێکی کوردی نووسراوە'},
+  {k:'tr',   label:'وەرگێڕان · Translation', hint:'ئایا وەرگێڕدراوە و بە چ ئاستێکی دڵنیایی'},
+];
+let TAGS=[];           // [{kind,value,ids:[]}]
+function buildTags(){
+  const map={};
+  D.articles.forEach(a=>{
+    KINDS.forEach(k=>{
+      const v=a[k.k]; if(!v) return;
+      (Array.isArray(v)?v:[v]).forEach(val=>{
+        if(!val||(k.k==='tr'&&val==='نا')) return;
+        const key=k.k+'\u0000'+val;
+        (map[key]=map[key]||{kind:k.k,value:val,ids:[]}).ids.push(a.id);
+      });
+    });
+  });
+  TAGS=Object.values(map).sort((x,y)=>y.ids.length-x.ids.length);
+}
+function tagId(kind,value){
+  for(let i=0;i<TAGS.length;i++) if(TAGS[i].kind===kind&&TAGS[i].value===value) return i;
+  return -1;}
+function tagChip(kind,value,cls){
+  const i=tagId(kind,value); if(i<0) return '';
+  return `<span class="tag ${cls||''}" onclick="event.stopPropagation();openTag(${i})">${esc(value)}</span>`;}
+
 function matches(a){const t=norm(Q).split(/\s+/).filter(Boolean);
   return !t.length||t.every(x=>a._s.includes(x));}
 
@@ -185,6 +238,7 @@ function run(){
   stats(arts,bios);
   $('expand').style.display=MODE==='browse'?'':'none';
   if(MODE==='browse') return browse(arts);
+  if(MODE==='topic')  return paintTopics();
   if(MODE==='bio')    return paintBios(bios);
   return paintArts(arts, MODE==='art');
 }
@@ -251,10 +305,12 @@ function paintArts(arts, withText){
       <div class="meta">ساڵی ${a.vol}، ژمارە ${a.issue}، ${a.month} ${a.year}${a.pages?'، ل'+a.pages:''}
         · ${a.text.length.toLocaleString()} پیت${a.parent?' · لە «'+esc(a.parent)+'»':''}</div>
       <div class="tags">
-        ${a.tr&&a.tr!=='نا'?`<span class="tag ${a.tr==='بەڵێ'||a.tr.indexOf('بەڵێ')===0?'tr':'tr2'}">وەرگێڕان: ${esc(a.tr)}</span>`:''}
-        ${(a.form||[]).map(f=>`<span class="tag" onclick="setQ('${f}')">${f}</span>`).join('')}
-        ${(a.subj||[]).map(f=>`<span class="tag" onclick="setQ('${f}')">${f}</span>`).join('')}
-        ${a.dial?`<span class="tag dl" onclick="setQ('${a.dial}')">${a.dial}</span>`:''}
+        ${a.tr&&a.tr!=='نا'?(()=>{const i=tagId('tr',a.tr);
+            const c=(a.tr.indexOf('بەڵێ')===0)?'tr':'tr2';
+            return i<0?'':`<span class="tag ${c}" onclick="event.stopPropagation();openTag(${i})">وەرگێڕان: ${esc(a.tr)}</span>`;})():''}
+        ${(a.form||[]).map(f=>tagChip('form',f)).join('')}
+        ${(a.subj||[]).map(f=>tagChip('subj',f)).join('')}
+        ${a.dial?tagChip('dial',a.dial,'dl'):''}
       </div>
       ${a.note?`<div class="note">${hl(a.note)}</div>`:''}
       ${snip?`<div class="meta" style="margin-top:8px">${hl(snip)}</div>`:''}
@@ -280,14 +336,54 @@ function paintBios(bios){
     </div>`:'');
 }
 
+function paintTopics(){
+  const L=$('list');
+  const nq=norm(Q);
+  let shown=0, html='';
+  KINDS.forEach(k=>{
+    let rows=TAGS.filter(t=>t.kind===k.k);
+    if(nq) rows=rows.filter(t=>norm(t.value).includes(nq));
+    if(!rows.length) return;
+    shown+=rows.length;
+    const cls = k.k==='dial'?'dl' : k.k==='tr'?'trn' : '';
+    html+=`<div class="tgroup"><h3>${k.label}</h3><div class="hint">${k.hint} · ${rows.length} بابەت</div>
+      <div class="cloud">`+rows.map(t=>{
+        const i=TAGS.indexOf(t);
+        const big=t.ids.length>=5?' big':'';
+        return `<span class="ctag ${cls}${big}" onclick="openTag(${i})">${esc(t.value)}
+          <span class="c">${t.ids.length}</span></span>`;}).join('')+`</div></div>`;
+  });
+  L.innerHTML=html||'<div class="empty">هیچ بابەتێک نەدۆزرایەوە</div>';
+  $('n').textContent=shown; $('nlab').textContent='تاگ';
+}
+
+function openTag(i){
+  const t=TAGS[i]; if(!t) return;
+  const kind=KINDS.find(k=>k.k===t.kind);
+  const items=t.ids.map(id=>D.articles.find(a=>a.id===id)).filter(Boolean);
+  $('rdT').textContent=t.value;
+  $('rdA').textContent=kind?kind.label:'';
+  $('rdS').innerHTML=`<b>${items.length}</b> بابەت لەم کۆرپوسەدا`;
+  $('rdB').innerHTML='<div class="tlist">'+items.map(a=>
+    `<div class="trow" onclick="openRd(${a.id})">
+       <span><span class="tt">${esc(a.title)}</span>
+       ${a.author_key?` <span class="au">— ${esc(a.author_key)}</span>`:''}</span>
+       <span class="mt">ساڵی ${a.vol}، ژ${a.issue}${a.pages?'، ل'+a.pages:''}</span>
+     </div>`).join('')+'</div>';
+  $('ov').classList.add('on');document.body.style.overflow='hidden';
+}
+
 function setQ(t){Q=t;$('q').value=t;run();window.scrollTo(0,0);}
 function openRd(id){const a=D.articles.find(x=>x.id===id);if(!a)return;
   $('rdT').textContent=a.title;
   $('rdA').textContent=a.author||'';
+  const chips=(a.form||[]).map(f=>tagChip('form',f)).join('')
+            + (a.subj||[]).map(f=>tagChip('subj',f)).join('')
+            + (a.dial?tagChip('dial',a.dial,'dl'):'')
+            + (a.tr&&a.tr!=='نا'?tagChip('tr',a.tr,'tr2'):'');
   $('rdS').innerHTML='گەلاوێژ، ساڵی '+a.vol+'، ژمارە '+a.issue+'، '+a.month+' '+a.year+
     (a.pages?'، ل'+a.pages:'')+(a.parent?' — لە «'+esc(a.parent)+'»':'')+
-    '<br><span style="font-size:.9em">'+(a.form||[]).concat(a.subj||[]).join(' · ')+
-    (a.dial?' · '+a.dial:'')+(a.tr&&a.tr!=='نا'?' · وەرگێڕان: '+esc(a.tr):'')+'</span>'+
+    '<div class="tags" style="margin-top:8px">'+chips+'</div>'+
     (a.note?'<div style="margin-top:8px;color:#6a5526">'+esc(a.note)+'</div>':'');
   $('rdB').innerHTML=hl(a.text);
   $('ov').classList.add('on');document.body.style.overflow='hidden';}
