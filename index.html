@@ -126,6 +126,9 @@ mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
   background:#fcfbf9;border-bottom:1px solid var(--line)}
 #rd .works{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
 #rd .works h4{margin:0 0 6px;font-size:.78rem;letter-spacing:.4px;text-transform:uppercase;color:var(--muted)}
+.t11{background:#fcf6e8;border:1px solid #e8dcc0;border-radius:9px;
+  padding:9px 13px;margin:0 0 13px;font-size:.9rem;color:#6a5526}
+.t11 b{color:#8a6d1f}
 .badge-res{background:#e3f0ea;color:#2f6b52;border-radius:20px;padding:1px 10px;
   font-size:.74rem;font-weight:600}
 .backlink{display:inline-block;margin-top:14px;color:var(--accent);cursor:pointer;font-size:.9rem}
@@ -181,7 +184,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 50px;color:var(--muted);fon
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-14i.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-14k.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -397,6 +400,58 @@ function openAuthor(key){
 }
 
 function setQ(t){Q=t;$('q').value=t;run();window.scrollTo(0,0);}
+function paintTopics(){
+  const L=$('list');
+  const nq=norm(Q);
+  let shown=0, html='';
+  KINDS.forEach(k=>{
+    let rows=TAGS.filter(t=>t.kind===k.k);
+    if(nq) rows=rows.filter(t=>norm(t.value).includes(nq));
+    if(!rows.length) return;
+    shown+=rows.length;
+    const cls = k.k==='dial'?'dl' : k.k==='tr'?'trn' : '';
+    html+=`<div class="tgroup"><h3>${k.label}</h3><div class="hint">${k.hint} · ${rows.length} بابەت</div>
+      <div class="cloud">`+rows.map(t=>{
+        const i=TAGS.indexOf(t);
+        const big=t.ids.length>=5?' big':'';
+        return `<span class="ctag ${cls}${big}" onclick="openTag(${i})">${esc(t.value)}
+          <span class="c">${t.ids.length}</span></span>`;}).join('')+`</div></div>`;
+  });
+  L.innerHTML=html||'<div class="empty">هیچ بابەتێک نەدۆزرایەوە</div>';
+  $('n').textContent=shown; $('nlab').textContent='تاگ';
+}
+function resBlock(r){
+  if(!r) return '';
+  let h='<div class="res"><h4>لێکۆڵینەوەی پشتڕاستکردنەوە · Verification</h4>';
+  h+='<div><b>'+esc(r.status)+'</b>'+(r.checked?' — '+esc(r.checked):'')+'</div>';
+  if(r.ok&&r.ok.length) h+='<ul>'+r.ok.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
+  if(r.wrong&&r.wrong.length)
+    h+='<div class="bad" style="margin-top:7px"><b>هەڵە یان ناکۆکی:</b><ul>'
+      +r.wrong.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>';
+  if(r.route) h+='<div style="margin-top:7px"><b>ڕێڕەوی وەرگێڕان:</b> '+esc(r.route)+'</div>';
+  if(r.src&&r.src!=='—') h+='<div class="src">سەرچاوە: '+esc(r.src)+'</div>';
+  return h+'</div>';
+}
+function openTag(i){
+  const t=TAGS[i]; if(!t) return;
+  const kind=KINDS.find(k=>k.k===t.kind);
+  const items=t.ids.map(id=>D.articles.find(a=>a.id===id)).filter(Boolean);
+  $('rdT').textContent=t.value;
+  $('rdA').textContent=kind?kind.label:'';
+  $('rdS').innerHTML=`<b>${items.length}</b> بابەت لەم کۆرپوسەدا`;
+  $('rdB').innerHTML='<div class="tlist">'+items.map(a=>
+    `<div class="trow" onclick="openRd(${a.id})">
+       <span><span class="tt">${esc(a.title)}</span>
+       ${a.author_key?` <span class="au">— ${esc(a.author_key)}</span>`:''}</span>
+       <span class="mt">ساڵی ${a.vol}، ژ${a.issue}${a.pages?'، ل'+a.pages:''}</span>
+     </div>`).join('')+'</div>';
+  $('ov').classList.add('on');document.body.style.overflow='hidden';
+}
+function t11Block(a){
+  if(!a.t11) return '';
+  if(a.t11.replace(/\s+/g,'')===a.title.replace(/\s+/g,'')) return '';
+  return '<div class="t11"><b>ناونیشان لە پێڕستی بەرگی ١١دا:</b> '+esc(a.t11)+'</div>';
+}
 function openRd(id){const a=D.articles.find(x=>x.id===id);if(!a)return;
   $('rdT').textContent=a.title;
   $('rdA').textContent=a.author||'';
@@ -409,7 +464,7 @@ function openRd(id){const a=D.articles.find(x=>x.id===id);if(!a)return;
     '<div class="tags" style="margin-top:8px">'+chips+'</div>'+
     (a.note?'<div style="margin-top:8px;color:#6a5526">'+esc(a.note)+'</div>':'')+
     (a.research?resBlock(a.research):'');
-  $('rdB').innerHTML=hl(a.text);
+  $('rdB').innerHTML=t11Block(a)+hl(a.text);
   $('ov').classList.add('on');document.body.style.overflow='hidden';}
 function closeRd(){$('ov').classList.remove('on');document.body.style.overflow='';}
 $('ov').onclick=e=>{if(e.target.id==='ov')closeRd();};
