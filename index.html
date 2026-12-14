@@ -163,8 +163,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 50px;color:var(--muted);fon
 <main>
   <div class="tabs">
     <button class="tab on" data-m="browse">بەرگ و ژمارە · Browse</button>
-    <button class="tab" data-m="idx">پێڕست · Index <span class="b" id="cIdx"></span></button>
-    <button class="tab" data-m="art">دەقی وتار · Article text <span class="b" id="cArt"></span></button>
+    <button class="tab" data-m="art">وتارەکان · Articles <span class="b" id="cArt"></span></button>
     <button class="tab" data-m="bio">ژیاننامە · Biographies <span class="b" id="cBio"></span></button>
     <button class="tab" data-m="topic">بابەتەکان · Topics</button>
   </div>
@@ -184,7 +183,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 50px;color:var(--muted);fon
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-14k.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-14l.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -262,7 +261,6 @@ function matches(a){const t=norm(Q).split(/\s+/).filter(Boolean);
 
 function run(){
   const arts=D.articles.filter(matches), bios=D.bios.filter(matches);
-  $('cIdx').textContent=Q?'('+arts.length+')':'';
   $('cArt').textContent=Q?'('+arts.length+')':'';
   $('cBio').textContent=Q?'('+bios.length+')':'';
   stats(arts,bios);
@@ -270,7 +268,7 @@ function run(){
   if(MODE==='browse') return browse(arts);
   if(MODE==='topic')  return paintTopics();
   if(MODE==='bio')    return paintBios();
-  return paintArts(arts, MODE==='art');
+  return paintArts(arts, true);
 }
 
 function stats(arts,bios){
