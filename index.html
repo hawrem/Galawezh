@@ -156,7 +156,20 @@ let DATA=[], BIOS=[], ARTS=[], AMAP={}, view=[], shown=0, PAGE=60, MODE='idx';
 const LABEL={'کۆمەڵایەتی، پەروەردە، ئایین، وەرزش':'کۆمەڵایەتی و پەروەردە'};
 const S={q:'',tags:new Set(),years:new Set(),vol:'',iss:''};
 const $=id=>document.getElementById(id);
-const norm=s=>(s||'').replace(/[\u064B-\u0652]/g,'').replace(/ي/g,'ی').replace(/ك/g,'ک');
+// Fold Kurdish spelling variants so search is forgiving.
+// Covers: heh+ZWNJ vs ە, Arabic vs Kurdish yeh/kaf, and the ڕ/ڵ/ێ/ۆ hooks,
+// which are not always attached to the right letter in the decoded source.
+const norm=s=>(s||'')
+  .replace(/[ً-ْـ]/g,'')        // harakat + tatweel
+  .replace(/[‌‍‎‏]/g,'')   // ZWNJ / ZWJ / marks
+  .replace(/[ەهہھة]/g,'ه')  // ە ه ہ ھ ة -> ه
+  .replace(/[يىیێے]/g,'ی')  // ي ى ی ێ ے -> ی
+  .replace(/[كک]/g,'ک')          // ك ک -> ک
+  .replace(/[ڕرڑ]/g,'ر')    // ڕ ر ڑ -> ر
+  .replace(/[ڵل]/g,'ل')          // ڵ ل -> ل
+  .replace(/[ۆوۇؤ]/g,'و') // ۆ و ۇ ؤ -> و
+  .replace(/[أإآٱ]/g,'ا')  // أ إ آ ٱ -> ا
+  .replace(/\s+/g,' ');
 
 fetch('data.json').then(r=>r.json()).then(d=>{
   DATA=d;
