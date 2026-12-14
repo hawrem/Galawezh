@@ -102,6 +102,17 @@ mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
 #rd .trow .tt{font-weight:600}
 #rd .trow .au{color:var(--accent);font-size:.88rem}
 #rd .trow .mt{margin-inline-start:auto;color:var(--muted);font-size:.78rem;white-space:nowrap}
+.res{border:1px solid #cfe0d8;background:#f4faf7;border-radius:9px;
+  padding:11px 13px;margin-top:10px;font-size:.86rem}
+.res h4{margin:0 0 6px;font-size:.78rem;letter-spacing:.4px;text-transform:uppercase;
+  color:#2f6b52}
+.res ul{margin:4px 0 0;padding-inline-start:20px}
+.res li{margin-bottom:3px}
+.res .bad{color:#9b2c1c}
+.res .bad li{margin-bottom:4px}
+.res .src{color:var(--muted);font-size:.78rem;margin-top:7px}
+.badge-res{background:#e3f0ea;color:#2f6b52;border-radius:20px;padding:1px 10px;
+  font-size:.74rem;font-weight:600}
 .backlink{display:inline-block;margin-top:14px;color:var(--accent);cursor:pointer;font-size:.9rem}
 #ov{position:fixed;inset:0;background:rgba(20,16,12,.55);z-index:50;display:none;
   align-items:flex-start;justify-content:center;padding:26px 14px;overflow:auto}
@@ -155,7 +166,8 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 50px;color:var(--muted);fon
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-14g.</b> Each article here was read in full and tagged by hand:
+  <p><b>build 2026-12-14h.</b> Articles marked ✓ have been checked against outside
+  sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
   <p>Article text is a <b>normalised reading edition</b> — modern Kurdish orthography,
@@ -280,7 +292,8 @@ function browse(arts){
           <span class="no">${a.parent?'•':(a.num||'·')}</span>
           <span><span class="tt">${hl(a.title)}</span>
           ${a.author?` <span class="au">— ${hl(a.author_key||a.author)}</span>`:''}
-          ${a.tr&&a.tr!=='نا'?' <span class="tag tr" style="font-size:.7rem">و</span>':''}</span>
+          ${a.tr&&a.tr!=='نا'?' <span class="tag tr" style="font-size:.7rem">و</span>':''}
+          ${a.research?' <span class="badge-res">✓</span>':''}</span>
           <span class="pg">${a.pages?'ل'+a.pages:''}</span></div>`;
       });
       html+='</div></details>';
@@ -313,6 +326,7 @@ function paintArts(arts, withText){
         ${a.dial?tagChip('dial',a.dial,'dl'):''}
       </div>
       ${a.note?`<div class="note">${hl(a.note)}</div>`:''}
+      ${a.research?resBlock(a.research):''}
       ${snip?`<div class="meta" style="margin-top:8px">${hl(snip)}</div>`:''}
     </div>`;}).join('');
 }
@@ -320,18 +334,19 @@ function paintArts(arts, withText){
 function paintBios(bios){
   const L=$('list');
   $('n').textContent=bios.length; $('nlab').textContent='ژیاننامە';
-  const have=new Set(D.bios.map(b=>b.author_key));
-  const missing=[...new Set(D.articles.map(a=>a.author_key).filter(x=>x&&!have.has(x)))];
+  const missing=D.missing_bios||[];
   L.innerHTML=(bios.length?bios.map(b=>{
     const n=D.articles.filter(a=>a.author_key===b.author_key).length;
     return `<div class="item"><div class="ttl">${hl(b.author_key)}
       ${b.real_name&&b.real_name!==b.author_key?`<span style="color:var(--muted);font-weight:400;font-size:.9rem"> — ${esc(b.real_name)}</span>`:''}</div>
-      <div class="meta">${n} بابەت لەم کۆرپوسەدا · ژیاننامە لە بەرگی ١١، ل${b.page}</div>
+      <div class="meta">${n} بابەت لەم کۆرپوسەدا · ژیاننامە لە ${esc(b.page)}
+        ${b.names&&b.names.length>1?' · ناوەکانی: '+esc(b.names.join('، ')):''}</div>
+      ${b.note?`<div class="note">${esc(b.note)}</div>`:''}
       <div style="margin-top:8px;white-space:pre-wrap">${hl(b.text)}</div></div>`;
   }).join(''):'<div class="empty">هیچ ئەنجامێک نەدۆزرایەوە</div>')
   + (missing.length&&!Q?`<div class="item" style="background:#fffbf0;border-color:#efe2c4">
       <div class="ttl" style="cursor:default">بێ ژیاننامە لە بەرگی ١١دا</div>
-      <div class="meta">ئەم نووسەرانە لە ژیاننامەکانی بەرگی ١١دا نەدۆزرانەوە:</div>
+      <div class="meta">ئەم ${missing.length} نووسەرە لە ژیاننامەکانی بەرگی ١١دا نەدۆزرانەوە:</div>
       <div class="tags" style="margin-top:8px">${missing.map(m=>`<span class="tag">${esc(m)}</span>`).join('')}</div>
     </div>`:'');
 }
@@ -373,6 +388,19 @@ function openTag(i){
   $('ov').classList.add('on');document.body.style.overflow='hidden';
 }
 
+function resBlock(r){
+  if(!r) return '';
+  let h='<div class="res"><h4>لێکۆڵینەوەی پشتڕاستکردنەوە · Verification</h4>';
+  h+='<div><b>'+esc(r.status)+'</b>'+(r.checked?' — '+esc(r.checked):'')+'</div>';
+  if(r.ok&&r.ok.length) h+='<ul>'+r.ok.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
+  if(r.wrong&&r.wrong.length)
+    h+='<div class="bad" style="margin-top:7px"><b>هەڵە یان ناکۆکی:</b><ul>'
+      +r.wrong.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>';
+  if(r.route) h+='<div style="margin-top:7px"><b>ڕێڕەوی وەرگێڕان:</b> '+esc(r.route)+'</div>';
+  if(r.src&&r.src!=='—') h+='<div class="src">سەرچاوە: '+esc(r.src)+'</div>';
+  return h+'</div>';
+}
+
 function setQ(t){Q=t;$('q').value=t;run();window.scrollTo(0,0);}
 function openRd(id){const a=D.articles.find(x=>x.id===id);if(!a)return;
   $('rdT').textContent=a.title;
@@ -384,7 +412,8 @@ function openRd(id){const a=D.articles.find(x=>x.id===id);if(!a)return;
   $('rdS').innerHTML='گەلاوێژ، ساڵی '+a.vol+'، ژمارە '+a.issue+'، '+a.month+' '+a.year+
     (a.pages?'، ل'+a.pages:'')+(a.parent?' — لە «'+esc(a.parent)+'»':'')+
     '<div class="tags" style="margin-top:8px">'+chips+'</div>'+
-    (a.note?'<div style="margin-top:8px;color:#6a5526">'+esc(a.note)+'</div>':'');
+    (a.note?'<div style="margin-top:8px;color:#6a5526">'+esc(a.note)+'</div>':'')+
+    (a.research?resBlock(a.research):'');
   $('rdB').innerHTML=hl(a.text);
   $('ov').classList.add('on');document.body.style.overflow='hidden';}
 function closeRd(){$('ov').classList.remove('on');document.body.style.overflow='';}
