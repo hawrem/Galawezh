@@ -1,27 +1,5 @@
 # Gelawêj Index (پێڕستی گۆڤاری گەلاوێژ)
 
-A static, searchable index to the Kurdish journal *Gelawêj* (Baghdad, 1939–1949).
-1,703 entries, 395 contributors. No build step, no server, no dependencies.
-
-## Deploy to GitHub Pages
-
-1. Create a repo, e.g. `gelawej-index`.
-2. Put `index.html` and `data.json` in the repo root. Commit and push.
-3. Repo → **Settings** → **Pages** → Source: *Deploy from a branch*,
-   Branch: `main`, folder: `/ (root)`. Save.
-4. It appears at `https://<your-username>.github.io/gelawej-index/` within a minute or two.
-
-To host it at `hawrem.github.io` instead, push the two files to the root of the
-`hawrem.github.io` repo.
-
-Both files must sit in the same folder — the page fetches `data.json` at runtime,
-so opening `index.html` straight off your hard drive will show an empty list in
-some browsers. Test locally with:
-
-    python -m http.server 8000
-
-then open `http://localhost:8000`.
-
 ## Where the data comes from
 
 The contents index of *Gelawêj* vol. 11 (Zheen Centre reprint, 2016), decoded
