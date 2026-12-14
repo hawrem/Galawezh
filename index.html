@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>پێڕستی گۆڤاری گەلاوێژ ١٩٣٩–١٩٤٩ | Gelawêj Index</title>
+<style>
+:root{
+  --bg:#faf8f4; --panel:#fff; --ink:#1d1a16; --muted:#6b6459;
+  --line:#e3ddd2; --accent:#8c2f23; --accent-soft:#f3e7e4; --chip:#efeae1;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Naskh Arabic","Scheherazade New","Segoe UI",Tahoma,sans-serif;
+  font-size:16px;line-height:1.75}
+header{background:var(--panel);border-bottom:1px solid var(--line);padding:18px 20px}
+.wrap{max-width:1180px;margin:0 auto}
+h1{margin:0;font-size:1.45rem;letter-spacing:.2px}
+.sub{color:var(--muted);font-size:.86rem;margin-top:4px}
+.sub b{color:var(--accent)}
+main{max-width:1180px;margin:0 auto;padding:18px 20px 60px;
+  display:grid;grid-template-columns:260px 1fr;gap:22px}
+@media(max-width:860px){main{grid-template-columns:1fr}}
+aside{position:sticky;top:14px;align-self:start;max-height:92vh;overflow:auto}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:14px}
+.card h3{margin:0 0 9px;font-size:.82rem;color:var(--muted);font-weight:600;
+  letter-spacing:.6px;text-transform:uppercase}
+#q{width:100%;padding:11px 13px;font-size:1.05rem;border:1px solid var(--line);
+  border-radius:9px;background:var(--panel);font-family:inherit}
+#q:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+.opt{display:flex;align-items:center;gap:7px;padding:2px 0;font-size:.92rem;cursor:pointer}
+.opt input{accent-color:var(--accent);cursor:pointer}
+.opt .ct{margin-inline-start:auto;color:var(--muted);font-size:.78rem;
+  background:var(--chip);border-radius:9px;padding:0 7px}
+select{width:100%;padding:8px;border:1px solid var(--line);border-radius:7px;
+  background:var(--panel);font-family:inherit;font-size:.92rem}
+.bar{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.count{font-size:.9rem;color:var(--muted)}
+.count b{color:var(--ink);font-size:1.05rem}
+button.clear{margin-inline-start:auto;background:none;border:1px solid var(--line);
+  border-radius:7px;padding:5px 11px;cursor:pointer;color:var(--muted);font-family:inherit}
+button.clear:hover{border-color:var(--accent);color:var(--accent)}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  padding:13px 15px;margin-bottom:9px}
+.item .ttl{font-size:1.06rem;font-weight:600}
+.item .au{color:var(--accent);font-size:.92rem;margin-top:2px;cursor:pointer}
+.item .au:hover{text-decoration:underline}
+.meta{color:var(--muted);font-size:.85rem;margin-top:6px;direction:rtl}
+.tags{margin-top:7px;display:flex;flex-wrap:wrap;gap:5px}
+.tag{background:var(--chip);border-radius:20px;padding:1px 10px;font-size:.76rem;cursor:pointer}
+.tag.tr{background:var(--accent-soft);color:var(--accent);font-weight:600}
+mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
+.more{display:block;width:100%;padding:11px;margin-top:10px;background:var(--panel);
+  border:1px solid var(--line);border-radius:9px;cursor:pointer;font-family:inherit;font-size:.95rem}
+.empty{padding:40px 10px;text-align:center;color:var(--muted)}
+footer{max-width:1180px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:.8rem;line-height:1.7}
+footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>پێڕستی گۆڤاری گەلاوێژ</h1>
+  <div class="sub">١٩٣٩–١٩٤٩ · بەغداد &nbsp;|&nbsp; A searchable index to <b>Gelawêj</b>, 1939–1949 —
+    <span id="nrec">…</span> entries, <span id="nau">…</span> contributors</div>
+</div></header>
+
+<main>
+<aside>
+  <div class="card">
+    <h3>گەڕان / Search</h3>
+    <input id="q" type="search" placeholder="ناونیشان، نووسەر، ساڵ…" autocomplete="off">
+  </div>
+  <div class="card">
+    <h3>بابەت / Topic</h3>
+    <div id="ftags"></div>
+  </div>
+  <div class="card">
+    <h3>ساڵ / Year</h3>
+    <div id="fyears"></div>
+  </div>
+  <div class="card">
+    <h3>بەرگ و ژمارە / Volume &amp; issue</h3>
+    <select id="fvol"><option value="">هەموو بەرگەکان — all volumes</option></select>
+    <div style="height:8px"></div>
+    <select id="fiss"><option value="">هەموو ژمارەکان — all issues</option></select>
+  </div>
+</aside>
+
+<section>
+  <div class="bar">
+    <div class="count"><b id="n">0</b> <span>ئەنجام / results</span></div>
+    <button class="clear" id="clear">پاککردنەوە / Clear all</button>
+  </div>
+  <div id="list"></div>
+  <button class="more" id="more" hidden>زیاتر پیشان بدە / Show more</button>
+</section>
+</main>
+
+<footer>
+  <p><b>Source.</b> Built from the contents index of <i>Gelawêj</i> vol. 11 (Zheen Centre reprint, 2016),
+  decoded from the volume's own digital text layer. Topic labels are the 2016 editors' own categories,
+  not added here. Each entry notes the index page it came from.</p>
+  <p><b>Known gaps.</b> Roughly half the entries carry a topic label, because the editors' subject index
+  does not cover every item and some titles differ between the two indexes. Poetry is badly
+  under-labelled for that reason — use the search box rather than the شیعر filter for verse.
+  This indexes <i>what was published</i>; it is not the text of the articles.</p>
+</footer>
+
+<script>
+let DATA=[], view=[], shown=0, PAGE=60;
+const S={q:'',tags:new Set(),years:new Set(),vol:'',iss:''};
+const $=id=>document.getElementById(id);
+const norm=s=>(s||'').replace(/[\u064B-\u0652]/g,'').replace(/ي/g,'ی').replace(/ك/g,'ک');
+
+fetch('data.json').then(r=>r.json()).then(d=>{
+  DATA=d;
+  DATA.forEach(r=>{r._s=norm([r.t,r.a,(r.o||[]).join(' '),(r.tg||[]).join(' '),
+                              (r.y||[]).join(' '),r.m].join(' ')).toLowerCase();});
+  $('nrec').textContent=DATA.length.toLocaleString();
+  $('nau').textContent=new Set(DATA.map(r=>r.a).filter(Boolean)).size;
+  buildFacets(); run();
+});
+
+function count(fn){const m={};DATA.forEach(r=>fn(r).forEach(v=>{if(v)m[v]=(m[v]||0)+1}));return m;}
+
+function buildFacets(){
+  const tg=count(r=>r.tg||[]);
+  $('ftags').innerHTML=Object.entries(tg).sort((a,b)=>b[1]-a[1]).map(([k,v])=>
+    `<label class="opt"><input type="checkbox" data-t="${k}"><span>${k}</span><span class="ct">${v}</span></label>`).join('');
+  $('ftags').onchange=e=>{const t=e.target.dataset.t;
+    e.target.checked?S.tags.add(t):S.tags.delete(t);run();};
+
+  const yr=count(r=>r.y||[]);
+  $('fyears').innerHTML=Object.keys(yr).sort().filter(y=>y>='1939'&&y<='1949').map(y=>
+    `<label class="opt"><input type="checkbox" data-y="${y}"><span>${y}</span><span class="ct">${yr[y]}</span></label>`).join('');
+  $('fyears').onchange=e=>{const y=e.target.dataset.y;
+    e.target.checked?S.years.add(y):S.years.delete(y);run();};
+
+  const vs=[...new Set(DATA.flatMap(r=>r.v||[]))].sort((a,b)=>a-b);
+  vs.forEach(v=>$('fvol').insertAdjacentHTML('beforeend',`<option value="${v}">ساڵی ${v}</option>`));
+  const is=[...new Set(DATA.flatMap(r=>r.n||[]))].filter(x=>/^\d+$/.test(x)).sort((a,b)=>a-b);
+  is.forEach(i=>$('fiss').insertAdjacentHTML('beforeend',`<option value="${i}">ژمارە ${i}</option>`));
+  $('fvol').onchange=e=>{S.vol=e.target.value;run();};
+  $('fiss').onchange=e=>{S.iss=e.target.value;run();};
+}
+
+$('q').oninput=e=>{S.q=norm(e.target.value).toLowerCase().trim();run();};
+$('more').onclick=()=>{shown+=PAGE;paint(true);};
+$('clear').onclick=()=>{S.q='';S.tags.clear();S.years.clear();S.vol='';S.iss='';
+  $('q').value='';$('fvol').value='';$('fiss').value='';
+  document.querySelectorAll('aside input[type=checkbox]').forEach(c=>c.checked=false);run();};
+
+function run(){
+  const terms=S.q?S.q.split(/\s+/):[];
+  view=DATA.filter(r=>{
+    if(terms.length&&!terms.every(t=>r._s.includes(t)))return false;
+    if(S.tags.size&&![...S.tags].every(t=>(r.tg||[]).includes(t)))return false;
+    if(S.years.size&&!(r.y||[]).some(y=>S.years.has(y)))return false;
+    if(S.vol&&!(r.v||[]).includes(S.vol))return false;
+    if(S.iss&&!(r.n||[]).includes(S.iss))return false;
+    return true;
+  });
+  shown=PAGE;paint(false);
+}
+
+function hl(s){if(!S.q)return esc(s);let o=esc(s);
+  S.q.split(/\s+/).filter(Boolean).forEach(t=>{
+    o=o.replace(new RegExp('('+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi'),'<mark>$1</mark>');});
+  return o;}
+function esc(s){return (s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
+
+function paint(append){
+  const L=$('list');
+  if(!append)L.innerHTML='';
+  const slice=view.slice(append?shown-PAGE:0,shown);
+  if(!view.length){L.innerHTML='<div class="empty">هیچ ئەنجامێک نەدۆزرایەوە — no results</div>';}
+  else L.insertAdjacentHTML('beforeend',slice.map(r=>{
+    const refs=(r.r||[]).map(x=>{
+      const bits=[];
+      if(x.n)bits.push('ژمارە '+x.n);
+      if(x.v)bits.push('ساڵی '+x.v);
+      if(x.m)bits.push(esc(x.m));
+      if(x.y)bits.push(x.y);
+      if(x.p)bits.push('ل'+x.p);
+      return bits.join('، ');}).join(' ؛ ');
+    const others=(r.o||[]).filter(Boolean).join('، ');
+    return `<div class="item">
+      <div class="ttl">${hl(r.t)||'<span style="color:#999">[بێ ناونیشان]</span>'}</div>
+      ${r.a?`<div class="au" onclick="byAuthor('${r.a.replace(/'/g,"\\'")}')">${hl(r.a)}</div>`:''}
+      ${others?`<div class="meta">${hl(others)}</div>`:''}
+      <div class="meta">${refs}</div>
+      <div class="tags">
+        ${r.tr?'<span class="tag tr">وەرگێڕان · translation</span>':''}
+        ${(r.tg||[]).filter(t=>t!=='وەرگێڕان').map(t=>`<span class="tag" onclick="byTag('${t.replace(/'/g,"\\'")}')">${t}</span>`).join('')}
+        <span class="tag" style="opacity:.55">پێڕست ل${r.sp}</span>
+      </div></div>`;}).join(''));
+  $('n').textContent=view.length.toLocaleString();
+  $('more').hidden=view.length<=shown;
+}
+function byAuthor(a){S.q=norm(a).toLowerCase();$('q').value=a;run();window.scrollTo(0,0);}
+function byTag(t){S.tags.clear();S.tags.add(t);
+  document.querySelectorAll('#ftags input').forEach(c=>c.checked=c.dataset.t===t);run();window.scrollTo(0,0);}
+</script>
+</body></html>
