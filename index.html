@@ -28,9 +28,10 @@ aside{position:sticky;top:14px;align-self:start;max-height:92vh;overflow:auto}
 #q{width:100%;padding:11px 13px;font-size:1.05rem;border:1px solid var(--line);
   border-radius:9px;background:var(--panel);font-family:inherit}
 #q:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
-.opt{display:flex;align-items:center;gap:7px;padding:2px 0;font-size:.92rem;cursor:pointer}
+.opt{display:flex;align-items:center;gap:7px;padding:3px 0;font-size:.9rem;cursor:pointer;line-height:1.35}
+.opt .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .opt input{accent-color:var(--accent);cursor:pointer}
-.opt .ct{margin-inline-start:auto;color:var(--muted);font-size:.78rem;
+.opt .ct{flex:0 0 auto;color:var(--muted);font-size:.78rem;
   background:var(--chip);border-radius:9px;padding:0 7px}
 select{width:100%;padding:8px;border:1px solid var(--line);border-radius:7px;
   background:var(--panel);font-family:inherit;font-size:.92rem}
@@ -53,6 +54,19 @@ mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
 .more{display:block;width:100%;padding:11px;margin-top:10px;background:var(--panel);
   border:1px solid var(--line);border-radius:9px;cursor:pointer;font-family:inherit;font-size:.95rem}
 .empty{padding:40px 10px;text-align:center;color:var(--muted)}
+.tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.tab{padding:7px 15px;border:1px solid var(--line);background:var(--panel);
+  border-radius:20px;cursor:pointer;font-family:inherit;font-size:.92rem;color:var(--muted)}
+.tab.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.tab .b{font-weight:700}
+.stats{background:var(--accent-soft);border:1px solid #e6cfc9;border-radius:9px;
+  padding:11px 14px;margin-bottom:12px;font-size:.9rem;line-height:1.8}
+.stats b{color:var(--accent)}
+.stats .brk{color:var(--muted);font-size:.84rem}
+.bio{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  padding:13px 15px;margin-bottom:9px}
+.bio .pg{color:var(--accent);font-size:.84rem;font-weight:600;margin-bottom:5px}
+.bio .tx{font-size:.95rem}
 footer{max-width:1180px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:.8rem;line-height:1.7}
 footer a{color:var(--accent)}
 </style>
@@ -87,6 +101,11 @@ footer a{color:var(--accent)}
 </aside>
 
 <section>
+  <div class="tabs">
+    <button class="tab on" id="tabIdx">پێڕست · Index <span class="b" id="cIdx"></span></button>
+    <button class="tab" id="tabBio">ژیاننامە · Biographies <span class="b" id="cBio"></span></button>
+  </div>
+  <div class="stats" id="stats" hidden></div>
   <div class="bar">
     <div class="count"><b id="n">0</b> <span>ئەنجام / results</span></div>
     <button class="clear" id="clear">پاککردنەوە / Clear all</button>
@@ -107,7 +126,8 @@ footer a{color:var(--accent)}
 </footer>
 
 <script>
-let DATA=[], view=[], shown=0, PAGE=60;
+let DATA=[], BIOS=[], view=[], shown=0, PAGE=60, MODE='idx';
+const LABEL={'کۆمەڵایەتی، پەروەردە، ئایین، وەرزش':'کۆمەڵایەتی و پەروەردە'};
 const S={q:'',tags:new Set(),years:new Set(),vol:'',iss:''};
 const $=id=>document.getElementById(id);
 const norm=s=>(s||'').replace(/[\u064B-\u0652]/g,'').replace(/ي/g,'ی').replace(/ك/g,'ک');
@@ -118,21 +138,32 @@ fetch('data.json').then(r=>r.json()).then(d=>{
                               (r.y||[]).join(' '),r.m].join(' ')).toLowerCase();});
   $('nrec').textContent=DATA.length.toLocaleString();
   $('nau').textContent=new Set(DATA.map(r=>r.a).filter(Boolean)).size;
-  buildFacets(); run();
+  buildFacets();
+  fetch('bios.json').then(r=>r.json()).then(b=>{
+    BIOS=b; BIOS.forEach(x=>{x._s=norm(x.x).toLowerCase();}); run();
+  }).catch(()=>{run();});
 });
+
+$('tabIdx').onclick=()=>{MODE='idx';setTab();run();};
+$('tabBio').onclick=()=>{MODE='bio';setTab();run();};
+function setTab(){
+  $('tabIdx').classList.toggle('on',MODE==='idx');
+  $('tabBio').classList.toggle('on',MODE==='bio');
+  document.querySelectorAll('aside .card').forEach((c,i)=>{if(i>0)c.style.display=MODE==='bio'?'none':'';});
+}
 
 function count(fn){const m={};DATA.forEach(r=>fn(r).forEach(v=>{if(v)m[v]=(m[v]||0)+1}));return m;}
 
 function buildFacets(){
   const tg=count(r=>r.tg||[]);
   $('ftags').innerHTML=Object.entries(tg).sort((a,b)=>b[1]-a[1]).map(([k,v])=>
-    `<label class="opt"><input type="checkbox" data-t="${k}"><span>${k}</span><span class="ct">${v}</span></label>`).join('');
+    `<label class="opt" title="${k}"><input type="checkbox" data-t="${k}"><span class="nm">${LABEL[k]||k}</span><span class="ct">${v}</span></label>`).join('');
   $('ftags').onchange=e=>{const t=e.target.dataset.t;
     e.target.checked?S.tags.add(t):S.tags.delete(t);run();};
 
   const yr=count(r=>r.y||[]);
   $('fyears').innerHTML=Object.keys(yr).sort().filter(y=>y>='1939'&&y<='1949').map(y=>
-    `<label class="opt"><input type="checkbox" data-y="${y}"><span>${y}</span><span class="ct">${yr[y]}</span></label>`).join('');
+    `<label class="opt"><input type="checkbox" data-y="${y}"><span class="nm">${y}</span><span class="ct">${yr[y]}</span></label>`).join('');
   $('fyears').onchange=e=>{const y=e.target.dataset.y;
     e.target.checked?S.years.add(y):S.years.delete(y);run();};
 
@@ -150,8 +181,15 @@ $('clear').onclick=()=>{S.q='';S.tags.clear();S.years.clear();S.vol='';S.iss='';
   $('q').value='';$('fvol').value='';$('fiss').value='';
   document.querySelectorAll('aside input[type=checkbox]').forEach(c=>c.checked=false);run();};
 
+function occ(hay,term){if(!term)return 0;let n=0,i=0;
+  while((i=hay.indexOf(term,i))!==-1){n++;i+=term.length;}return n;}
+
 function run(){
   const terms=S.q?S.q.split(/\s+/):[];
+  if(MODE==='bio'){
+    view=terms.length?BIOS.filter(b=>terms.every(t=>b._s.includes(t))):BIOS.slice();
+    shown=PAGE; stats(terms); paint(false); return;
+  }
   view=DATA.filter(r=>{
     if(terms.length&&!terms.every(t=>r._s.includes(t)))return false;
     if(S.tags.size&&![...S.tags].every(t=>(r.tg||[]).includes(t)))return false;
@@ -160,7 +198,31 @@ function run(){
     if(S.iss&&!(r.n||[]).includes(S.iss))return false;
     return true;
   });
-  shown=PAGE;paint(false);
+  shown=PAGE;stats(terms);paint(false);
+}
+
+function stats(terms){
+  const box=$('stats');
+  const idxN=DATA.filter(r=>!terms.length||terms.every(t=>r._s.includes(t))).length;
+  const bioN=BIOS.filter(b=>!terms.length||terms.every(t=>b._s.includes(t))).length;
+  $('cIdx').textContent=terms.length?'('+idxN+')':'';
+  $('cBio').textContent=terms.length?'('+bioN+')':'';
+  if(!terms.length){box.hidden=true;return;}
+  const w=terms[0];
+  let hits=0; DATA.forEach(r=>hits+=occ(r._s,w));
+  let bhits=0; BIOS.forEach(b=>bhits+=occ(b._s,w));
+  const yrs={}; DATA.filter(r=>terms.every(t=>r._s.includes(t)))
+    .forEach(r=>(r.y||[]).forEach(y=>yrs[y]=(yrs[y]||0)+1));
+  const aus={}; DATA.filter(r=>terms.every(t=>r._s.includes(t)))
+    .forEach(r=>{if(r.a)aus[r.a]=(aus[r.a]||0)+1;});
+  const topY=Object.entries(yrs).sort((a,b)=>a[0]<b[0]?-1:1).map(([k,v])=>k+' ('+v+')').join('، ');
+  const topA=Object.entries(aus).sort((a,b)=>b[1]-a[1]).slice(0,6).map(([k,v])=>k+' ('+v+')').join('، ');
+  box.hidden=false;
+  box.innerHTML=
+    `«<b>${esc(w)}</b>» — <b>${idxN}</b> بابەت لە پێڕستدا (${hits} جار) · `+
+    `<b>${bioN}</b> لاپەڕەی ژیاننامە (${bhits} جار)`+
+    (topY?`<div class="brk">بە ساڵ: ${topY}</div>`:'')+
+    (topA?`<div class="brk">زۆرترین نووسەر: ${topA}</div>`:'');
 }
 
 function hl(s){if(!S.q)return esc(s);let o=esc(s);
@@ -173,6 +235,17 @@ function paint(append){
   const L=$('list');
   if(!append)L.innerHTML='';
   const slice=view.slice(append?shown-PAGE:0,shown);
+  if(MODE==='bio'){
+    if(!view.length){L.innerHTML='<div class="empty">هیچ ئەنجامێک نەدۆزرایەوە — no results</div>';}
+    else L.insertAdjacentHTML('beforeend',slice.map(b=>{
+      let tx=b.x; const q=S.q.split(/\s+/).filter(Boolean)[0];
+      if(q){const i=norm(tx).toLowerCase().indexOf(q);
+        if(i>-1){const a=Math.max(0,i-220);tx=(a?'… ':'')+tx.slice(a,i+520)+' …';}}
+      return `<div class="bio"><div class="pg">ژیاننامە، لاپەڕەی ${b.p} · vol. 11 p.${b.p}</div>
+        <div class="tx">${hl(tx)}</div></div>`;}).join(''));
+    $('n').textContent=view.length.toLocaleString();
+    $('more').hidden=view.length<=shown; return;
+  }
   if(!view.length){L.innerHTML='<div class="empty">هیچ ئەنجامێک نەدۆزرایەوە — no results</div>';}
   else L.insertAdjacentHTML('beforeend',slice.map(r=>{
     const refs=(r.r||[]).map(x=>{
@@ -191,7 +264,7 @@ function paint(append){
       <div class="meta">${refs}</div>
       <div class="tags">
         ${r.tr?'<span class="tag tr">وەرگێڕان · translation</span>':''}
-        ${(r.tg||[]).filter(t=>t!=='وەرگێڕان').map(t=>`<span class="tag" onclick="byTag('${t.replace(/'/g,"\\'")}')">${t}</span>`).join('')}
+        ${(r.tg||[]).filter(t=>t!=='وەرگێڕان').map(t=>`<span class="tag" title="${t}" onclick="byTag('${t.replace(/'/g,"\\'")}')">${LABEL[t]||t}</span>`).join('')}
         <span class="tag" style="opacity:.55">پێڕست ل${r.sp}</span>
       </div></div>`;}).join(''));
   $('n').textContent=view.length.toLocaleString();
