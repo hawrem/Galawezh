@@ -67,6 +67,26 @@ mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
   padding:13px 15px;margin-bottom:9px}
 .bio .pg{color:var(--accent);font-size:.84rem;font-weight:600;margin-bottom:5px}
 .bio .tx{font-size:.95rem}
+.readbtn{display:inline-block;margin-top:8px;background:var(--accent);color:#fff;
+  border:none;border-radius:7px;padding:6px 14px;cursor:pointer;font-family:inherit;font-size:.86rem}
+.readbtn:hover{opacity:.9}
+#ov{position:fixed;inset:0;background:rgba(20,16,12,.55);z-index:50;display:none;
+  align-items:flex-start;justify-content:center;padding:28px 16px;overflow:auto}
+#ov.on{display:flex}
+#rd{background:var(--panel);max-width:820px;width:100%;border-radius:12px;
+  padding:26px 30px 40px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+#rd h2{margin:0 0 4px;font-size:1.5rem}
+#rd .au{color:var(--accent);font-size:1rem}
+#rd .src{color:var(--muted);font-size:.85rem;margin:6px 0 18px;
+  border-bottom:1px solid var(--line);padding-bottom:14px}
+#rd .body{font-size:1.06rem;line-height:2.05;white-space:pre-wrap}
+#rd .cls{float:left;background:none;border:1px solid var(--line);border-radius:7px;
+  padding:5px 13px;cursor:pointer;font-family:inherit;color:var(--muted)}
+.artcard{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  padding:13px 15px;margin-bottom:9px;cursor:pointer}
+.artcard:hover{border-color:var(--accent)}
+.artcard .ttl{font-size:1.05rem;font-weight:600}
+.artcard .au{color:var(--accent);font-size:.9rem;margin-top:2px}
 footer{max-width:1180px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:.8rem;line-height:1.7}
 footer a{color:var(--accent)}
 </style>
@@ -103,6 +123,7 @@ footer a{color:var(--accent)}
 <section>
   <div class="tabs">
     <button class="tab on" id="tabIdx">پێڕست · Index <span class="b" id="cIdx"></span></button>
+    <button class="tab" id="tabArt">دەقی وتار · Article text <span class="b" id="cArt"></span></button>
     <button class="tab" id="tabBio">ژیاننامە · Biographies <span class="b" id="cBio"></span></button>
   </div>
   <div class="stats" id="stats" hidden></div>
@@ -114,6 +135,11 @@ footer a{color:var(--accent)}
   <button class="more" id="more" hidden>زیاتر پیشان بدە / Show more</button>
 </section>
 </main>
+<div id="ov"><div id="rd">
+  <button class="cls" onclick="closeRd()">داخستن · Close</button>
+  <h2 id="rdT"></h2><div class="au" id="rdA"></div>
+  <div class="src" id="rdS"></div><div class="body" id="rdB"></div>
+</div></div>
 
 <footer>
   <p><b>Source.</b> Built from the contents index of <i>Gelawêj</i> vol. 11 (Zheen Centre reprint, 2016),
@@ -126,7 +152,7 @@ footer a{color:var(--accent)}
 </footer>
 
 <script>
-let DATA=[], BIOS=[], view=[], shown=0, PAGE=60, MODE='idx';
+let DATA=[], BIOS=[], ARTS=[], AMAP={}, view=[], shown=0, PAGE=60, MODE='idx';
 const LABEL={'کۆمەڵایەتی، پەروەردە، ئایین، وەرزش':'کۆمەڵایەتی و پەروەردە'};
 const S={q:'',tags:new Set(),years:new Set(),vol:'',iss:''};
 const $=id=>document.getElementById(id);
@@ -139,6 +165,9 @@ fetch('data.json').then(r=>r.json()).then(d=>{
   $('nrec').textContent=DATA.length.toLocaleString();
   $('nau').textContent=new Set(DATA.map(r=>r.a).filter(Boolean)).size;
   buildFacets();
+  fetch('articles.json').then(r=>r.json()).then(a=>{
+    ARTS=a; ARTS.forEach(x=>{x._s=norm(x.t+' '+x.a+' '+x.x).toLowerCase();AMAP[x.id]=x;});
+  }).catch(()=>{});
   fetch('bios.json').then(r=>r.json()).then(b=>{
     BIOS=b; BIOS.forEach(x=>{x._s=norm(x.x).toLowerCase();}); run();
   }).catch(()=>{run();});
@@ -146,8 +175,20 @@ fetch('data.json').then(r=>r.json()).then(d=>{
 
 $('tabIdx').onclick=()=>{MODE='idx';setTab();run();};
 $('tabBio').onclick=()=>{MODE='bio';setTab();run();};
+$('tabArt').onclick=()=>{MODE='art';setTab();run();};
+function openRd(id){const a=AMAP[id];if(!a)return;
+  $('rdT').textContent=a.t;
+  $('rdA').textContent=a.a||'';
+  $('rdS').textContent='گەلاوێژ، ساڵی '+a.v+'، ژمارە '+a.n+'، '+a.m+' '+a.y+
+    (a['in']?' — لە «'+a['in']+'»':'');
+  $('rdB').innerHTML=hl(a.x);
+  $('ov').classList.add('on');document.body.style.overflow='hidden';}
+function closeRd(){$('ov').classList.remove('on');document.body.style.overflow='';}
+$('ov').onclick=e=>{if(e.target.id==='ov')closeRd();};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeRd();});
 function setTab(){
   $('tabIdx').classList.toggle('on',MODE==='idx');
+  $('tabArt').classList.toggle('on',MODE==='art');
   $('tabBio').classList.toggle('on',MODE==='bio');
   document.querySelectorAll('aside .card').forEach((c,i)=>{if(i>0)c.style.display=MODE==='bio'?'none':'';});
 }
@@ -190,6 +231,10 @@ function run(){
     view=terms.length?BIOS.filter(b=>terms.every(t=>b._s.includes(t))):BIOS.slice();
     shown=PAGE; stats(terms); paint(false); return;
   }
+  if(MODE==='art'){
+    view=terms.length?ARTS.filter(a=>terms.every(t=>a._s.includes(t))):ARTS.slice();
+    shown=PAGE; stats(terms); paint(false); return;
+  }
   view=DATA.filter(r=>{
     if(terms.length&&!terms.every(t=>r._s.includes(t)))return false;
     if(S.tags.size&&![...S.tags].every(t=>(r.tg||[]).includes(t)))return false;
@@ -205,12 +250,15 @@ function stats(terms){
   const box=$('stats');
   const idxN=DATA.filter(r=>!terms.length||terms.every(t=>r._s.includes(t))).length;
   const bioN=BIOS.filter(b=>!terms.length||terms.every(t=>b._s.includes(t))).length;
+  const artN=ARTS.filter(a=>!terms.length||terms.every(t=>a._s.includes(t))).length;
+  $('cArt').textContent=terms.length?'('+artN+')':'';
   $('cIdx').textContent=terms.length?'('+idxN+')':'';
   $('cBio').textContent=terms.length?'('+bioN+')':'';
   if(!terms.length){box.hidden=true;return;}
   const w=terms[0];
   let hits=0; DATA.forEach(r=>hits+=occ(r._s,w));
   let bhits=0; BIOS.forEach(b=>bhits+=occ(b._s,w));
+  let ahits=0; ARTS.forEach(a=>ahits+=occ(a._s,w));
   const yrs={}; DATA.filter(r=>terms.every(t=>r._s.includes(t)))
     .forEach(r=>(r.y||[]).forEach(y=>yrs[y]=(yrs[y]||0)+1));
   const aus={}; DATA.filter(r=>terms.every(t=>r._s.includes(t)))
@@ -220,6 +268,7 @@ function stats(terms){
   box.hidden=false;
   box.innerHTML=
     `«<b>${esc(w)}</b>» — <b>${idxN}</b> بابەت لە پێڕستدا (${hits} جار) · `+
+    `<b>${artN}</b> وتاری تەواو (${ahits} جار) · `+
     `<b>${bioN}</b> لاپەڕەی ژیاننامە (${bhits} جار)`+
     (topY?`<div class="brk">بە ساڵ: ${topY}</div>`:'')+
     (topA?`<div class="brk">زۆرترین نووسەر: ${topA}</div>`:'');
@@ -235,6 +284,22 @@ function paint(append){
   const L=$('list');
   if(!append)L.innerHTML='';
   const slice=view.slice(append?shown-PAGE:0,shown);
+  if(MODE==='art'){
+    if(!view.length){L.innerHTML='<div class="empty">هیچ ئەنجامێک نەدۆزرایەوە — no results</div>';}
+    else L.insertAdjacentHTML('beforeend',slice.map(a=>{
+      let tx=a.x; const q=S.q.split(/\s+/).filter(Boolean)[0];
+      let snip='';
+      if(q){const i=norm(tx).toLowerCase().indexOf(q);
+        if(i>-1){const st=Math.max(0,i-160);snip=(st?'… ':'')+tx.slice(st,i+360)+' …';}}
+      return `<div class="artcard" onclick="openRd(${a.id})">
+        <div class="ttl">${hl(a.t)}</div>
+        ${a.a?`<div class="au">${hl(a.a)}</div>`:''}
+        <div class="meta">ساڵی ${a.v}، ژمارە ${a.n}، ${a.m} ${a.y} · ${a.x.length.toLocaleString()} پیت</div>
+        ${snip?`<div class="meta" style="margin-top:6px">${hl(snip)}</div>`:''}
+      </div>`;}).join(''));
+    $('n').textContent=view.length.toLocaleString();
+    $('more').hidden=view.length<=shown; return;
+  }
   if(MODE==='bio'){
     if(!view.length){L.innerHTML='<div class="empty">هیچ ئەنجامێک نەدۆزرایەوە — no results</div>';}
     else L.insertAdjacentHTML('beforeend',slice.map(b=>{
@@ -266,7 +331,9 @@ function paint(append){
         ${r.tr?'<span class="tag tr">وەرگێڕان · translation</span>':''}
         ${(r.tg||[]).filter(t=>t!=='وەرگێڕان').map(t=>`<span class="tag" title="${t}" onclick="byTag('${t.replace(/'/g,"\\'")}')">${LABEL[t]||t}</span>`).join('')}
         <span class="tag" style="opacity:.55">پێڕست ل${r.sp}</span>
-      </div></div>`;}).join(''));
+      </div>
+      ${r.art!==undefined?`<button class="readbtn" onclick="openRd(${r.art})">خوێندنەوەی دەق · Read the article</button>`:''}
+      </div>`;}).join(''));
   $('n').textContent=view.length.toLocaleString();
   $('more').hidden=view.length<=shown;
 }

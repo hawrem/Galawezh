@@ -6,7 +6,8 @@ A static, searchable index to the Kurdish journal *Gelawêj* (Baghdad, 1939–19
 ## Deploy to GitHub Pages
 
 1. Create a repo, e.g. `gelawej-index`.
-2. Put `index.html`, `data.json` and `bios.json` in the repo root. Commit and push.
+2. Put `index.html`, `data.json`, `bios.json` and `articles.json` in the repo root.
+   Commit and push.
 3. Repo → **Settings** → **Pages** → Source: *Deploy from a branch*,
    Branch: `main`, folder: `/ (root)`. Save.
 4. It appears at `https://<your-username>.github.io/gelawej-index/` within a minute or two.
@@ -14,7 +15,7 @@ A static, searchable index to the Kurdish journal *Gelawêj* (Baghdad, 1939–19
 To host it at `hawrem.github.io` instead, push the two files to the root of the
 `hawrem.github.io` repo.
 
-All three files must sit in the same folder — the page fetches `data.json` at runtime,
+All four files must sit in the same folder — the page fetches `data.json` at runtime,
 so opening `index.html` straight off your hard drive will show an empty list in
 some browsers. Test locally with:
 
@@ -51,12 +52,37 @@ index page it was taken from, so any row can be checked against the PDF.
 **پێڕست · Index** searches the 1,703 index entries — title, contributor, other
 names, month, year and tags at once, with topic/year/volume/issue filters.
 
+**دەقی وتار · Article text** searches the full text of every imported article.
+Results open in a reader. This is the only true article-level full text in the
+site, and it currently covers one issue.
+
 **ژیاننامە · Biographies** searches the full prose of the 339 biography pages in
 vol. 11. This is real content search over real text, not OCR.
 
 Typing a word reports how many index entries and how many biography pages
 contain it, how many times in total, the breakdown by year, and the
 contributors who use it most.
+
+## Adding more issues
+
+`articles.json` currently holds one issue: **Year 5, no. 6 (June 1944)** — 26
+items, 68,000 characters, parsed from a `.docx` transcription.
+
+To add another issue, the `.docx` needs the same shape as that one:
+
+- a heading styled **Heading 1** for each numbered article, as `٢. TITLE`
+- sub-items (poems inside دیوانی گەلاوێژ) styled **Heading 2**
+- a table of contents at the top with `TITLE — AUTHOR` on each line
+
+`parse_issue.py` reads that and emits article records. Index entries are then
+linked to articles by fuzzy title match, because the index titles and the
+article titles are not spelled identically.
+
+For Year 5 no. 6, **17 of the 21 index entries linked**. The unlinked four are
+reachable through the *Article text* tab. One link (سەی یاقوو مایەدەشتی) is
+probably matched to the wrong article — the reader always shows the article's
+own title and author, so a bad match is visible immediately. Spot-check new
+issues after importing them.
 
 ## Known gaps — read before citing
 
@@ -69,6 +95,7 @@ contributors who use it most.
 - **No politics or jokes category exists** — those were not among the editors'
   categories. Political writing is spread across وتار، سەروتار، مێژوو; humour
   appears under هەمەڕەنگ.
-- **There is no full-text search of the articles themselves, and there cannot be
-  yet.** Volumes 1–10 are page scans with no text layer. This site indexes *what
-  was published* plus the biographical prose of vol. 11 — not the articles.
+- **Article full text exists only for issues you transcribe and import.**
+  Volumes 1–10 are page scans with no text layer, so the articles cannot be
+  extracted automatically. One issue is in; the rest of the site is index
+  metadata plus the vol. 11 biographies.
