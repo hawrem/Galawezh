@@ -111,6 +111,21 @@ mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
 .res .bad{color:#9b2c1c}
 .res .bad li{margin-bottom:4px}
 .res .src{color:var(--muted);font-size:.78rem;margin-top:7px}
+.alist{background:var(--panel);border:1px solid var(--line);border-radius:11px;overflow:hidden}
+.arow{display:flex;align-items:center;gap:12px;padding:12px 16px;cursor:pointer;
+  border-bottom:1px solid var(--line)}
+.arow:last-child{border-bottom:none}
+.arow:hover{background:var(--soft)}
+.arow .nm{font-weight:600;font-size:1.02rem}
+.arow .alias{color:var(--muted);font-size:.84rem}
+.arow .right{margin-inline-start:auto;display:flex;gap:7px;align-items:center}
+.pill{border-radius:20px;padding:1px 10px;font-size:.76rem;background:var(--chip);color:var(--muted)}
+.pill.has{background:#e3f0ea;color:#2f6b52;font-weight:600}
+.pill.no{background:#f6ece9;color:#9b2c1c}
+.letter{padding:10px 16px 4px;color:var(--gold);font-weight:700;font-size:.9rem;
+  background:#fcfbf9;border-bottom:1px solid var(--line)}
+#rd .works{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+#rd .works h4{margin:0 0 6px;font-size:.78rem;letter-spacing:.4px;text-transform:uppercase;color:var(--muted)}
 .badge-res{background:#e3f0ea;color:#2f6b52;border-radius:20px;padding:1px 10px;
   font-size:.74rem;font-weight:600}
 .backlink{display:inline-block;margin-top:14px;color:var(--accent);cursor:pointer;font-size:.9rem}
@@ -166,7 +181,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 50px;color:var(--muted);fon
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-14h.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-14i.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -251,7 +266,7 @@ function run(){
   $('expand').style.display=MODE==='browse'?'':'none';
   if(MODE==='browse') return browse(arts);
   if(MODE==='topic')  return paintTopics();
-  if(MODE==='bio')    return paintBios(bios);
+  if(MODE==='bio')    return paintBios();
   return paintArts(arts, MODE==='art');
 }
 
@@ -331,74 +346,54 @@ function paintArts(arts, withText){
     </div>`;}).join('');
 }
 
-function paintBios(bios){
+function paintBios(_ignored){
   const L=$('list');
-  $('n').textContent=bios.length; $('nlab').textContent='ژیاننامە';
-  const missing=D.missing_bios||[];
-  L.innerHTML=(bios.length?bios.map(b=>{
-    const n=D.articles.filter(a=>a.author_key===b.author_key).length;
-    return `<div class="item"><div class="ttl">${hl(b.author_key)}
-      ${b.real_name&&b.real_name!==b.author_key?`<span style="color:var(--muted);font-weight:400;font-size:.9rem"> — ${esc(b.real_name)}</span>`:''}</div>
-      <div class="meta">${n} بابەت لەم کۆرپوسەدا · ژیاننامە لە ${esc(b.page)}
-        ${b.names&&b.names.length>1?' · ناوەکانی: '+esc(b.names.join('، ')):''}</div>
-      ${b.note?`<div class="note">${esc(b.note)}</div>`:''}
-      <div style="margin-top:8px;white-space:pre-wrap">${hl(b.text)}</div></div>`;
-  }).join(''):'<div class="empty">هیچ ئەنجامێک نەدۆزرایەوە</div>')
-  + (missing.length&&!Q?`<div class="item" style="background:#fffbf0;border-color:#efe2c4">
-      <div class="ttl" style="cursor:default">بێ ژیاننامە لە بەرگی ١١دا</div>
-      <div class="meta">ئەم ${missing.length} نووسەرە لە ژیاننامەکانی بەرگی ١١دا نەدۆزرانەوە:</div>
-      <div class="tags" style="margin-top:8px">${missing.map(m=>`<span class="tag">${esc(m)}</span>`).join('')}</div>
-    </div>`:'');
-}
-
-function paintTopics(){
-  const L=$('list');
+  const byKey={};
+  D.articles.forEach(a=>{ if(a.author_key) (byKey[a.author_key]=byKey[a.author_key]||[]).push(a); });
+  const bio=k=>D.bios.find(b=>b.author_key===k);
+  let names=Object.keys(byKey);
   const nq=norm(Q);
-  let shown=0, html='';
-  KINDS.forEach(k=>{
-    let rows=TAGS.filter(t=>t.kind===k.k);
-    if(nq) rows=rows.filter(t=>norm(t.value).includes(nq));
-    if(!rows.length) return;
-    shown+=rows.length;
-    const cls = k.k==='dial'?'dl' : k.k==='tr'?'trn' : '';
-    html+=`<div class="tgroup"><h3>${k.label}</h3><div class="hint">${k.hint} · ${rows.length} بابەت</div>
-      <div class="cloud">`+rows.map(t=>{
-        const i=TAGS.indexOf(t);
-        const big=t.ids.length>=5?' big':'';
-        return `<span class="ctag ${cls}${big}" onclick="openTag(${i})">${esc(t.value)}
-          <span class="c">${t.ids.length}</span></span>`;}).join('')+`</div></div>`;
+  if(nq) names=names.filter(k=>{
+    const b=bio(k);
+    return norm(k).includes(nq) || (b && norm(b.text+' '+(b.real_name||'')).includes(nq));
   });
-  L.innerHTML=html||'<div class="empty">هیچ بابەتێک نەدۆزرایەوە</div>';
-  $('n').textContent=shown; $('nlab').textContent='تاگ';
+  names.sort((x,y)=>x.localeCompare(y,'ckb'));
+  $('n').textContent=names.length; $('nlab').textContent='نووسەر';
+  if(!names.length){L.innerHTML='<div class="empty">هیچ نووسەرێک نەدۆزرایەوە</div>';return;}
+  let html='<div class="alist">', last='';
+  names.forEach(k=>{
+    const first=k.trim().charAt(0);
+    if(first!==last){ html+=`<div class="letter">${esc(first)}</div>`; last=first; }
+    const b=bio(k), n=byKey[k].length;
+    const alias=b&&b.names&&b.names.length>1?b.names.filter(x=>x!==k).join('، '):'';
+    html+=`<div class="arow" onclick="openAuthor('${k.replace(/'/g,"\\'")}')">
+      <span><span class="nm">${hl(k)}</span>
+      ${alias?`<div class="alias">${esc(alias)}</div>`:''}</span>
+      <span class="right">
+        <span class="pill">${n} بابەت</span>
+        <span class="pill ${b?'has':'no'}">${b?'ژیاننامە هەیە':'بێ ژیاننامە'}</span>
+      </span></div>`;
+  });
+  L.innerHTML=html+'</div>';
 }
 
-function openTag(i){
-  const t=TAGS[i]; if(!t) return;
-  const kind=KINDS.find(k=>k.k===t.kind);
-  const items=t.ids.map(id=>D.articles.find(a=>a.id===id)).filter(Boolean);
-  $('rdT').textContent=t.value;
-  $('rdA').textContent=kind?kind.label:'';
-  $('rdS').innerHTML=`<b>${items.length}</b> بابەت لەم کۆرپوسەدا`;
-  $('rdB').innerHTML='<div class="tlist">'+items.map(a=>
-    `<div class="trow" onclick="openRd(${a.id})">
-       <span><span class="tt">${esc(a.title)}</span>
-       ${a.author_key?` <span class="au">— ${esc(a.author_key)}</span>`:''}</span>
-       <span class="mt">ساڵی ${a.vol}، ژ${a.issue}${a.pages?'، ل'+a.pages:''}</span>
-     </div>`).join('')+'</div>';
+function openAuthor(key){
+  const arts=D.articles.filter(a=>a.author_key===key);
+  const b=D.bios.find(x=>x.author_key===key);
+  $('rdT').textContent=key;
+  $('rdA').textContent=b&&b.real_name&&b.real_name!==key?b.real_name:'';
+  $('rdS').innerHTML=(b
+      ? 'ژیاننامە لە '+esc(b.page)+(b.names&&b.names.length>1?' · ناوەکانی: '+esc(b.names.join('، ')):'')
+      : '<span style="color:#9b2c1c">لە ژیاننامەکانی بەرگی ١١دا ژیاننامەی ئەم نووسەرە نەدۆزرایەوە</span>')
+    +(b&&b.note?'<div style="margin-top:6px;color:#6a5526">'+esc(b.note)+'</div>':'');
+  let body = b ? '<div style="white-space:pre-wrap">'+hl(b.text)+'</div>' : '';
+  body += '<div class="works"><h4>بەرهەمەکانی لەم کۆرپوسەدا · '+arts.length+'</h4><div class="tlist">'
+    + arts.map(a=>`<div class="trow" onclick="openRd(${a.id})">
+        <span><span class="tt">${esc(a.title)}</span></span>
+        <span class="mt">ساڵی ${a.vol}، ژ${a.issue}${a.pages?'، ل'+a.pages:''}</span>
+      </div>`).join('') + '</div></div>';
+  $('rdB').innerHTML=body;
   $('ov').classList.add('on');document.body.style.overflow='hidden';
-}
-
-function resBlock(r){
-  if(!r) return '';
-  let h='<div class="res"><h4>لێکۆڵینەوەی پشتڕاستکردنەوە · Verification</h4>';
-  h+='<div><b>'+esc(r.status)+'</b>'+(r.checked?' — '+esc(r.checked):'')+'</div>';
-  if(r.ok&&r.ok.length) h+='<ul>'+r.ok.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
-  if(r.wrong&&r.wrong.length)
-    h+='<div class="bad" style="margin-top:7px"><b>هەڵە یان ناکۆکی:</b><ul>'
-      +r.wrong.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>';
-  if(r.route) h+='<div style="margin-top:7px"><b>ڕێڕەوی وەرگێڕان:</b> '+esc(r.route)+'</div>';
-  if(r.src&&r.src!=='—') h+='<div class="src">سەرچاوە: '+esc(r.src)+'</div>';
-  return h+'</div>';
 }
 
 function setQ(t){Q=t;$('q').value=t;run();window.scrollTo(0,0);}
