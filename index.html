@@ -154,7 +154,7 @@ footer a{color:var(--accent)}
 <script>
 let DATA=[], BIOS=[], ARTS=[], AMAP={}, view=[], shown=0, PAGE=60, MODE='idx';
 const LABEL={'کۆمەڵایەتی، پەروەردە، ئایین، وەرزش':'کۆمەڵایەتی و پەروەردە'};
-const S={q:'',tags:new Set(),years:new Set(),vol:'',iss:''};
+const S={q:'',qRaw:'',tags:new Set(),years:new Set(),vol:'',iss:''};
 const $=id=>document.getElementById(id);
 // Fold Kurdish spelling variants so search is forgiving.
 // Covers: heh+ZWNJ vs ە, Arabic vs Kurdish yeh/kaf, and the ڕ/ڵ/ێ/ۆ hooks,
@@ -229,9 +229,9 @@ function buildFacets(){
   $('fiss').onchange=e=>{S.iss=e.target.value;run();};
 }
 
-$('q').oninput=e=>{S.q=norm(e.target.value).toLowerCase().trim();run();};
+$('q').oninput=e=>{S.qRaw=e.target.value.trim();S.q=norm(e.target.value).toLowerCase().trim();run();};
 $('more').onclick=()=>{shown+=PAGE;paint(true);};
-$('clear').onclick=()=>{S.q='';S.tags.clear();S.years.clear();S.vol='';S.iss='';
+$('clear').onclick=()=>{S.q='';S.qRaw='';S.tags.clear();S.years.clear();S.vol='';S.iss='';
   $('q').value='';$('fvol').value='';$('fiss').value='';
   document.querySelectorAll('aside input[type=checkbox]').forEach(c=>c.checked=false);run();};
 
@@ -269,6 +269,8 @@ function stats(terms){
   $('cBio').textContent=terms.length?'('+bioN+')':'';
   if(!terms.length){box.hidden=true;return;}
   const w=terms[0];
+  // show the reader's own spelling, not the normalized form used for matching
+  const wShow=(S.qRaw||'').split(/\s+/).filter(Boolean)[0]||w;
   let hits=0; DATA.forEach(r=>hits+=occ(r._s,w));
   let bhits=0; BIOS.forEach(b=>bhits+=occ(b._s,w));
   let ahits=0; ARTS.forEach(a=>ahits+=occ(a._s,w));
@@ -280,7 +282,7 @@ function stats(terms){
   const topA=Object.entries(aus).sort((a,b)=>b[1]-a[1]).slice(0,6).map(([k,v])=>k+' ('+v+')').join('، ');
   box.hidden=false;
   box.innerHTML=
-    `«<b>${esc(w)}</b>» — <b>${idxN}</b> بابەت لە پێڕستدا (${hits} جار) · `+
+    `«<b>${esc(wShow)}</b>» — <b>${idxN}</b> بابەت لە پێڕستدا (${hits} جار) · `+
     `<b>${artN}</b> وتاری تەواو (${ahits} جار) · `+
     `<b>${bioN}</b> لاپەڕەی ژیاننامە (${bhits} جار)`+
     (topY?`<div class="brk">بە ساڵ: ${topY}</div>`:'')+
@@ -350,7 +352,7 @@ function paint(append){
   $('n').textContent=view.length.toLocaleString();
   $('more').hidden=view.length<=shown;
 }
-function byAuthor(a){S.q=norm(a).toLowerCase();$('q').value=a;run();window.scrollTo(0,0);}
+function byAuthor(a){S.qRaw=a;S.q=norm(a).toLowerCase();$('q').value=a;run();window.scrollTo(0,0);}
 function byTag(t){S.tags.clear();S.tags.add(t);
   document.querySelectorAll('#ftags input').forEach(c=>c.checked=c.dataset.t===t);run();window.scrollTo(0,0);}
 </script>
