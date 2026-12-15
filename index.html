@@ -152,6 +152,9 @@ details.pend>summary{opacity:.62}
 details.pend>summary:hover{opacity:.9}
 details.vol.pend{border-left-color:var(--muted)}
 .n.fin{background:#5a3a1f;color:#f0d9b5;border-color:#7a5228}
+.n.ixn{background:#2b3f55;color:#cfe0f2;border-color:#3d5873;font-weight:400}
+.tag.ix{background:#2b3f55;color:#cfe0f2;border-color:#3d5873;font-size:.68rem}
+.ixbox{background:#f3f1e7;border:1px dashed #b9ab82;border-radius:8px;padding:14px 16px;color:#5a4a22;line-height:1.9}
 </style>
 </head>
 <body>
@@ -189,7 +192,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-14ac.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-14ad.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -220,7 +223,9 @@ fetch('corpus.json').then(r=>r.json()).then(d=>{
     (a.subj||[]).join(' '),a.dial,a.note,a.year,a.month].join(' '));});
   D.bios.forEach(b=>{b._s=norm(b.author_key+' '+b.real_name+' '+b.text);});
   buildTags();
-  $('nA').textContent=D.articles.length;
+  const nTx=D.articles.filter(a=>a.src!=='t11').length;
+  const nIx=D.articles.length-nTx;
+  $('nA').textContent=nTx+(nIx?' + '+nIx:'');
   $('nI').textContent=D.issues.length;
   run();
 });
@@ -302,14 +307,16 @@ function browse(arts){
     html+=`<details class="vol${done?'':' pend'}"${open||done?((open||Object.keys(byVol).length===1)?' open':''):''}>
       <summary>ساڵی ${v} <span style="color:var(--muted);font-weight:400">· ${yrs}</span>
       ${full?'<span class="n ok">تەواو ✓</span>':`<span class="n">${done}/${issues.length} ژمارە</span>`}
-      <span class="n">${vArts.length} بابەت</span>
+      <span class="n">${vArts.filter(a=>a.src!=='t11').length} بابەت</span>
+      ${vArts.some(a=>a.src==='t11')?`<span class="n ixn">${vArts.filter(a=>a.src==='t11').length} لە پێڕستەوە</span>`:''}
       ${(D.volumes||[]).some(x=>String(x.vol)===String(v)&&x.final)?'<span class="n fin">دوا ساڵ</span>':''}</summary>`;
     issues.forEach(iss=>{
       const items=arts.filter(a=>a.vol===iss.vol&&a.issue===iss.issue);
       const plan=iss.status==='planned';
-      html+=`<details class="iss${plan?' pend':''}"${open&&!plan?' open':''}>
+      html+=`<details class="iss${plan&&!items.length?' pend':''}"${open&&(!plan||items.length)?' open':''}>
         <summary>ژمارە ${iss.issue} <span style="color:var(--muted);font-weight:400">· ${iss.month||''} ${iss.year||''}</span>
-        ${plan?'<span class="n pl">نەهێنراوە</span>':`<span class="n">${items.length}</span>`}</summary><div class="arts">`;
+        ${plan?'<span class="n pl">نەهێنراوە</span>':''}
+        ${plan?(items.length?`<span class="n ixn">${items.length} لە پێڕستەوە</span>`:''):`<span class="n">${items.length}</span>`}</summary><div class="arts">`;
       if(!items.length) html+=`<div class="empty" style="padding:14px">${plan?esc(iss.note||'هێشتا زیاد نەکراوە'):'هیچ بابەتێک نییە'}</div>`;
       let lastParent='';
       items.forEach(a=>{
@@ -320,7 +327,8 @@ function browse(arts){
           <span><span class="tt">${hl(a.title)}</span>
           ${a.author?` <span class="au">— ${hl(a.author_key||a.author)}</span>`:''}
           ${a.tr&&a.tr!=='نا'?' <span class="tag tr" style="font-size:.7rem">و</span>':''}
-          ${a.research?' <span class="badge-res">✓</span>':''}</span>
+          ${a.research?' <span class="badge-res">✓</span>':''}
+          ${a.src==='t11'?' <span class="tag ix">لە پێڕستەوە</span>':''}</span>
           <span class="pg">${a.pages?'ل'+a.pages:''}</span></div>`;
       });
       html+='</div></details>';
@@ -400,7 +408,10 @@ function openAuthor(key){
       : '<span style="color:#9b2c1c">لە ژیاننامەکانی بەرگی ١١دا ژیاننامەی ئەم نووسەرە نەدۆزرایەوە</span>')
     +(b&&b.note?'<div style="margin-top:6px;color:#6a5526">'+esc(b.note)+'</div>':'');
   let body = b ? '<div style="white-space:pre-wrap">'+hl(b.text)+'</div>' : '';
-  body += '<div class="works"><h4>بەرهەمەکانی لەم کۆرپوسەدا · '+arts.length+'</h4><div class="tlist">'
+  const nTx2=arts.filter(a=>a.src!=='t11').length;
+  body += '<div class="works"><h4>بەرهەمەکانی لەم کۆرپوسەدا · '+nTx2
+    +(arts.length-nTx2?' <span style="font-weight:400;color:var(--muted)">(+'+(arts.length-nTx2)+' لە پێڕستەوە)</span>':'')
+    +'</h4><div class="tlist">'
     + arts.map(a=>`<div class="trow" onclick="openRd(${a.id})">
         <span><span class="tt">${esc(a.title)}</span></span>
         <span class="mt">ساڵی ${a.vol}، ژ${a.issue}${a.pages?'، ل'+a.pages:''}</span>
@@ -474,7 +485,13 @@ function openRd(id){const a=D.articles.find(x=>x.id===id);if(!a)return;
     '<div class="tags" style="margin-top:8px">'+chips+'</div>'+
     (a.note?'<div style="margin-top:8px;color:#6a5526">'+esc(a.note)+'</div>':'')+
     (a.research?resBlock(a.research):'');
-  $('rdB').innerHTML=t11Block(a)+hl(a.text);
+  $('rdB').innerHTML=t11Block(a)+(a.src==='t11'
+    ? '<div class="ixbox"><b>ئەم تۆمارە دەقی نییە.</b><br>تەنیا لە پێڕستی بەرگی ١١ەوە '
+      +'دروست کراوە، چاوەڕێی دەستنووسی ژمارەکەیە. ناونیشان و ناوی نووسەر و لاپەڕەکان '
+      +'وەک خۆیان لە پێڕستەکەدا هاتوون و پشکنینیان نەکراوەتەوە.'
+      +(a.alt_names&&a.alt_names.length?'<br><br><b>ناوەکانی تری پێڕستەکە:</b> '+esc(a.alt_names.join('، ')):'')
+      +'</div>'
+    : hl(a.text));
   $('ov').classList.add('on');document.body.style.overflow='hidden';}
 function closeRd(){$('ov').classList.remove('on');document.body.style.overflow='';}
 $('ov').onclick=e=>{if(e.target.id==='ov')closeRd();};
