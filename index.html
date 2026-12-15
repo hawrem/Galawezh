@@ -155,6 +155,10 @@ details.vol.pend{border-left-color:var(--muted)}
 .n.ixn{background:#2b3f55;color:#cfe0f2;border-color:#3d5873;font-weight:400}
 .tag.ix{background:#2b3f55;color:#cfe0f2;border-color:#3d5873;font-size:.68rem}
 .ixbox{background:#f3f1e7;border:1px dashed #b9ab82;border-radius:8px;padding:14px 16px;color:#5a4a22;line-height:1.9}
+.pill.part{background:#f3ecd6;color:#6a5526;border-color:#c9b78a}
+.srcs{margin-top:16px;padding-top:12px;border-top:1px solid #d9cfae;font-size:.85rem;color:#5a4a22}
+.srcs ul{margin:6px 0 0;padding-inline-start:20px}
+.srcs li{margin:3px 0}
 </style>
 </head>
 <body>
@@ -173,7 +177,7 @@ details.vol.pend{border-left-color:var(--muted)}
   <div class="tabs">
     <button class="tab on" data-m="browse">بەرگ و ژمارە · Browse</button>
     <button class="tab" data-m="art">وتارەکان · Articles <span class="b" id="cArt"></span></button>
-    <button class="tab" data-m="bio">ژیاننامە · Biographies <span class="b" id="cBio"></span></button>
+    <button class="tab" data-m="bio">نووسەران · Authors <span class="b" id="cBio"></span></button>
     <button class="tab" data-m="topic">بابەتەکان · Topics</button>
   </div>
   <div class="stats" id="stats" hidden></div>
@@ -192,7 +196,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-14ad.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-14ae.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -392,7 +396,11 @@ function paintBios(_ignored){
       ${alias?`<div class="alias">${esc(alias)}</div>`:''}</span>
       <span class="right">
         <span class="pill">${n} بابەت</span>
-        <span class="pill ${b?'has':'no'}">${b?'ژیاننامە هەیە':'بێ ژیاننامە'}</span>
+        <span class="pill ${b?(b.kind==='bio'?'has':'part'):'no'}">${b
+          ?(b.kind==='unidentified'?'بەرگی ١١: نەناسرایەوە'
+            :b.kind==='ref'?'ناسێنراوە'
+            :b.origin==='web'?'ژیاننامە (وێب)':'ژیاننامە هەیە')
+          :'بێ ژیاننامە'}</span>
       </span></div>`;
   });
   L.innerHTML=html+'</div>';
@@ -404,10 +412,21 @@ function openAuthor(key){
   $('rdT').textContent=key;
   $('rdA').textContent=b&&b.real_name&&b.real_name!==key?b.real_name:'';
   $('rdS').innerHTML=(b
-      ? 'ژیاننامە لە '+esc(b.page)+(b.names&&b.names.length>1?' · ناوەکانی: '+esc(b.names.join('، ')):'')
+      ? (b.origin==='web'
+          ? 'کورتە ژیاننامەیەکی کۆکراوە لە سەرچاوەی دەرەکییەوە — <b>نەک لە بەرگی ١١</b>'
+          : (b.kind==='unidentified'
+              ? '<span style="color:#9b2c1c">بەرگی ١١ ئەڵێ ئەم ناوە <b>نەناسرایەوە</b></span>'
+              : b.kind==='ref'
+                ? 'ناساندنێکی کورت لە بەرگی ١١دا ('+esc(b.page)+')'
+                : 'ژیاننامە لە '+esc(b.page)))
+        +(b.names&&b.names.length>1?' · ناوەکانی: '+esc(b.names.join('، ')):'')
       : '<span style="color:#9b2c1c">لە ژیاننامەکانی بەرگی ١١دا ژیاننامەی ئەم نووسەرە نەدۆزرایەوە</span>')
-    +(b&&b.note?'<div style="margin-top:6px;color:#6a5526">'+esc(b.note)+'</div>':'');
+    +(b&&b.note?'<div style="margin-top:6px;color:#6a5526">'+esc(b.note)+'</div>':'')
+    +(b&&b.source_note?'<div style="margin-top:6px;color:#6a5526;font-size:.85rem">'+esc(b.source_note)+'</div>':'');
   let body = b ? '<div style="white-space:pre-wrap">'+hl(b.text)+'</div>' : '';
+  if(b&&b.sources&&b.sources.length)
+    body += '<div class="srcs"><b>سەرچاوەکان</b><ul>'
+      + b.sources.map(x=>'<li>'+esc(x)+'</li>').join('') + '</ul></div>';
   const nTx2=arts.filter(a=>a.src!=='t11').length;
   body += '<div class="works"><h4>بەرهەمەکانی لەم کۆرپوسەدا · '+nTx2
     +(arts.length-nTx2?' <span style="font-weight:400;color:var(--muted)">(+'+(arts.length-nTx2)+' لە پێڕستەوە)</span>':'')
