@@ -196,7 +196,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-14af.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-15ag.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -375,7 +375,8 @@ function paintBios(_ignored){
   const L=$('list');
   const byKey={};
   D.articles.forEach(a=>{ if(a.author_key) (byKey[a.author_key]=byKey[a.author_key]||[]).push(a); });
-  const bio=k=>D.bios.find(b=>b.author_key===k);
+  const bio=k=>D.bios.find(b=>b.author_key===k)
+            ||D.bios.find(b=>(b.names||[]).indexOf(k)>=0);
   let names=Object.keys(byKey);
   const nq=norm(Q);
   if(nq) names=names.filter(k=>{
@@ -408,7 +409,8 @@ function paintBios(_ignored){
 
 function openAuthor(key){
   const arts=D.articles.filter(a=>a.author_key===key);
-  const b=D.bios.find(x=>x.author_key===key);
+  const b=D.bios.find(x=>x.author_key===key)
+        ||D.bios.find(x=>(x.names||[]).indexOf(key)>=0);
   $('rdT').textContent=key;
   $('rdA').textContent=b&&b.real_name&&b.real_name!==key?b.real_name:'';
   $('rdS').innerHTML=(b
