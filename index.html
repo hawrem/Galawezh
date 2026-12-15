@@ -151,6 +151,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 50px;color:var(--muted);fon
 details.pend>summary{opacity:.62}
 details.pend>summary:hover{opacity:.9}
 details.vol.pend{border-left-color:var(--muted)}
+.n.fin{background:#5a3a1f;color:#f0d9b5;border-color:#7a5228}
 </style>
 </head>
 <body>
@@ -188,7 +189,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-14ab.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-14ac.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -301,7 +302,8 @@ function browse(arts){
     html+=`<details class="vol${done?'':' pend'}"${open||done?((open||Object.keys(byVol).length===1)?' open':''):''}>
       <summary>ساڵی ${v} <span style="color:var(--muted);font-weight:400">· ${yrs}</span>
       ${full?'<span class="n ok">تەواو ✓</span>':`<span class="n">${done}/${issues.length} ژمارە</span>`}
-      <span class="n">${vArts.length} بابەت</span></summary>`;
+      <span class="n">${vArts.length} بابەت</span>
+      ${(D.volumes||[]).some(x=>String(x.vol)===String(v)&&x.final)?'<span class="n fin">دوا ساڵ</span>':''}</summary>`;
     issues.forEach(iss=>{
       const items=arts.filter(a=>a.vol===iss.vol&&a.issue===iss.issue);
       const plan=iss.status==='planned';
