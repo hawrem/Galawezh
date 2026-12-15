@@ -146,6 +146,11 @@ mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
 footer{max-width:1180px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:.8rem}
 @media(max-width:700px){main{padding:14px 13px 50px}#rd{padding:20px 16px 32px}
   .tab{padding:6px 11px;font-size:.84rem}.row{flex-wrap:wrap}.row .pg{width:100%;margin:0}}
+.n.ok{background:#1f6f3f;color:#fff;border-color:#1f6f3f}
+.n.pl{background:transparent;color:var(--muted);border-style:dashed;opacity:.85}
+details.pend>summary{opacity:.62}
+details.pend>summary:hover{opacity:.9}
+details.vol.pend{border-left-color:var(--muted)}
 </style>
 </head>
 <body>
@@ -183,7 +188,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 50px;color:var(--muted);fon
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-14x.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-14y.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -291,15 +296,19 @@ function browse(arts){
     const issues=byVol[v];
     const vArts=arts.filter(a=>a.vol===v);
     const yrs=[...new Set(issues.map(i=>i.year))].join('، ');
-    html+=`<details class="vol"${open||Object.keys(byVol).length===1?' open':''}>
+    const done=issues.filter(i=>i.status!=='planned').length;
+    const full=done===issues.length;
+    html+=`<details class="vol${done?'':' pend'}"${open||done?((open||Object.keys(byVol).length===1)?' open':''):''}>
       <summary>ساڵی ${v} <span style="color:var(--muted);font-weight:400">· ${yrs}</span>
-      <span class="n">${issues.length} ژمارە</span><span class="n">${vArts.length} بابەت</span></summary>`;
+      ${full?'<span class="n ok">تەواو ✓</span>':`<span class="n">${done}/${issues.length} ژمارە</span>`}
+      <span class="n">${vArts.length} بابەت</span></summary>`;
     issues.forEach(iss=>{
       const items=arts.filter(a=>a.vol===iss.vol&&a.issue===iss.issue);
-      html+=`<details class="iss"${open?' open':''}>
-        <summary>ژمارە ${iss.issue} <span style="color:var(--muted);font-weight:400">· ${iss.month} ${iss.year}</span>
-        <span class="n">${items.length}</span></summary><div class="arts">`;
-      if(!items.length) html+='<div class="empty" style="padding:14px">هیچ بابەتێک نییە</div>';
+      const plan=iss.status==='planned';
+      html+=`<details class="iss${plan?' pend':''}"${open&&!plan?' open':''}>
+        <summary>ژمارە ${iss.issue} <span style="color:var(--muted);font-weight:400">· ${iss.month||''} ${iss.year||''}</span>
+        ${plan?'<span class="n pl">نەهێنراوە</span>':`<span class="n">${items.length}</span>`}</summary><div class="arts">`;
+      if(!items.length) html+=`<div class="empty" style="padding:14px">${plan?esc(iss.note||'هێشتا زیاد نەکراوە'):'هیچ بابەتێک نییە'}</div>`;
       let lastParent='';
       items.forEach(a=>{
         if(a.parent&&a.parent!==lastParent){html+=`<div class="grp">${esc(a.parent)}</div>`;}
@@ -317,7 +326,8 @@ function browse(arts){
     html+='</details>';
   });
   L.innerHTML=html||'<div class="empty">هیچ نییە</div>';
-  $('n').textContent=arts.length; $('nlab').textContent='بابەت لە '+D.issues.length+' ژمارەدا';
+  $('n').textContent=arts.length;
+  $('nlab').textContent='بابەت لە '+D.issues.filter(i=>i.status!=='planned').length+' ژمارەدا';
 }
 
 function paintArts(arts, withText){
