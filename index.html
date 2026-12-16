@@ -118,7 +118,8 @@ mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
 .arow:hover{background:var(--soft)}
 .arow .nm{font-weight:600;font-size:1.02rem}
 .arow .alias{color:var(--muted);font-size:.84rem}
-.arow .alt{color:var(--muted);font-size:.86rem;font-weight:400;opacity:.78;margin-inline-start:6px}
+.arow .alt{color:var(--muted);font-size:.86rem;font-weight:400;opacity:.78;margin-inline-start:6px;line-height:1.5}
+.arow>span:first-child{min-width:0}
 .arow .right{margin-inline-start:auto;display:flex;gap:7px;align-items:center}
 .pill{border-radius:20px;padding:1px 10px;font-size:.76rem;background:var(--chip);color:var(--muted)}
 .pill.has{background:#e3f0ea;color:#2f6b52;font-weight:600}
@@ -197,7 +198,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-15ay.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-15az.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -410,11 +411,11 @@ function paintBios(_ignored){
     const vars=(MERGED_OF[k]||[]);
     const seenV={}; seenV[norm(k)]=1;
     const vshow=vars.filter(x=>{const z=norm(x); if(seenV[z])return false; seenV[z]=1; return true;});
-    const alias=b&&b.names?b.names.filter(x=>!seenV[norm(x)]).join('، '):'';
+    const alias=b&&b.names?b.names.filter(x=>{const z=norm(x); if(seenV[z])return false; seenV[z]=1; return true;}):[];
+    const allAlt=vshow.concat(alias);
     html+=`<div class="arow" onclick="openAuthor('${k.replace(/'/g,"\\'")}')">
-      <span><span class="nm">${hl(k)}</span>${vshow.length
-        ?`<span class="alt">(${vshow.map(x=>hl(x)).join('، ')})</span>`:''}
-      ${alias?`<div class="alias">${esc(alias)}</div>`:''}</span>
+      <span><span class="nm">${hl(k)}</span>${allAlt.length
+        ?`<span class="alt">(${allAlt.map(x=>hl(x)).join('، ')})</span>`:''}</span>
       <span class="right">
         <span class="pill">${n} بابەت</span>
         <span class="pill ${b?(b.kind==='bio'?'has':'part'):'no'}">${b
