@@ -118,6 +118,7 @@ mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
 .arow:hover{background:var(--soft)}
 .arow .nm{font-weight:600;font-size:1.02rem}
 .arow .alias{color:var(--muted);font-size:.84rem}
+.att{font-style:normal;color:var(--muted);opacity:.7;font-size:.86em}
 .arow .alt{color:var(--muted);font-size:.86rem;font-weight:400;opacity:.78;margin-inline-start:6px;line-height:1.5}
 .arow>span:first-child{min-width:0}
 .arow .right{margin-inline-start:auto;display:flex;gap:7px;align-items:center}
@@ -198,7 +199,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-15ba.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-15bd.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -332,7 +333,8 @@ function browse(arts){
         html+=`<div class="row${a.parent?' sub':''}" onclick="openRd(${a.id})">
           <span class="no">${a.parent?'•':(a.num||'·')}</span>
           <span><span class="tt">${hl(a.title)}</span>
-          ${a.author?` <span class="au">— ${hl(a.author_key||a.author)}</span>`:''}
+          ${(a.author||a.author_key)&&a.author_key!=='بێ واژوو'
+            ?` <span class="au">— ${hl(a.author_key||a.author)}</span>`:''}
           ${a.tr&&a.tr!=='نا'?' <span class="tag tr" style="font-size:.7rem">و</span>':''}
           ${a.research?' <span class="badge-res">✓</span>':''}
           ${a.src==='t11'?' <span class="tag ix">لە پێڕستەوە</span>':''}</span>
@@ -357,7 +359,8 @@ function paintArts(arts, withText){
       if(i>-1){const s=Math.max(0,i-150);snip=(s?'… ':'')+a.text.slice(s,i+380)+' …';}}
     return `<div class="item">
       <div class="ttl" onclick="openRd(${a.id})">${hl(a.title)}</div>
-      ${a.author?`<div class="au">${hl(a.author)}</div>`:''}
+      ${(a.author||(a.author_key&&a.author_key!=='بێ واژوو'))
+        ?`<div class="au">${hl(a.author||a.author_key)}</div>`:''}
       <div class="meta">ساڵی ${a.vol}، ژمارە ${a.issue}، ${a.month} ${a.year}${a.pages?'، ل'+a.pages:''}
         · ${a.text.length.toLocaleString()} پیت${a.parent?' · لە «'+esc(a.parent)+'»':''}</div>
       <div class="tags">
@@ -514,7 +517,7 @@ function openTag(i){
   $('rdB').innerHTML='<div class="tlist">'+items.map(a=>
     `<div class="trow" onclick="openRd(${a.id})">
        <span><span class="tt">${esc(a.title)}</span>
-       ${a.author_key?` <span class="au">— ${esc(a.author_key)}</span>`:''}</span>
+       ${a.author_key&&a.author_key!=='بێ واژوو'?` <span class="au">— ${esc(a.author_key)}</span>`:''}</span>
        <span class="mt">ساڵی ${a.vol}، ژ${a.issue}${a.pages?'، ل'+a.pages:''}</span>
      </div>`).join('')+'</div>';
   $('ov').classList.add('on');document.body.style.overflow='hidden';
