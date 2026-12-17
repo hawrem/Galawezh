@@ -31,18 +31,32 @@ def toks(t):
 INIT = ('ئا', 'ئی', 'ئو')   # after TIGHT, ئێ->ئی and ئۆ->ئو
 
 
-def loose(w):
+def keys(w):
+    """Fold keys for a word, most specific first.
+
+    The hamza forms carry the vowel in a second letter (ئێـ, ئیـ, ئاـ) while
+    the printed orthography writes a bare ا and lets the following و or ی do
+    the work. So ئێمە drops two characters and ایمە must drop two as well,
+    or the two never meet. Where that is uncertain both keys are offered.
+    """
     w = re.sub('یی', 'ی', re.sub('وو', 'و', w.translate(TIGHT)))
     if w.startswith('آ'):
-        return 'ا' + w[1:]
+        return ['ا' + w[1:]]
     for p in INIT:
         if w.startswith(p):
-            return 'ا' + w[2:]
-    return w
+            return ['ا' + w[2:]]
+    if w.startswith('ا'):
+        return (['ا' + w[2:], 'ا' + w[1:]] if len(w) > 2 and w[1] in 'وی'
+                else ['ا' + w[1:]])
+    return [w]
+
+
+def loose(w):
+    return keys(w)[0]
 
 
 class Normaliser:
-    def __init__(self, articles, min_n=4, min_share=.90):
+    def __init__(self, articles, min_n=1, min_share=.90):
         self.lex = collections.defaultdict(collections.Counter)
         self.bi, self.fw = collections.Counter(), collections.Counter()
         for a in articles:
@@ -67,9 +81,11 @@ class Normaliser:
         self.how = collections.Counter()
 
     def resolve(self, w, prev, nxt):
-        f = loose(w)
-        if f in self.single:
-            return self.single[f], 'single'
+        ks = keys(w)
+        for f in ks:
+            if f in self.single:
+                return self.single[f], 'single'
+        f = next((k for k in ks if k in self.cands), ks[0])
         cs = self.cands.get(f)
         if not cs:
             # not in the corpus at all: still apply the deterministic آ rule
