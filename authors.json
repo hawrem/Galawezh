@@ -1,0 +1,4699 @@
+{
+ "note": "پەڕگەی سەرچاوەی نووسەران. فاکت لەگەڵ سەرچاوەکەی، بێ پەخشان. پلە و درێژیی ژیاننامە لێرەدا تۆمار ناکرێن — دوای تەواوبوونی هەموو دەرچوونەکە دیاری ئەکرێن.",
+ "as_of": {
+  "articles": 929,
+  "issues_transcribed": 40,
+  "issues_total_estimated": 101
+ },
+ "authors": [
+  {
+   "key": "پیرەمێرد",
+   "variants": [],
+   "real_name": "پیرەمێرد",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 31,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "ئەڵێ نزیکەی ١٩١١ ژمارەیەکی «بانگی کورد»ی بینیوە و ئەو کاتە بە تورکی ئەینووسی",
+     "ref": "ساڵ ٥ ژمارە ٥، ل١١"
+    },
+    {
+     "fact": "نوسخەی غەزەتەکەی لە «جەمیل»ی خوشکەزایەوە دەست کەوتووە",
+     "ref": "ساڵ ٥ ژمارە ٥، ل١١"
+    },
+    {
+     "fact": "لە ئامانجنامەی پێنج ساڵەیدا مێژووی چاپخانە و ڕۆژنامەگەریی خۆی ئەگێڕێتەوە",
+     "ref": "ساڵ ٥ ژمارە ١"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 3033,
+    "page": "بەرگی ١١، ل116",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "محەمەد ئەمین زەکی بەگ",
+   "variants": [],
+   "real_name": "محەمەدئەمین زەکی",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 27,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 11593,
+    "page": "بەرگی ١١، ل281",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "سەلام",
+   "variants": [],
+   "real_name": "سەلام",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 26,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 3133,
+    "page": "بەرگی ١١، ل184",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "تۆفیق وەهبی",
+   "variants": [
+    "تۆفیق وەهبی بەگ"
+   ],
+   "real_name": "تۆفیق وەهبی",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 23,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 5689,
+    "page": "بەرگی ١١، ل119",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "شێخ محەمەدی خاڵ",
+   "variants": [
+    "شێخ محەمەد ئەفەندی خاڵ"
+   ],
+   "real_name": "شێخ محەمەدی خاڵ",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 21,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 2980,
+    "page": "بەرگی ١١، ل303",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "گۆران",
+   "variants": [],
+   "real_name": "گۆران",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 20,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 3186,
+    "page": "بەرگی ١١، ل257",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "فائیق بێکەس",
+   "variants": [
+    "بێکەس",
+    "ف. بێکەس",
+    "فائق بێکەس",
+    "فائیق (بێکەس)",
+    "فایەق بێکەس"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 16,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "لەسەر خۆی ئەڵێ: «ئەوەتەی لە گەلاوێژا بەشی لێکۆڵینەوە تەرخان کراوە من زۆر تووشی دەردی سەری و ناخۆشی بووم»",
+     "ref": "ساڵ ٥ ژمارە ٧، ل٦٢"
+    },
+    {
+     "fact": "پێنج کەسایەتی وەک پێوەری دادوەریی ئەدەبی ناو ئەبا: زێوەر، بێخود، پیرەمێرد، سەلام، شێخ نووری",
+     "ref": "ساڵ ٥ ژمارە ٥، ل٥١"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1489,
+    "page": 113,
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "عەلائوددین سەجادی",
+   "variants": [
+    "ع.",
+    "عەلائەدین سەجادی"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 15,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 2919,
+    "page": "بەرگی ١١، ل181",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ئیبراهیم ئەحمەد",
+   "variants": [
+    "ن. أ."
+   ],
+   "real_name": "ئیبراهیم کوڕی ئەحمەدی فەتاح",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 12,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 3524,
+    "page": "بەرگی ١١، ل109",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "فەرامەرز",
+   "variants": [
+    "ر. ن.",
+    "ڕ. ن",
+    "ڕەشید نەجیب"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 12,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1380,
+    "page": "بەرگی ١١، ل159",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "موسطەفا شێخ نیعمەتوڵڵا",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 12,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "فائیق هۆشیار",
+   "variants": [
+    "ف. ه",
+    "ف. هۆشیار",
+    "فائیق هوشیار"
+   ],
+   "real_name": "فائیق (فایەق) هوشیار",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 11,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 2156,
+    "page": "بەرگی ١١، ل241",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "حامید فەرەج",
+   "variants": [
+    "ح. ف",
+    "ح. فەرەج"
+   ],
+   "real_name": "حامید فەرەج",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 10,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 3163,
+    "page": "بەرگی ١١، ل139",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "فاضڵ محەمەد",
+   "variants": [
+    "ف. محەمەد"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 10,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ڕەفیق حیلمی",
+   "variants": [
+    "ڕەفیق حیلمی بەگ"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 10,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1269,
+    "page": "بەرگی ١١، ل١٦٤",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ع. چالاک",
+   "variants": [
+    "عەبدوڵڵا جەوهەر"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 9,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 737,
+    "page": 211,
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "محەمەد شاکر فەتاح",
+   "variants": [],
+   "real_name": "شاکر فەتاح",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 9,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 2589,
+    "page": "بەرگی ١١، ل186",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ئیبراهیم نادری",
+   "variants": [
+    "أ. ف. نادری",
+    "أ. نادری",
+    "ئ. ف. نادری",
+    "ئ. نادری"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "partial",
+   "articles_so_far": 7,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "لە کرماشانەوە نووسیویەتی",
+     "ref": "ساڵ ٥ ژمارە ٤، ل١٩"
+    },
+    {
+     "fact": "لە لیستی باوەڕ پێ کراوانی گەلاوێژدا وەک نوێنەری کرماشان ناو براوە: خیابانی سپە، سەلمان خادم",
+     "ref": "ساڵ ٥ ژمارە ٥ و ٧، پاش ل٧٢"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ئەحمەد ڕەفیق",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 7,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "دوکتۆر عەبدولڕەحمان",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 7,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 678,
+    "page": "بەرگی ١١، ل٢٢٣",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "طاهیر هاشمی",
+   "variants": [
+    "سەیید طاهیر هاشمی"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "partial",
+   "articles_so_far": 7,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "لە دەورەت ئاواوە نووسیویەتی",
+     "ref": "ساڵ ٥ ژمارە ٧، ل٣١"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عەلی کەمال",
+   "variants": [
+    "عەلی کەمال باپیر"
+   ],
+   "real_name": "عەلی کەمال باپیر",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 7,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "ڕەفیق چالاک سێ خزمەتی بۆ ئەژمێرێ، یەکەمیان ئەوەی نەیهێشت گەلاوێژ بکووژێتەوە",
+     "ref": "ساڵ ٥ ژمارە ٤، ل١"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 2418,
+    "page": "بەرگی ١١، ل233",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ئ. ب. هەوری",
+   "variants": [
+    "أ. ب. هەوری",
+    "ب. هەوری",
+    "هەوری"
+   ],
+   "real_name": "ئەبووبەکر کوڕی شێخ جەلالی شێخ تەها",
+   "dates": "١٩١٢–١٩٧٩",
+   "status": "identified",
+   "articles_so_far": 6,
+   "facts": [
+    {
+     "fact": "لەدایکبووی ١٩١٢ لە گوندی چنارە، نزیک دەربەندیخان",
+     "source": "ckb.wikipedia + zaniary",
+     "confidence": "two-sources"
+    },
+    {
+     "fact": "سەرەتای فێربوونی نووسینی لای باوکی بووە",
+     "source": "ckb.wikipedia + zaniary",
+     "confidence": "two-sources"
+    },
+    {
+     "fact": "ساڵی ١٩٢٥ ماڵیان گواستووەتەوە سلێمانی",
+     "source": "ckb.wikipedia + zaniary",
+     "confidence": "two-sources"
+    },
+    {
+     "fact": "ساڵی ١٩٢٦ لە قوتابخانەی زانستیی شەوان، پاشان قوتابخانەی سەرەتایی و ناوەندی",
+     "source": "ckb.wikipedia + zaniary",
+     "confidence": "two-sources"
+    },
+    {
+     "fact": "ساڵی ١٩٣٥ چووەتە خانەی مامۆستایانی سەرەتایی لە بەغدا؛ ١٩٣٨ تەواوی کردووە",
+     "source": "ckb.wikipedia + zaniary",
+     "confidence": "two-sources"
+    },
+    {
+     "fact": "مامۆستایی لە هەڵەبجە دەست پێ کردووە",
+     "source": "ckb.wikipedia + zaniary",
+     "confidence": "two-sources"
+    },
+    {
+     "fact": "لە قوتابخانەکانی ئەیووبییە و فەیسەڵییەی سلێمانی کاری کردووە",
+     "source": "ckb.wikipedia + zaniary",
+     "confidence": "two-sources"
+    },
+    {
+     "fact": "بەڕێوەبەری قوتابخانەی سوورداش بووە",
+     "source": "ckb.wikipedia + zaniary",
+     "confidence": "two-sources"
+    },
+    {
+     "fact": "ساڵی ١٩٤٥ گەڕاوەتەوە سلێمانی؛ ١٩٤٩ بووەتە بەڕێوەبەری کانی ئاسکان؛ ١٩٦٩ خانەنشین کراوە",
+     "source": "ckb.wikipedia + zaniary",
+     "confidence": "two-sources"
+    },
+    {
+     "fact": "لە سلێمانی کۆچی دوایی کردووە",
+     "source": "ckb.wikipedia + zaniary",
+     "confidence": "two-sources"
+    },
+    {
+     "fact": "بەرهەم: «دڵداری و پەیمانپەروەری»، شانۆگەریی حەوت پەردەیی",
+     "source": "ckb.wikipedia + zaniary",
+     "confidence": "two-sources"
+    },
+    {
+     "fact": "بەرهەم: «بووکی ژێر دەواری ڕەش»، چیرۆکی دراماتیکی",
+     "source": "ckb.wikipedia + zaniary",
+     "confidence": "two-sources"
+    },
+    {
+     "fact": "بەرهەم: «زینەت خان»، شانۆگەریی دوو پەردەیی",
+     "source": "ckb.wikipedia + zaniary",
+     "confidence": "two-sources"
+    },
+    {
+     "fact": "بەرهەم: «ڕۆژانی دێرین» (١٩٢٥–١٩٥٨)، یاداشت",
+     "source": "ckb.wikipedia + zaniary",
+     "confidence": "two-sources"
+    },
+    {
+     "fact": "زۆربەی کارەکانی پەخشان و شانۆگەری و یاداشتن، لەگەڵ شیعری لیریک",
+     "source": "ckb.wikipedia + zaniary",
+     "confidence": "two-sources"
+    }
+   ],
+   "in_journal": [
+    {
+     "fact": "شیعری «یادی وەتەن» لە ساڵ ٥ ژمارە ١دا بڵاو کراوەتەوە و بووەتە دەستپێکی چوار قۆناغی مشتومڕ",
+     "ref": "ساڵ ٥ ژمارە ١"
+    },
+    {
+     "fact": "وەڵامی ڕەخنەی ف. بێکەسی داوەتەوە؛ بەرگری لە زمانی خۆماڵی وەک کەرەستەی ئەدەبی ئەکا",
+     "ref": "ساڵ ٥ ژمارە ٤، ل٦٢"
+    },
+    {
+     "fact": "بەرگی ١١ تەنیا «ئ. ب. هەوری، هەوری» تۆمار ئەکا؛ هیچ ناوی ڕاستەقینە نادا",
+     "ref": "پێڕستی بەرگی ١١"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://ckb.wikipedia.org/wiki/%DA%BE%DB%95%D9%88%D8%B1%DB%8C_(%D8%B4%D8%A7%D8%B9%DB%8C%D8%B1)",
+     "claims": "ژیاننامە، خوێندن، کار، بەرهەمەکان",
+     "retrieved": "2026-12-16",
+     "caveat": "ویکیپیدیای کوردی — سەرچاوەی ناوخۆیی کەمە"
+    },
+    {
+     "url": "https://zaniary.com/blog/624edd4ba3696",
+     "claims": "ژیاننامە و دەقەکانی",
+     "retrieved": "2026-12-16",
+     "caveat": "سەرچاوەی سەرەکی دیاری نەکراوە"
+    }
+   ],
+   "open": [
+    "بەرگی ١١ تەنیا «ئ. ب. هەوری، هەوری». ناوی تەواو لە سەرچاوەی دەرەکییەوە پێویستە.",
+    "سەرچاوە دەرەکییەکان «هۆنراوەی ١٩٣٩» ناو ئەبەن — ئایا لە گەلاوێژی ساڵی ١دا بڵاو کراوەتەوە؟ بە تەواوبوونی ساڵەکانی ١–٣ ئەکرێ پشتڕاست بکرێتەوە."
+   ],
+   "t11": null,
+   "cross_refs": [
+    {
+     "ref": "ساڵ ٥ ژمارە ٥، ل٥١–٥٤",
+     "what": "ڕەخنەی بێکەس لەسەر «ئەرض سێ بەشە: ئاو، گڵ، کا» و وتەی «ئێمە کە منداڵ بووین لە مەکتەبا خوێندوومانە ئەرض دوو بەشە» — ئەم ڕەخنەیە هێزێکی پیشەیی وەرئەگرێ کاتێ ئەزانین هەوری خۆی بەڕێوەبەری قوتابخانەی سەرەتایی بووە."
+    },
+    {
+     "ref": "ساڵ ٥ ژمارەکانی ١، ٢، ٤، ٥",
+     "what": "چوار قۆناغی مشتومڕی بێکەس–هەوری، درێژترین زنجیرەی ڕەخنەیی لەم کۆرپەسەدا."
+    }
+   ]
+  },
+  {
+   "key": "ئاری",
+   "variants": [
+    "ئە. ئاری",
+    "ناری"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 6,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "ناوی ڕاستەقینە: مەلا کاکە حەمە",
+     "ref": "ساڵ ٥ ژمارە ٤، ل٦٦"
+    },
+    {
+     "fact": "لەدایکبووی ١٨٧١ لە دێی ئادەلان، دەشتی شەلێر، ناوچەی خوان",
+     "ref": "ساڵ ٥ ژمارە ٤، ل٦٦"
+    },
+    {
+     "fact": "لە حوجرەی فەقێیان خوێندوویەتی؛ لە دێی بێڵووی خاکی مەریوان تەدریسی کردووە",
+     "ref": "ساڵ ٥ ژمارە ٤، ل٦٦"
+    },
+    {
+     "fact": "لە ١٩٤٤دا لە تەمەنی ٧٣ ساڵیدا کۆچی دوایی کردووە",
+     "ref": "ساڵ ٥ ژمارە ٤، ل٦٦"
+    },
+    {
+     "fact": "گەلاوێژ بە «تاقە هاوبیر و هاوڕێی ماوەی نالی و سالم و کوردی»ی ناو ئەبا",
+     "ref": "ساڵ ٥ ژمارە ٤، ل٦٦"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1014,
+    "page": "بەرگی ١١، ل٣٢٦",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "زێوەر",
+   "variants": [],
+   "real_name": "زێوەر",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 6,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 3719,
+    "page": "بەرگی ١١، ل173",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "کچە کورد",
+   "variants": [
+    "شن. شەماڵ",
+    "ن. س",
+    "کچە کورد (ب. س.)",
+    "گەلاوێژ ئەحمەد خواجە"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 6,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 321,
+    "page": "بەرگی ١١، ل252",
+    "origin": "t11",
+    "kind": "unidentified"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "یوونس ڕەئووف",
+   "variants": [
+    "دڵدار",
+    "یوونس ڕەئووف (دڵدار)"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 6,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1435,
+    "page": 152,
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "صالح قەفتان",
+   "variants": [],
+   "real_name": "صاڵح قەفتان",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 5,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1888,
+    "page": "بەرگی ١١، ل200",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ع. و. نووری",
+   "variants": [
+    "ع. د. نووری"
+   ],
+   "real_name": "ع. و. نووری",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 5,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1128,
+    "page": "بەرگی ١١، ل214",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "م. عەلی مەدهۆش",
+   "variants": [
+    "مەدهۆش"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 5,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1141,
+    "page": "بەرگی ١١، ل٢٧٠",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "مەولەوی",
+   "variants": [],
+   "real_name": "سەید عەبدولڕەحیمی تاوەگۆزی (مەعدوومی)",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 5,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 477,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ڕەفیق چالاک",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 5,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "لە یافای فەلەستینەوە نووسیویەتی",
+     "ref": "ساڵ ٥ ژمارە ٤، ل١"
+    },
+    {
+     "fact": "بابەتەکەی پێشکەش بە ڕەفیق حیلمی کردووە",
+     "ref": "ساڵ ٥ ژمارە ٤، ل١"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 7625,
+    "page": "بەرگی ١١، ل160",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ئەحمەد عەزیز",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 4,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ئەڵماس",
+   "variants": [
+    "دڵسۆز"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 4,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 615,
+    "page": "بەرگی ١١، ل١٥٥",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "بابا عەلی",
+   "variants": [],
+   "real_name": "باباعەلی",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 4,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 3955,
+    "page": "بەرگی ١١، ل101",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "سەیدیی هەورامی",
+   "variants": [
+    "سەیدی"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 4,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 559,
+    "page": "",
+    "origin": "vol11",
+    "kind": "ref"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "صالح عەبدوڵڵا یووسفی",
+   "variants": [
+    "صالح یووسفی"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 4,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عەلی یاسین دهۆکی",
+   "variants": [
+    "عەلی باسکی دهۆکی"
+   ],
+   "real_name": "عەلی یاسین دهۆکی",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 4,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "وەرگێڕی زنجیرەی مەمی ئالان؛ لە دهۆک",
+     "ref": "ساڵ ٥ ژمارەکانی ١، ٢، ٤، ٦"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 12,
+    "page": "بەرگی ١١، ل236",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "فائیق زێوەر",
+   "variants": [
+    "فائیق (زێوەر)"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 4,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [
+    "ئایا هەمان کەسی «زێوەر»ە یان کەسێکی جیاوازە؟ بەرگی ١١ گۆرانیی پیرەمەگروونی بەمە ئەدا، چاپکراوە بە فائیق بێکەسی ئەدا."
+   ],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "محەمەد ئەمین کاردۆخی",
+   "variants": [
+    "م. کاردۆخی",
+    "محەمەد ئەمین کاردۆخی نەقشبەندی"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 4,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1109,
+    "page": 272,
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "محەمەد ڕەسووڵ هاوار",
+   "variants": [
+    "م. هاوار",
+    "هاوار",
+    "هاوار / شەوکەت محەممەد"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 4,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 901,
+    "page": 280,
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "مەلای جزیری",
+   "variants": [],
+   "real_name": "شێخ ئەحمەد کوڕی شێخ محەمەدی جزیری",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 4,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 808,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ڕەمزی قەزاز",
+   "variants": [],
+   "real_name": "ڕەمزی قەزاز",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 4,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 2177,
+    "page": "بەرگی ١١، ل167",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "أ. ح. هەردی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [
+    "ناسنامە یەکلا نەکراوەتەوە؛ پەیوەندی بە ئەحمەد هەردییەوە ناڕوونە."
+   ],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "بێخود",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 958,
+    "page": "بەرگی ١١، ل112",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "جوبران خەلیل جوبران",
+   "variants": [],
+   "real_name": "جبران خليل جبران / Kahlil Gibran",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 698,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "حاجی قادری کۆیی",
+   "variants": [],
+   "real_name": "حاجی قادری کۆیی",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 947,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "حوزنی موکریانی",
+   "variants": [
+    "حوسێن حوزنی موکریانی"
+   ],
+   "real_name": "حووزنی موکریانی",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 2762,
+    "page": "بەرگی ١١، ل149",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "حەسەن فەهمی جاف",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1225,
+    "page": "بەرگی ١١، ل١٤٣",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "دوکتور ئیبراهیم حیلمی",
+   "variants": [],
+   "real_name": "ئیبراهیم کوڕی فەتاح کوڕی قادر کوڕی حاجی مەلا ڕەسووڵ",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1883,
+    "page": "بەرگی ١١، ل٩٥–٩٦",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "دوکتۆر عەبدولڕەحمان عەبدوڵڵا",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [
+    "شوێن لە چاپکراوەدا ئەگۆڕێ: «سلێمانی» (ژمارە ٥) و «کەرکووک» (ژمارە ٧). ئایا گواستراوەتەوە؟"
+   ],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ش. موحی",
+   "variants": [
+    "شەهابولدین موحی"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عومەر قەزاز",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عەبدولموحسین هۆشیاری هەورامانی",
+   "variants": [
+    "عەبدولموحسین هۆشیار"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 274,
+    "page": 230,
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "قانیع",
+   "variants": [],
+   "real_name": "قانع",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 2249,
+    "page": "بەرگی ١١، ل250",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "لاوی بادینی",
+   "variants": [],
+   "real_name": "لاوی بادینی",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 587,
+    "page": "بەرگی ١١، ل261",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "محەممەد تۆفیق",
+   "variants": [
+    "محەمەد تۆفیق"
+   ],
+   "real_name": "محەمەد تۆفیق",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1577,
+    "page": "بەرگی ١١، ل289",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "میرزا صارف",
+   "variants": [
+    "میرزا مارف"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 966,
+    "page": "بەرگی ١١، ل٢٧٥",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "میرزا محەمەد ئەمین مەنگوڕی",
+   "variants": [
+    "مەنگوڕی"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "partial",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "چاپکراوە ناوی نانووسێ؛ ناوەکە تەنیا لە بەرگی ١١ەوە دێت",
+     "ref": "ساڵ ٥ ژمارە ٥، ل٤٢"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ناجی عەبباسی",
+   "variants": [
+    "تامی عەبباسی",
+    "ن. ع.",
+    "ناجی عەباس",
+    "نامی عەبباسی"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "partial",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "پەراوێزەکانی بە «ن. ع.» واژوو ئەکا",
+     "ref": "ساڵ ٥ ژمارەکانی ٥ و ٧"
+    },
+    {
+     "fact": "داوا لە ئەمین زەکی بەگ و تۆفیق وەهبی بەگ ئەکا هەڵەکانی مینۆرسکی ڕاست بکەنەوە",
+     "ref": "ساڵ ٥ ژمارە ٥، ل١"
+    }
+   ],
+   "links": [],
+   "open": [
+    "چاپکراوە «نامی» (٣ جار) و «تامی» (١ جار)؛ بەرگی ١١ «ناجی». «ن. ع.» لەگەڵ نامی و ناجیدا ئەگونجێ. یەکلا نەکراوەتەوە."
+   ],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "نالی",
+   "variants": [],
+   "real_name": "مەلا خدری کوڕی ئەحمەدی شاوەیسی ئاڵی بەگی میکایلی",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 770,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "پێرسی شێللی",
+   "variants": [
+    "شێللی"
+   ],
+   "real_name": "Percy Bysshe Shelley",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 3,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 808,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ئەخۆل",
+   "variants": [],
+   "real_name": "ئەحمەد کوڕی دەروێش کوڕی عەبدوڵڵا",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 929,
+    "page": "بەرگی ١١، ل٩٢–٩٣",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ئەنتۆن چێخۆڤ",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ئەنوەر بەرواری",
+   "variants": [
+    "ئەنوەر شێخ طاهیر",
+    "ئەنوەر شێخ طاهیر بەرواری"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "partial",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "ناوی تەواو لە چاپکراوەدا: ئەنوەر شێخ طاهیر بەرواری، لە ئامێدی",
+     "ref": "ساڵ ٥ ژمارە ٤، ل٤٠"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "بەندی ڕۆژبەیانی",
+   "variants": [
+    "ئەفەندیی ڕۆژبەیانی",
+    "ج. ب. ڕۆژبەیانی",
+    "جەمیل بەندی ڕۆژبەیانی"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 10993,
+    "page": "بەرگی ١١، ل122",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "بەنگینە",
+   "variants": [],
+   "real_name": "فەیزوڵڵا کوڕی باقر کوڕی ئەحمەد",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 821,
+    "page": "بەرگی ١١، ل١٠٨–١٠٩",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "بەکر عومەر فەهمی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "جیم",
+   "variants": [],
+   "real_name": "جیم",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 29,
+    "page": "بەرگی ١١، ل138",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "جەمال بەگی عیرفان",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "جەمال خەفاف",
+   "variants": [
+    "ج. خەفاف"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [
+    "جیاوازە لە قادر صالح خەفاف؛ هەردووکیان لە ساڵی ٥دا بڵاو ئەکەنەوە."
+   ],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "حەسەن شێخ مەعرووف",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "سالم",
+   "variants": [],
+   "real_name": "عەبدولڕەحمان بەگی ساحێبقران",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 734,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "شێرزاد",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "صافی",
+   "variants": [
+    "کاک موسطەفا"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "partial",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "چاپکراوە: کاک موسطەفا، لە دێی ئێران، خۆشناوەتی",
+     "ref": "ساڵ ٥ ژمارە ٣"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "صالح حەیدەری",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 960,
+    "page": "بەرگی ١١، ل١٩٦",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ع. أ.",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ع. ع.",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 87,
+    "page": "بەرگی ١١، ل212",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "عەبدولقادر قەزاز",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عەلی عیرفان",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عەلی کەمال بەگ",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "فائیق کاکە ئەمین",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "فانی",
+   "variants": [
+    "مەحموود ئاغای فانی",
+    "مەحموود ئاغای ڕەسووڵ ئاغا",
+    "مەمەند ئاغای فانی",
+    "مەمەند ئاغای ڕەسووڵ ئاغا"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "چاپکراوە: مەحموود ئاغای ڕەسووڵ ئاغای قائیمقام",
+     "ref": "ساڵ ٥ ژمارە ٧، ل٣٤؛ ساڵ ٥ ژمارە ٣"
+    },
+    {
+     "fact": "لە دێی مەرگەی پشدەر دائەنیشێ",
+     "ref": "ساڵ ٥ ژمارە ٧، ل٣٤"
+    }
+   ],
+   "links": [],
+   "open": [
+    "چاپکراوە هەمیشە «مەحموود»، بەرگی ١١ هەمیشە «مەمەند». دوو جار لە دوو ژماردا. ناوی باوک و پیشە یەکن."
+   ],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1930,
+    "page": "بەرگی ١١، ل246",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ق. قەزاز",
+   "variants": [
+    "عەبدولقادر قزاز"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 22,
+    "page": "بەرگی ١١، ل248",
+    "origin": "t11",
+    "kind": "ref"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "محەمەد تۆفیق وێردی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 916,
+    "page": "بەرگی ١١، ل٢٩٠",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "محەمەد عەبدولغەفوور دڵشاد",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 546,
+    "page": 298,
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "محەمەد قەرەداغی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 735,
+    "page": "بەرگی ١١، ل٢٩٩",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "محەمەد ڕەمزی",
+   "variants": [
+    "م. ڕەمزی"
+   ],
+   "real_name": "ڕەمزی مەعرووف",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1999,
+    "page": "بەرگی ١١، ل168",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "موسطەفا بەگی کوردی",
+   "variants": [
+    "کوردی"
+   ],
+   "real_name": "مستەفا بەگی ساحێبقران",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 523,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "موسطەفا صەفوەت",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "مەحموود حەسەن",
+   "variants": [],
+   "real_name": "مەحموود حەسەن",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1990,
+    "page": "بەرگی ١١، ل321",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ناجی عەبباس",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1009,
+    "page": 329,
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "نووری ئەحمەد",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "نەژاد عەبدوڵڵا ع.",
+   "variants": [
+    "نەژاد ع. ع."
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1129,
+    "page": 340,
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "پەروین",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 739,
+    "page": 115,
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "گیوی موکریانی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1207,
+    "page": "بەرگی ١١، ل٢٦٠",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "یەدوڵڵا ڕەضائی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "partial",
+   "articles_so_far": 2,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "لە گیلانی غەربەوە نووسیویەتی؛ بە زاراوەی کەلهوڕی",
+     "ref": "ساڵ ٥ ژمارە ٧، ل٢٩"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "أ. شاکرلی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "أ. ڕەواندزی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ئ. ئەحمەد",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ئ. خ.",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ئاراز",
+   "variants": [
+    "دڵدار",
+    "یوونس ڕەئووف"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "بەرگی ١١ ناسنامەی وەک دڵدار تۆمار ئەکا",
+     "ref": "ساڵ ٥ ژمارە ٤، ل٤٩"
+    },
+    {
+     "fact": "شیعری «ئەی لاو»ی لە کۆبوونەوەی نەورۆزی بەغدا، ٢٢ی مارتی ١٩٤٤، خوێندراوەتەوە",
+     "ref": "ساڵ ٥ ژمارە ٤، ل٤٢"
+    },
+    {
+     "fact": "لە هەمان کۆبوونەوەدا «ئەی ڕەقیب» وەک گۆرانیی میللی دوو جار پێشکەش کراوە",
+     "ref": "ساڵ ٥ ژمارە ٤، ل٤٢"
+    },
+    {
+     "fact": "بەرگی ١١ بە دڵدار / یوونس ڕەئووفی تۆمار ئەکا؛ چاپکراوە «بەغدا: ئاراز»",
+     "ref": "ساڵ ٥ ژمارە ٥، ل٣٤"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 2415,
+    "page": "بەرگی ١١، ل152",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ئامینە",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ئـ. ف. نادری",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ئیبراهیم هۆشیار",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ئێمی سیاو",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ئەحمەد بەگی کۆماسی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "partial",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "بە تێبینیی ئیدارە: «بە نەخوێندەواری هاتۆتە دنیاوە هەر وەها بەو جۆرەش سەری ناوەتەوە»",
+     "ref": "ساڵ ٥ ژمارە ٧، ل٣٧"
+    },
+    {
+     "fact": "لە دێی بەردە سپی، ناوچەی کۆماسی",
+     "ref": "ساڵ ٥ ژمارە ٧، ل٣٧"
+    },
+    {
+     "fact": "دەقەکەی لە ڕێی مەلا عەبدولڕەحیمەوە گەیشتووەتە گەلاوێژ",
+     "ref": "ساڵ ٥ ژمارە ٧، ل٣٧"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ئەحمەدی خانی",
+   "variants": [],
+   "real_name": "ئەحمەدێ خانی",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 711,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ئەدەب",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ئەلبێر سەرلاند",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 865,
+    "page": "",
+    "origin": "web",
+    "kind": "unidentified"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ئەلێکساندەر دومای بچووک",
+   "variants": [],
+   "real_name": "Alexandre Dumas fils",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 638,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ئەناتۆل فرانس",
+   "variants": [],
+   "real_name": "Anatole France (Jacques Anatole Thibault)",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 737,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ئەندرێ شێنیێ",
+   "variants": [],
+   "real_name": "André Marie Chénier",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 705,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ئەنوەر حەسەن",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ئەووەڵ",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ب. أ.",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ب. ع. ی.",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "بابا عەلی بێدار",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "بەکر بەگی ئەرزى",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "بەکر عومەر یەحیا",
+   "variants": [
+    "ب. ع. دلێر",
+    "ب. ع. ی"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "بەکر فەتحوڵڵا",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "تۆفیق ئەمینییان",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "تۆفیق عەبدوڵڵا قزڵجی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "تۆماس جێفەرسۆن",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "تۆماس مۆر",
+   "variants": [],
+   "real_name": "Thomas Moore",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 880,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ج. ب. ڕۆژبەیانی",
+   "variants": [
+    "جەمیل بەندی ڕۆژبەیانی"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 917,
+    "page": "بەرگی ١١، ل١٢٢",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "جۆکڵ ئاغای دزەیی",
+   "variants": [],
+   "real_name": "جووکل ئاغای دزەیی",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1069,
+    "page": "بەرگی ١١، ل137",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "جەلال شەریف",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "حەریق",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "حەسەن عەبدولقادر",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "حەمە ئاغای دەربەند فەقەرە",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "حەمە ڕەشید",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "حەمەڕەش",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "خالد نەقشبەندی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "خۆرشید",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 160,
+    "page": "بەرگی ١١، ل151",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "خەطیب موحییەددین",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1071,
+    "page": "بەرگی ١١، ل٣٠٨",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "دوکتور واشنگتۆن پێت",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 432,
+    "page": "",
+    "origin": "web",
+    "kind": "unidentified"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "دڵزار",
+   "variants": [
+    "ئەحمەد دڵزار"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 2422,
+    "page": "بەرگی ١١، ل153",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "دۆستی دێرینی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "دێوەر",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ر. م.",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "سالار",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "سی. جی. ئێدمۆندز",
+   "variants": [],
+   "real_name": "Cecil John Edmonds",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1178,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "سەید ئەحمەد مەظڵووم",
+   "variants": [
+    "سەیید ئەحمەد مەظلووم"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "partial",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "لە بەرزنجەوە نووسیویەتی",
+     "ref": "ساڵ ٥ ژمارە ٧، ل٣٨"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "سەید فەتاحی جەباری",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "شوکری فەضلی",
+   "variants": [],
+   "real_name": "شوکری کوڕی مەحموود ئاغای کوڕی ئەحمەد ئاغا",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1336,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "شێخ ئەحمەد شێخ غەنی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "شێخ عوسمان نەقشبەندی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 684,
+    "page": 220,
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "شێخ عەبدولڕەحمانی مەولانا وا",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "صابیر ئیسماعیل",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1206,
+    "page": "بەرگی ١١، ل١٩٤",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "صافی هیرانی",
+   "variants": [],
+   "real_name": "صافی",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 598,
+    "page": "بەرگی ١١، ل195",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "صالح یووسفی",
+   "variants": [
+    "صالح عەبدوڵڵا یووسفی"
+   ],
+   "real_name": "صاڵح عەبدوڵڵا یووسفی",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 2187,
+    "page": "بەرگی ١١، ل198",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "طاهیر ئەحمەد",
+   "variants": [
+    "طاهیر ئەحمەد حەوێزی"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "طاهیر بەگ",
+   "variants": [],
+   "real_name": "طاهیر بەگی کوڕی عوصمان پاشای جاف",
+   "dates": null,
+   "status": "from-journal",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 658,
+    "page": "",
+    "origin": "gelawej",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "طاهیر سەیدزادەی هاشمی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "طاهیر عارف",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "partial",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "لە قەڵادزێوە نووسیویەتی",
+     "ref": "ساڵ ٥ ژمارە ٧، ل٢٠"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ع. ح.",
+   "variants": [
+    "ع. ح"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 23,
+    "page": "بەرگی ١١، ل210",
+    "origin": "t11",
+    "kind": "ref"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ع. ساسان",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ع. ش. (دڵگیر) ڕەواندزی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 63,
+    "page": 212,
+    "origin": "vol11",
+    "kind": "unidentified"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ع. ع. شەرەن",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ع. گۆڤان",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عاصیم حەیدەری",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1044,
+    "page": "بەرگی ١١، ل٢١٥",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "عوسمان عەونی بەقاڵ",
+   "variants": [
+    "عوصمان عەونی بەقاڵ"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عوصمان ئیبراهیم",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عوصمان صەبری",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عوصمان موسطەفا",
+   "variants": [
+    "عوسمان موسطەفا خۆشناو"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عوصمان میران قادر بەگ خۆشناو",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عومەر خەییام",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عومەری",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عەبدولصەمەد محەمەد",
+   "variants": [
+    "عەبدولصەمەد حاجی محەمەد"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عەبدولمەجید شێخ جەلال",
+   "variants": [],
+   "real_name": "عەبدولمەجید شێخ جەلال",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 12,
+    "page": "بەرگی ١١، ل229",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "عەبدوڵڵا دەروێش",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "partial",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "لە پێنجوێنەوە نووسیویەتی",
+     "ref": "ساڵ ٥ ژمارە ٤، ل٣٢"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عەبدوڵڵا ڕەزایی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عەلی بێدار",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "عەلی عەبدوڵڵا",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 248,
+    "page": "بەرگی ١١، ل٢٢٨",
+    "origin": "t11",
+    "kind": "unidentified"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ف. ع. بێدار",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ف. محەمەد",
+   "variants": [
+    "فاضل محەمەد عیرفان",
+    "فاضڵ محەمەد"
+   ],
+   "real_name": "فازڵ محەمەد عیرفان",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1607,
+    "page": "بەرگی ١١، ل240",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "فائیز",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "فازڵ نیزامەددین",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "فرانک ڕاڵف",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 394,
+    "page": "",
+    "origin": "web",
+    "kind": "unidentified"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "قادر صالح خەفاف",
+   "variants": [
+    "قادر خەفاف"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 568,
+    "page": "بەرگی ١١، ل250",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "قوتابییەک",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "قەدری جان",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ل. ن.",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 78,
+    "page": 261,
+    "origin": "vol11",
+    "kind": "unidentified"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "لامارتین",
+   "variants": [],
+   "real_name": "Alphonse de Lamartine",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 698,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "لۆرد ئەڤیبێری",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "لیۆ تۆڵستۆی",
+   "variants": [],
+   "real_name": "Лев Николаевич Толстой / Leo Tolstoy",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 767,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "م. ع. مەدهۆش",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "م. مەحموود",
+   "variants": [
+    "محەمەد قودسی"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "م. مەدهۆش",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "م. نووری",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1904,
+    "page": "بەرگی ١١، ل277",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "م. کاروومی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "محەممەد مەزهەر",
+   "variants": [],
+   "real_name": "محەمەد مەڤێهر «بێدار»",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 2644,
+    "page": "بەرگی ١١، ل300",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "محەمەد ئەرجومەند نازەنین",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "محەمەد ئەمین بەگی کەریم بەگ",
+   "variants": [
+    "محەمەدئەمین کەریم بەگی جاف"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "محەمەد ئەمین مەعرووف",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "محەمەد ئەمین کەریم بەگ جاف",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "محەمەد خورشید",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "محەمەد خورشید سیاهـ مەنصووری",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "محەمەد کەریم قارە",
+   "variants": [
+    "محەمەد کەریم قادر"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "موخلیص",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "partial",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "لە شیعرەکەی خۆیدا: تیرەی سەنجاوی، پیشەی مەلا، لیوای هەولێر",
+     "ref": "ساڵ ٥ ژمارە ٥، ل٣٨"
+    },
+    {
+     "fact": "ناحییەی قوشتەپە، دێی دووسەرە",
+     "ref": "ساڵ ٥ ژمارە ٥، ل٣٨"
+    },
+    {
+     "fact": "دەقەکەی لە ڕێی محەمەد شێخ ڕەشیدەوە گەیشتووەتە گەلاوێژ",
+     "ref": "ساڵ ٥ ژمارە ٥، ل٣٨"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "موسطەفا سەید ئەحمەد",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "موسطەفا قادر",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "موفتیی پێنجوێن",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "مووسا صەدر",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "میرزا عارف",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "مەجید دارا",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 12,
+    "page": "بەرگی ١١، ل319",
+    "origin": "t11",
+    "kind": "unidentified"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "مەحجووبی ناو",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "مەحموود ئازادی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "مەحموود خاوەر",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "مەحوی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "مەردی پیرە",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "مەلا خاکی",
+   "variants": [],
+   "real_name": "مەلا محەمەدی خاکی",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 972,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "مەلا صادق",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "partial",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [
+    {
+     "fact": "بە تێبینیی ئیدارە: لە دانیشتووانی شاری کەرکووک",
+     "ref": "ساڵ ٥ ژمارە ٧، ل٤١"
+    }
+   ],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ن. س. (کچە کوردێک)",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ن. عومەری",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ن. م.",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "نامی عەبباسی",
+   "variants": [
+    "تامی عەبباسی",
+    "ن. ع.",
+    "ناجی عەباس",
+    "ناجی عەبباسی"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 19,
+    "page": "بەرگی ١١، ل329",
+    "origin": "t11",
+    "kind": "ref"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "نامیق عەبباسی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "نووری بابا عەلی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "نووری جان",
+   "variants": [],
+   "real_name": "عەبدوڕەحمان محەمەد نوورجان",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1171,
+    "page": "بەرگی ١١، ل٢٣٠–٢٣١",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "نووری محەمەد شاکر فەتاح",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "نووری مەجید سەلیم هۆشیار",
+   "variants": [
+    "نووری مەجید سەلیم"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 647,
+    "page": 338,
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "نووری ڕەشید",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "نیوتۆن جۆزێف",
+   "variants": [],
+   "real_name": "بە گومان: Joseph Fort Newton",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 1175,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "نەجموددین",
+   "variants": [],
+   "real_name": "نەجمەدین",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 182,
+    "page": "بەرگی ١١، ل339",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "نەجموددین مەلا",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "هانس کریستیان ئەندەرسن",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "هانس کریستیان ئەندەرسۆن",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "هاودەرد",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 12,
+    "page": "بەرگی ١١، ل343",
+    "origin": "t11",
+    "kind": "unidentified"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "هێمن بێ ناو",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "هێمن شاڵی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 557,
+    "page": "بەرگی ١١، ل٣٤٣",
+    "origin": "vol11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "هەوایر",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ویلیام هـ. دەیڤیس",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "وەفایی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "وەلی دێوانە",
+   "variants": [],
+   "real_name": "وەلید کوڕی کوێخا محەمەد",
+   "dates": null,
+   "status": "web-sourced",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 714,
+    "page": "",
+    "origin": "web",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "پرشنگ و نەشمیل",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 322,
+    "page": "بەرگی ١١",
+    "origin": "vol11",
+    "kind": "ref"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "پشکۆ",
+   "variants": [
+    "محەمەد قەرەداخی"
+   ],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "پۆل ئێرنست",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "چرۆ",
+   "variants": [],
+   "real_name": "چرۆ",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 33,
+    "page": "بەرگی ١١، ل139",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ڕودیارد کیپلینگ",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ڕەشید مەستی",
+   "variants": [],
+   "real_name": "ڕەشید مەستی",
+   "dates": null,
+   "status": "t11-derived",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": {
+    "has_bio_text": true,
+    "chars": 678,
+    "page": "بەرگی ١١، ل155",
+    "origin": "t11",
+    "kind": "bio"
+   },
+   "cross_refs": []
+  },
+  {
+   "key": "ڕەفیق عەفراوی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ڕەمزی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ژنە جافێک",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ڤیکتۆر هۆگۆ",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "ک...",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "کارڵ هامبرۆ",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "کچە کوردێک",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "کەمال عەزمی بابان",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "گۆڤان",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "یەدوڵڵای ڕەضائی",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [],
+   "t11": null,
+   "cross_refs": []
+  },
+  {
+   "key": "پەریخان یا ملک",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": "unidentified",
+   "articles_so_far": 0,
+   "facts": [],
+   "in_journal": [],
+   "links": [],
+   "open": [
+    "گەلاوێژ ئەڵێ کچێکی کوردی خوێندەوارە و ئەم چیرۆکەی بە ئینگلیزی لە کتێبە چاپ کراوەکەیدا نووسیوە (ساڵ ٥ ژمارە ٥، ل٥٥). هیچ پشتڕاستکردنەوەیەک بۆ بوونی نووسەرێکی ژنی کورد بەو ناوە لەو سەردەمەدا نەدۆزرایەوە.",
+    "ئەگەرەکان: (١) ناوەکە شێواوە؛ (٢) سەرچاوەکە ناکوردییە و چوارچێوەکە دروست کراوە؛ (٣) کتێبێکی ونبوو هەیە. ئەگەر سێیەم ڕاست بێ، یەکەم کتێبی ئینگلیزیی ژنێکی کوردە."
+   ],
+   "cross_refs": [
+    {
+     "ref": "ساڵ ٥ ژمارە ٥، ل٥٥–٧١",
+     "what": "وەرگێڕ: قادر صالح خەفاف"
+    }
+   ],
+   "t11": null
+  }
+ ]
+}
