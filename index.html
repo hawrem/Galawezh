@@ -199,7 +199,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-19ct.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-19cu.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -296,8 +296,9 @@ function stats(arts,bios){
   const w=norm(Q).split(/\s+/)[0];
   let hits=0; D.articles.forEach(a=>{let i=0;while((i=a._s.indexOf(w,i))!==-1){hits++;i+=w.length;}});
   b.hidden=false;
+  const nDos=bios.filter(x=>x.kind==='dossier').length, nBio=bios.length-nDos;
   b.innerHTML='«<b>'+esc(Q)+'</b>» — <b>'+arts.length+'</b> وتار ('+hits+' جار لە دەقدا) · <b>'+
-    bios.length+'</b> ژیاننامە';
+    nBio+'</b> ژیاننامە'+(nDos?' · <b>'+nDos+'</b> فاکتی گەلاوێژ':'');
 }
 
 function browse(arts){
@@ -423,6 +424,7 @@ function paintBios(_ignored){
         <span class="pill">${n} بابەت</span>
         <span class="pill ${b?(b.kind==='bio'?'has':'part'):'no'}">${b
           ?(b.kind==='unidentified'?(b.origin==='web'?'ناسراو نەکرا':'بەرگی ١١: نەناسرایەوە')
+            :b.kind==='dossier'?'فاکتی گەلاوێژ'
             :b.kind==='ref'?'ناسێنراوە'
             :b.origin==='web'?(b.foreign?'ژیاننامە (بێگانە)':'ژیاننامە (وێب)')
             :b.origin==='gelawej'?'ژیاننامە (گەلاوێژ)':'ژیاننامە هەیە')
@@ -443,7 +445,9 @@ function openAuthor(key){
       ?` <span class="alt" style="font-size:.7em">(${vs.map(esc).join('، ')})</span>`:'');
   $('rdA').textContent=b&&b.real_name&&b.real_name!==key?b.real_name:'';
   $('rdS').innerHTML=(b
-      ? (b.origin==='web'
+      ? (b.kind==='dossier'
+          ? 'فاکتی تۆمارکراو لە خودی <b>گەلاوێژ</b>ەوە — <b>ژیاننامە نییە</b>؛ ژیاننامە دوای تەواوبوونی دەرچوونەکە ئەنووسرێ'
+        : b.origin==='web'
           ? (b.kind==='unidentified'
               ? '<span style="color:#9b2c1c">ئەم ناوە <b>ناسراو نەکرا</b> — نە لە بەرگی ١١دا و نە بە گەڕانی وێب</span>'
               : (b.foreign?'نووسەرێکی بێگانە — ':'')+'کورتە ژیاننامەیەکی کۆکراوە لە سەرچاوەی دەرەکییەوە — <b>نەک لە بەرگی ١١</b>')
