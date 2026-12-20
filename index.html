@@ -199,7 +199,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-19cu.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-19cw.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -218,7 +218,7 @@ function norm(s){return (s||'').replace(DROP,'')
   .replace(/[\u0643\u06a9]/g,'\u06a9').replace(/[\u0695\u0631\u0691]/g,'\u0631')
   .replace(/[\u06b5\u0644]/g,'\u0644').replace(/[\u06c6\u0648\u06c7\u0624]/g,'\u0648')
   .replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627').replace(/\s+/g,' ').toLowerCase();}
-function esc(s){return (s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
+function esc(s){return String(s==null?'':s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
 function hl(s){if(!Q)return esc(s);let o=esc(s);
   Q.split(/\s+/).filter(Boolean).forEach(t=>{try{
     o=o.replace(new RegExp('('+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi'),'<mark>$1</mark>');
@@ -438,8 +438,12 @@ function openAuthor(key){
   const main=canon(key);
   const fam=[main].concat(MERGED_OF[main]||[]);
   const arts=D.articles.filter(a=>fam.indexOf(a.author_key)>=0);
-  const b=D.bios.find(x=>fam.indexOf(x.author_key)>=0)
-        ||D.bios.find(x=>(x.names||[]).some(nn=>fam.indexOf(nn)>=0));
+  // prefer a full biography over a pointer/dossier stub, whatever the order
+  const RANKB={bio:0,dossier:1,ref:2,unidentified:3};
+  const cand=D.bios.filter(x=>fam.indexOf(x.author_key)>=0
+                           ||(x.names||[]).some(nn=>fam.indexOf(nn)>=0));
+  cand.sort((x,y)=>(RANKB[x.kind]??9)-(RANKB[y.kind]??9));
+  const b=cand[0];
   const vs=(MERGED_OF[main]||[]).filter(x=>norm(x)!==norm(main));
   $('rdT').innerHTML=esc(main)+(vs.length
       ?` <span class="alt" style="font-size:.7em">(${vs.map(esc).join('، ')})</span>`:'');
