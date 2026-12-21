@@ -160,10 +160,16 @@ WORD = {
 }
 
 # words that must never be rewritten (would be damaged by a stem rule)
-IND_KEEP = {'نزیک', 'نزیکە', 'نزیکی', 'نزیکەوە', 'بیکا', 'بیکە',
-            'بیکەن', 'بیکات', 'خەلیک', 'شەریک', 'تاریک', 'باریک',
-            'نیزیک', 'لیک', 'پیک', 'ریک', 'جیک', 'دیک', 'بیک'}
+IND_STEM = ('دایک', 'خەریک', 'ئەمەریک', 'امەریک', 'تاریک', 'مەلیک',
+            'باریک', 'نزیک', 'نیزیک', 'شەریک', 'بیکا', 'بیکە', 'بیکر',
+            'پەیک', 'ڕەفیک', 'رەفیک', 'فیزیک', 'موزیک', 'تەریک')
 
+
+def _ind_ok(w):
+    """-یک is the indefinite marker only if it is not part of the stem."""
+    if w.startswith(IND_STEM):
+        return False
+    return w.find('یک') >= 2
 KEEP = {
     'شەرم', 'شەرمن', 'شەرمەزار', 'شەریعەت', 'شەرت', 'شەراب', 'شەرابی',
     'کورت', 'کورتی', 'کوردی', 'کورد', 'کوردە', 'کوردان', 'کوردیک',
@@ -197,7 +203,7 @@ def _word(w):
         return w
     if w in WORD:
         return WORD[w]
-    if w not in IND_KEEP:
+    if _ind_ok(w):
         w = IND.sub(lambda k: 'ێک' + (k.group(1) or ''), w)
     for s in STEM_SORT:
         if w.startswith(s):
@@ -206,8 +212,8 @@ def _word(w):
                 continue
             if rest in SUF:
                 out = STEM[s] + rest
-                return out if out in IND_KEEP else IND.sub(
-                    lambda k: 'ێک' + (k.group(1) or ''), out)
+                return IND.sub(lambda k: 'ێک' + (k.group(1) or ''),
+                               out) if _ind_ok(out) else out
     return w
 
 
