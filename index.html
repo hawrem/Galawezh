@@ -199,7 +199,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-21dw.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-21dx.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -238,7 +238,8 @@ fetch('corpus.json').then(r=>r.json()).then(d=>{
   D=d;
   buildMerges();
   D.articles.forEach(a=>{a._s=norm([a.title,a.author,a.text,(a.form||[]).join(' '),
-    (a.subj||[]).join(' '),a.dial,a.note,a.year,a.month].join(' '));});
+    (a.subj||[]).join(' '),(a.form_raw||[]).join(' '),(a.subj_raw||[]).join(' '),
+    a.dial,a.note,a.year,a.month].join(' '));});
   D.bios.forEach(b=>{b._s=norm(b.author_key+' '+b.real_name+' '+b.text);});
   buildTags();
   const nTx=D.articles.filter(a=>a.src!=='t11').length;
