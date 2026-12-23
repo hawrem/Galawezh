@@ -199,6 +199,7 @@ details.vol.pend{border-left-color:var(--muted)}
     <button class="tab" data-m="art">وتارەکان · Articles <span class="b" id="cArt"></span></button>
     <button class="tab" data-m="bio">نووسەران · Authors <span class="b" id="cBio"></span></button>
     <button class="tab" data-m="topic">بابەتەکان · Topics</button>
+    <button class="tab" data-m="trn">وەرگێڕان · Translators <span class="b" id="cTrn"></span></button>
   </div>
   <div class="stats" id="stats" hidden></div>
   <div class="bar">
@@ -216,7 +217,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-23gn.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-23go.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -328,6 +329,7 @@ function run(){
   $('expand').style.display=MODE==='browse'?'':'none';
   if(MODE==='browse') return browse(arts);
   if(MODE==='topic')  return paintTopics();
+  if(MODE==='trn')    return paintTrn();
   if(MODE==='bio')    return paintBios();
   return paintArts(arts, true);
 }
@@ -559,12 +561,86 @@ function openAuthor(key){
 }
 
 function setQ(t){Q=t;$('q').value=t;run();window.scrollTo(0,0);}
+function paintTrn(){
+  const L=$('list'), nq=norm(Q);
+  const anum=k=>(D.author_n&&D.author_n[k])||null;
+  const INST={'گەلاوێژ':1,'ئیدارەی گەلاوێژ':1,'بێ واژوو':1};
+  const tot={}, trn={}, about={};
+  D.articles.forEach(a=>{
+    const k=a.author_key?canon(a.author_key):''; if(!k) return;
+    tot[k]=(tot[k]||0)+1;
+    if(a.tr==='بەڵێ') trn[k]=(trn[k]||0)+1;
+    if((a.subj||[]).indexOf('وەرگێڕان')>=0) about[k]=(about[k]||0)+1;
+  });
+  const onTr=D.articles.filter(a=>(a.subj||[]).indexOf('وەرگێڕان')>=0)
+    .sort((x,y)=>String(x.vol).padStart(2,'0').localeCompare(String(y.vol).padStart(2,'0'))
+       || String(x.issue).padStart(2,'0').localeCompare(String(y.issue).padStart(2,'0')));
+  const hit=t=>!nq||norm(t).includes(nq);
+  let html='', shown=0;
+
+  // ---- A. those who wrote ON translation ----
+  const aKeys=Object.keys(about).sort((a,b)=>(INST[a]?1:0)-(INST[b]?1:0)||about[b]-about[a]);
+  const aRows=aKeys.filter(k=>hit(k)||onTr.some(a=>canon(a.author_key||'')===k&&hit(a.title)));
+  if(aRows.length){
+    html+=`<div class="tgroup"><h3>نووسین لە سەر وەرگێڕان · Writing on translation</h3>
+      <div class="hint">ئەو کەسانەی لە خودی وەرگێڕان دواون — نەک ئەوانەی تەنیا وەرگێڕاویانە · ${AD(onTr.length)} بابەت</div>`;
+    aRows.forEach(k=>{ shown++;
+      const mine=onTr.filter(a=>canon(a.author_key||'')===k);
+      html+=`<div class="arow" onclick="openAuthor('${k.replace(/'/g,"\\'")}')">
+        <span class="anum">${anum(k)?('#'+AD(anum(k))):''}</span>
+        <span><span class="nm">${hl(k)}</span>
+          <span class="alt">${mine.map(a=>esc(a.title)).join(' · ')}</span></span>
+        <span class="right">
+          <span class="pill has">${AD(about[k])} لە سەر وەرگێڕان</span>
+          ${trn[k]?`<span class="pill">${AD(trn[k])} وەرگێڕان</span>`:''}
+          ${INST[k]?`<span class="pill inst" title="واژووی گۆڤارەکە خۆی">واژووی ئیدارە</span>`:''}
+        </span></div>`;});
+    html+=`</div>`;
+  }
+
+  // ---- B. the translators, ranked ----
+  const bKeys=Object.keys(trn).filter(k=>!INST[k]&&!about[k])
+    .sort((a,b)=>trn[b]-trn[a]||tot[b]-tot[a]||a.localeCompare(b));
+  const bRows=bKeys.filter(k=>hit(k));
+  if(bRows.length){
+    html+=`<div class="tgroup"><h3>وەرگێڕەکان · The translators</h3>
+      <div class="hint">بە پێی ژمارەی وەرگێڕانەکانیان ڕیز کراون · ${AD(bRows.length)} وەرگێڕ</div>`;
+    bRows.forEach((k,i)=>{ shown++;
+      html+=`<div class="arow" onclick="openAuthor('${k.replace(/'/g,"\\'")}')">
+        <span class="anum">${anum(k)?('#'+AD(anum(k))):''}</span>
+        <span><span class="nm">${hl(k)}</span></span>
+        <span class="right">
+          <span class="pill has">${AD(trn[k])} وەرگێڕان</span>
+          <span class="pill">لە ${AD(tot[k])} بابەت</span>
+        </span></div>`;});
+    html+=`</div>`;
+  }
+
+  // ---- C. unsigned and institutional ----
+  const cKeys=Object.keys(trn).filter(k=>INST[k]&&!about[k]);
+  if(cKeys.length&&!nq){
+    html+=`<div class="tgroup"><h3>وەرگێڕانی بێ واژوو · Unattributed translations</h3>
+      <div class="hint">وەرگێڕانی بڵاوکراوە بێ ناوی وەرگێڕ، یان بە واژووی خودی گۆڤارەکەوە</div>`;
+    cKeys.sort((a,b)=>trn[b]-trn[a]).forEach(k=>{
+      html+=`<div class="arow" onclick="openAuthor('${k.replace(/'/g,"\\'")}')">
+        <span class="anum"></span><span><span class="nm">${hl(k)}</span></span>
+        <span class="right"><span class="pill">${AD(trn[k])} وەرگێڕان</span>
+        <span class="pill inst">واژووی ئیدارە</span></span></div>`;});
+    html+=`</div>`;
+  }
+  L.innerHTML=html||'<div class="empty">هیچ وەرگێڕێک نەدۆزرایەوە</div>';
+  $('n').textContent=AD(shown); $('nlab').textContent='وەرگێڕ';
+}
+
 function paintTopics(){
   const L=$('list');
   const nq=norm(Q);
   let shown=0, html='';
   KINDS.forEach(k=>{
     let rows=TAGS.filter(t=>t.kind===k.k);
+    // "وەرگێڕان" as a genre duplicates the Translation facet exactly; the article list
+    // already hides it there, so keep one authoritative translation count.
+    if(k.k==='form') rows=rows.filter(t=>t.value!=='وەرگێڕان');
     if(nq) rows=rows.filter(t=>norm(t.value).includes(nq));
     if(!rows.length) return;
     shown+=rows.length;
