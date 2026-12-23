@@ -42,3 +42,18 @@ searches can be rerun; recovering these passages later means re-reading all 101 
   where it is, for comparison and for the argument about the index, never for reuse.
 - Tiers, target lengths, or anything that presumes the run is complete.
 - Composed sentences. If it reads like a biography, it is in the wrong file.
+
+## Author numbers are frozen (from 2026-12-22)
+
+Numbers 1-463 are permanent identifiers, not a ranking, and were
+frozen so that a marked-up list stays valid. Earlier numberings
+(557, 572, 555, 545) are dead; anything marked against them must be
+re-resolved by name.
+
+Rules for any later pass:
+- Never renumber. Do not re-sort by article count.
+- A new author takes `numbering.next`, which is then incremented.
+- On a merge the survivor keeps its number; the absorbed number goes
+  into `retired` as {old_number: surviving_key}. Numbers are never reused.
+- Source-text authors (`role: source_author`) and the three
+  institutional bylines are not numbered.

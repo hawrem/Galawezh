@@ -12572,10 +12572,18 @@
   }
  ],
  "numbering": {
-  "scheme": "1..463",
-  "sorted_by": "articles desc, then key",
-  "assigned": "2026-12-22",
-  "note": "ژمارەی جێگیری نووسەران بۆ ئاماژەپێکردن. دامەزراوەکان ژمارەیان نییە.",
-  "excludes": "source-text authors (role=source_author) and institutional bylines"
- }
+  "scheme": "stable",
+  "frozen_on": "2026-12-22",
+  "assigned": 463,
+  "max": 463,
+  "next": 464,
+  "rule": "Numbers are permanent identifiers, not a ranking. Never renumber. A new author takes numbering.next, which is then incremented. When two entries are merged, the surviving entry keeps its own number and the absorbed number is recorded in 'retired' pointing at the survivor, so an older note citing it still resolves. Numbers are never reused. Source-text authors (role=source_author) and institutional bylines are not numbered.",
+  "superseded": [
+   "557",
+   "572",
+   "555",
+   "545"
+  ]
+ },
+ "retired": {}
 }
