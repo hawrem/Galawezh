@@ -118,6 +118,7 @@ mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
 .arow:hover{background:var(--soft)}
 .arow .nm{font-weight:600;font-size:1.02rem}
 .pill.posth{background:#f6e7e3;border-color:#e0c3bb;color:#9b2c1c}
+.pill.inst{background:#eef1f6;border-color:#c9d2e0;color:#3f5675}
 .kbio{margin:10px 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:#fcfbf7}
 .kbio-h{font-weight:700;font-size:.82rem;color:var(--muted);margin-bottom:6px}
 .kbio-t{white-space:pre-wrap;line-height:1.9}
@@ -215,7 +216,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-23fm.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-23fn.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -455,7 +456,9 @@ function paintBios(_ignored){
     return norm(k+' '+vars).includes(nq) || (b && norm(b.text+' '+(b.real_name||'')).includes(nq));
   });
   names.sort((x,y)=>x.localeCompare(y,'ckb'));
-  $('n').textContent=names.length; $('nlab').textContent='نووسەر';
+  const nPeople=names.filter(k=>anum(k)).length, nInst=names.length-nPeople;
+  $('n').textContent=nPeople;
+  $('nlab').textContent='نووسەر'+(nInst?' (+'+nInst+' واژووی ئیدارە)':'');
   if(!names.length){L.innerHTML='<div class="empty">هیچ نووسەرێک نەدۆزرایەوە</div>';return;}
   let html='<div class="alist">', last='';
   names.forEach(k=>{
@@ -474,6 +477,7 @@ function paintBios(_ignored){
       <span class="right">
         <span class="pill">${n} بابەت</span>
     ${posth(k)?`<span class="pill posth" title="بەرهەمی دوای مردن بڵاوکراوەتەوە">دووبارە بڵاوکراوە</span>`:''}
+    ${!anum(k)?`<span class="pill inst" title="واژووی گۆڤارەکە خۆی، نەک کەسێک">واژووی ئیدارە</span>`:''}
         <span class="pill ${b?(b.kind==='bio'?'has':'part'):'no'}">${b
           ?(b.kind==='unidentified'?(b.origin==='web'?'ناسراو نەکرا':'بەرگی ١١: نەناسرایەوە')
             :b.kind==='dossier'?'فاکتی گەلاوێژ'
