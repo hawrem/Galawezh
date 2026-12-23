@@ -216,7 +216,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-23fn.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-23fo.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -406,7 +406,7 @@ function paintArts(arts, withText){
       ${(a.author||(a.author_key&&a.author_key!=='بێ واژوو'))
         ?`<div class="au">${hl(a.author||a.author_key)}${a.src_author?'<span class="rolelab">وەرگێڕ</span>':''}</div>`:''}
       ${a.src_author?`<div class="au src">${hl(a.src_author)}<span class="rolelab">نووسەری دەقی سەرچاوە</span></div>`:''}
-      <div class="meta">ساڵی ${a.vol}، ژمارە ${a.issue}، ${a.month} ${a.year}${a.pages?'، ل'+a.pages:''}
+      <div class="meta">ساڵی ${AD(a.vol)}، ژمارە ${AD(a.issue)}، ${a.month} ${AD(a.year)}${a.pages?'، ل'+AD(a.pages):''}
         · ${a.text.length.toLocaleString()} پیت${a.parent?' · لە «'+esc(a.parent)+'»':''}</div>
       <div class="tags">
         ${a.tr&&a.tr!=='نا'?(()=>{const i=tagId('tr',a.tr);
@@ -435,6 +435,7 @@ function buildMerges(){
 }
 const canon=k=>MERGE[k]||k;
 const posth=k=>(D.posthumous&&D.posthumous[k])||null;
+const AD=s=>String(s==null?'':s).replace(/[0-9]/g,d=>'٠١٢٣٤٥٦٧٨٩'[+d]);
 
 function paintBios(_ignored){
   const L=$('list');
@@ -475,7 +476,7 @@ function paintBios(_ignored){
       <span><span class="nm">${hl(k)}</span>${allAlt.length
         ?`<span class="alt">(${allAlt.map(x=>hl(x)).join('، ')})</span>`:''}</span>
       <span class="right">
-        <span class="pill">${n} بابەت</span>
+        <span class="pill">${AD(n)} بابەت</span>
     ${posth(k)?`<span class="pill posth" title="بەرهەمی دوای مردن بڵاوکراوەتەوە">دووبارە بڵاوکراوە</span>`:''}
     ${!anum(k)?`<span class="pill inst" title="واژووی گۆڤارەکە خۆی، نەک کەسێک">واژووی ئیدارە</span>`:''}
         <span class="pill ${b?(b.kind==='bio'?'has':'part'):'no'}">${b
@@ -513,7 +514,7 @@ function openAuthor(key){
       +srcs.map(esc).join('، ')+'</div>':'';
   $('rdS').innerHTML=(b
       ? (b.kind==='bibliography'
-          ? 'پێڕستی بابەتەکانی لە بەرگی ١١دا ('+esc(b.page)+') — <b>ژیاننامە نییە</b>'
+          ? 'پێڕستی بابەتەکانی لە بەرگی ١١دا ('+esc(AD(b.page))+') — <b>ژیاننامە نییە</b>'
         : b.kind==='dossier'
           ? 'فاکتی تۆمارکراو لە خودی <b>گەلاوێژ</b>ەوە — <b>ژیاننامە نییە</b>؛ ژیاننامە دوای تەواوبوونی دەرچوونەکە ئەنووسرێ'
         : b.origin==='web'
@@ -525,23 +526,23 @@ function openAuthor(key){
           : (b.kind==='unidentified'
               ? '<span style="color:#9b2c1c">بەرگی ١١ ئەڵێ ئەم ناوە <b>نەناسرایەوە</b></span>'
               : b.kind==='ref'
-                ? 'ناساندنێکی کورت لە بەرگی ١١دا ('+esc(b.page)+')'
-                : 'ژیاننامە لە '+esc(b.page)))
+                ? 'ناساندنێکی کورت لە بەرگی ١١دا ('+esc(AD(b.page))+')'
+                : 'دەقی ژیاننامە لە '+esc(AD(b.page))))
         +(b.names&&b.names.length>1?' · ناوەکانی: '+esc(b.names.join('، ')):'')
       : '<span style="color:#9b2c1c">لە ژیاننامەکانی بەرگی ١١دا ژیاننامەی ئەم نووسەرە نەدۆزرایەوە</span>')
     +(b&&b.note?'<div style="margin-top:6px;color:#6a5526">'+esc(b.note)+'</div>':'')
     +(b&&b.source_note?'<div style="margin-top:6px;color:#6a5526;font-size:.85rem">'+esc(b.source_note)+'</div>':'')
     +phHtml+srcHtml;
   const kb=(D.bio_ku&&D.bio_ku[main])||null;
-  let body = kb ? '<div class="kbio"><div class="kbio-h">ژیاننامە</div>'
+  let body = kb ? '<div class="kbio"><div class="kbio-h">ژیاننامە — نووسراوی ئەم پڕۆژەیە لە داتای کۆرپوس و سەرچاوەکانەوە</div>'
       +'<div class="kbio-t">'+hl(kb)+'</div></div>' : '';
-  if(b) body += '<details class="v11src"><summary>دەقی بەرگی ١١ (وەک خۆی، لە دەرهێنانەکەوە)</summary>'
+  if(b) body += '<details class="v11src"><summary>دەقی خودی بەرگی ١١ — دەقێکی جیاوازە، وەک خۆی لە دەرهێنانەکەوە</summary>'
       +'<div style="white-space:pre-wrap">'+hl(b.text)+'</div></details>';
   if(b&&b.sources&&b.sources.length)
     body += '<div class="srcs"><b>سەرچاوەکان</b><ul>'
       + b.sources.map(x=>'<li>'+esc(x)+'</li>').join('') + '</ul></div>';
   const nTx2=arts.filter(a=>a.src!=='t11').length;
-  body += '<div class="works"><h4>بەرهەمەکانی لەم کۆرپوسەدا · '+nTx2
+  body += '<div class="works"><h4>بەرهەمەکانی لەم کۆرپوسەدا · '+AD(nTx2)
     +(arts.length-nTx2?' <span style="font-weight:400;color:var(--muted)">(+'+(arts.length-nTx2)+' لە پێڕستەوە)</span>':'')
     +'</h4><div class="tlist">'
     + arts.slice().sort((x,y)=>(+x.vol-+y.vol)||String(x.issue).localeCompare(String(y.issue),undefined,{numeric:true}))
@@ -551,7 +552,7 @@ function openAuthor(key){
         return `<div class="trow" onclick="openRd(${a.id})">
         <span><span class="tt">${esc(a.title)}</span>${forms?` <span class="wform">${esc(forms)}</span>`:''}${
           istr?` <span class="wtr">وەرگێڕان${a.src_author?'، لە '+esc(a.src_author):''}</span>`:''}</span>
-        <span class="mt">ساڵی ${a.vol}، ژ${a.issue}${a.pages?'، ل'+a.pages:''}</span>
+        <span class="mt">ساڵی ${AD(a.vol)}، ژ${AD(a.issue)}${a.pages?'، ل'+AD(a.pages):''}</span>
       </div>`;}).join('') + '</div></div>';
   $('rdB').innerHTML=body;
   $('ov').classList.add('on');document.body.style.overflow='hidden';
@@ -601,7 +602,7 @@ function openTag(i){
     `<div class="trow" onclick="openRd(${a.id})">
        <span><span class="tt">${esc(a.title)}</span>
        ${a.author_key&&a.author_key!=='بێ واژوو'?` <span class="au">— ${esc(a.author_key)}</span>`:''}</span>
-       <span class="mt">ساڵی ${a.vol}، ژ${a.issue}${a.pages?'، ل'+a.pages:''}</span>
+       <span class="mt">ساڵی ${AD(a.vol)}، ژ${AD(a.issue)}${a.pages?'، ل'+AD(a.pages):''}</span>
      </div>`).join('')+'</div>';
   $('ov').classList.add('on');document.body.style.overflow='hidden';
 }
