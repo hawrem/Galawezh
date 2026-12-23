@@ -118,6 +118,8 @@ mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
 .arow:hover{background:var(--soft)}
 .arow .nm{font-weight:600;font-size:1.02rem}
 .pill.posth{background:#f6e7e3;border-color:#e0c3bb;color:#9b2c1c}
+.trow .wform{font-size:.72rem;color:var(--muted);margin-inline-start:6px}
+.trow .wtr{font-size:.72rem;color:#6a5526;margin-inline-start:6px;border:1px solid var(--line);border-radius:4px;padding:0 4px}
 .au.src{color:#6a5526;opacity:.9}
 .au .rolelab,.au.src .rolelab{font-size:.68rem;color:var(--muted);margin-inline-start:6px;
   border:1px solid var(--line);border-radius:4px;padding:0 4px;white-space:nowrap}
@@ -208,7 +210,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-22fi.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-22fj.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -529,10 +531,15 @@ function openAuthor(key){
   body += '<div class="works"><h4>بەرهەمەکانی لەم کۆرپوسەدا · '+nTx2
     +(arts.length-nTx2?' <span style="font-weight:400;color:var(--muted)">(+'+(arts.length-nTx2)+' لە پێڕستەوە)</span>':'')
     +'</h4><div class="tlist">'
-    + arts.map(a=>`<div class="trow" onclick="openRd(${a.id})">
-        <span><span class="tt">${esc(a.title)}</span></span>
+    + arts.slice().sort((x,y)=>(+x.vol-+y.vol)||String(x.issue).localeCompare(String(y.issue),undefined,{numeric:true}))
+        .map(a=>{
+        const istr=a.tr&&String(a.tr).indexOf('بەڵێ')===0;
+        const forms=(a.form||[]).filter(f=>!(istr&&f==='وەرگێڕان')).slice(0,2).join('، ');
+        return `<div class="trow" onclick="openRd(${a.id})">
+        <span><span class="tt">${esc(a.title)}</span>${forms?` <span class="wform">${esc(forms)}</span>`:''}${
+          istr?` <span class="wtr">وەرگێڕان${a.src_author?'، لە '+esc(a.src_author):''}</span>`:''}</span>
         <span class="mt">ساڵی ${a.vol}، ژ${a.issue}${a.pages?'، ل'+a.pages:''}</span>
-      </div>`).join('') + '</div></div>';
+      </div>`;}).join('') + '</div></div>';
   $('rdB').innerHTML=body;
   $('ov').classList.add('on');document.body.style.overflow='hidden';
 }
