@@ -406,12 +406,13 @@
    "variants": [
     "ف. ه",
     "ف. هۆشیار",
-    "فائیق هوشیار"
+    "فائیق هوشیار",
+    "ف. هـ"
    ],
    "real_name": "فائیق (فایەق) هوشیار",
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 23,
+   "articles_so_far": 25,
    "facts": [],
    "in_journal": [],
    "links": [],
@@ -1188,12 +1189,13 @@
     "أ. ف. نادری",
     "أ. نادری",
     "ئ. ف. نادری",
-    "ئ. نادری"
+    "ئ. نادری",
+    "ئـ. ف. نادری"
    ],
    "real_name": null,
    "dates": null,
    "status": "partial",
-   "articles_so_far": 10,
+   "articles_so_far": 11,
    "facts": [],
    "in_journal": [
     {
@@ -1222,6 +1224,14 @@
     },
     {
      "fact": "یەکەم دەرکەوتن: ساڵ 4 ژمارە 5؛ دوایین: ساڵ 6 ژمارە 3؛ کۆی بابەت: 10",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "بابەتەکانی: فەلسەفە، کۆمەڵایەتی",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "یەکەم دەرکەوتن: ساڵ 3 ژمارە 11-12؛ دوایین: ساڵ 3 ژمارە 11-12؛ کۆی بابەت: 1",
      "ref": "کۆرپەس"
     }
    ],
@@ -1771,14 +1781,25 @@
   {
    "key": "م. عەلی مەدهۆش",
    "variants": [
-    "مەدهۆش"
+    "مەدهۆش",
+    "م. ع. مەدهۆش",
+    "م. مەدهۆش"
    ],
    "real_name": null,
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 7,
+   "articles_so_far": 9,
    "facts": [],
-   "in_journal": [],
+   "in_journal": [
+    {
+     "fact": "بابەتەکانی: دڵداری، ئەدەبی کوردی",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "یەکەم دەرکەوتن: ساڵ 4 ژمارە 12؛ دوایین: ساڵ 4 ژمارە 12؛ کۆی بابەت: 1",
+     "ref": "کۆرپەس"
+    }
+   ],
    "links": [],
    "open": [],
    "t11": {
@@ -2329,11 +2350,13 @@
   },
   {
    "key": "أ. ح. هەردی",
-   "variants": [],
+   "variants": [
+    "ئ. ح. هەردی"
+   ],
    "real_name": null,
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 4,
+   "articles_so_far": 5,
    "facts": [],
    "in_journal": [
     {
@@ -2342,6 +2365,18 @@
     },
     {
      "fact": "یەکەم دەرکەوتن: ساڵ 4 ژمارە 5؛ دوایین: ساڵ 4 ژمارە 9؛ کۆی بابەت: 3",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "لە چاپەکەدا بە «سلیمانی»ەوە واژوو کراوە",
+     "ref": "ساڵ 5 ژمارە 9"
+    },
+    {
+     "fact": "بابەتەکانی: کەسایەتی، کۆمەڵایەتی، پەروەردە، گەلاوێژ خۆی، ئەدەبی کوردی",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "یەکەم دەرکەوتن: ساڵ 5 ژمارە 9؛ دوایین: ساڵ 5 ژمارە 9؛ کۆی بابەت: 1",
      "ref": "کۆرپەس"
     }
    ],
@@ -3065,12 +3100,13 @@
   {
    "key": "ع. ع.",
    "variants": [
-    "ع. ع"
+    "ع. ع",
+    "ع . ع"
    ],
    "real_name": null,
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 3,
+   "articles_so_far": 4,
    "facts": [],
    "in_journal": [],
    "links": [],
@@ -3356,17 +3392,25 @@
   {
    "key": "محەمەد ڕەمزی",
    "variants": [
-    "م. ڕەمزی"
+    "م. ڕەمزی",
+    "ڕەمزی مەعروف",
+    "ڕەمزی وەهبی"
    ],
-   "real_name": "ڕەمزی مەعرووف",
+   "real_name": "محەمەد ڕەمزی مەعرووف وەهبی",
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 3,
-   "facts": [],
+   "articles_so_far": 8,
+   "facts": [
+    "بەرگی ١١: «ڕەمزی مەعرووف»، «ڕەمزی وەهبی» و «م. ڕەمزی» یەک کەسن"
+   ],
    "in_journal": [
     {
      "fact": "ڕەمزی» بە ناسناوی محەمەد ڕەمزی مەعرووف وەهبیش دائەنێ — و ئەویان لە ١٩٤٠دا مودیری ماڵی هەولێر بووە.",
      "ref": "ساڵ ٢ ژمارە ١-٢، ل٣٣–٣٥"
+    },
+    {
+     "fact": "ژیاننامەی تەواوی ساڵح زەکی بەگی ساحێبقڕان (١٨٨٦–١٩٤٤)، سێیەم و دوایین دەقی ئەم کەسایەتییە لە سێ ژمارەی یەک لە دوای یەکدا (ژمارە ١ ماتەمنامەی پەخشان، ژمارە ٢ شیعری ڕەمزی وەهبی).",
+     "ref": "ساڵ ٦ ژمارە ٣، ل١–٤"
     }
    ],
    "links": [],
@@ -3570,17 +3614,6 @@
    "t11": null,
    "cross_refs": [],
    "n": 118
-  },
-  {
-   "key": "ڕەمزی مەعروف",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 3,
-   "facts": [],
-   "in_journal": [],
-   "n": 119
   },
   {
    "key": "أ . شێرزاد",
@@ -3933,12 +3966,16 @@
   },
   {
    "key": "حەمدی",
-   "variants": [],
-   "real_name": null,
+   "variants": [
+    "ئەحمەد بەگی ساحێبقران"
+   ],
+   "real_name": "ئەحمەد بەگی ساحێبقران",
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 2,
-   "facts": [],
+   "articles_so_far": 3,
+   "facts": [
+    "بەرگی ١١: «حەمدی» = ئەحمەد بەگی ساحێبقران"
+   ],
    "in_journal": [
     {
      "fact": "غەزەلێکی کلاسیکی بە تەخەلوسی «حەمدی».",
@@ -4255,17 +4292,6 @@
    "facts": [],
    "in_journal": [],
    "n": 149
-  },
-  {
-   "key": "ف. هـ",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 2,
-   "facts": [],
-   "in_journal": [],
-   "n": 150
   },
   {
    "key": "فائیز",
@@ -5046,22 +5072,6 @@
    "n": 181
   },
   {
-   "key": "ڕەمزی وەهبی",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 2,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "ژیاننامەی تەواوی ساڵح زەکی بەگی ساحێبقڕان (١٨٨٦–١٩٤٤)، سێیەم و دوایین دەقی ئەم کەسایەتییە لە سێ ژمارەی یەک لە دوای یەکدا (ژمارە ١ ماتەمنامەی پەخشان، ژمارە ٢ شیعری ڕەمزی وەهبی).",
-     "ref": "ساڵ ٦ ژمارە ٣، ل١–٤"
-    }
-   ],
-   "n": 182
-  },
-  {
    "key": "کچە کوردێک",
    "variants": [],
    "real_name": null,
@@ -5137,12 +5147,13 @@
   {
    "key": "گۆڤان",
    "variants": [
-    "گوڤان"
+    "گوڤان",
+    "ع. گۆڤان"
    ],
    "real_name": null,
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 2,
+   "articles_so_far": 3,
    "facts": [],
    "in_journal": [
     {
@@ -5159,6 +5170,14 @@
     },
     {
      "fact": "یەکەم دەرکەوتن: ساڵ 6 ژمارە 2؛ دوایین: ساڵ 6 ژمارە 2؛ کۆی بابەت: 1",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "بابەتەکانی: زمان، ڕێنووس، پەروەردە، کورد و کوردستان",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "یەکەم دەرکەوتن: ساڵ 5 ژمارە 2؛ دوایین: ساڵ 5 ژمارە 2؛ کۆی بابەت: 1",
      "ref": "کۆرپەس"
     }
    ],
@@ -5283,34 +5302,6 @@
    "n": 191
   },
   {
-   "key": "ئ. ح. هەردی",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "dossier-only",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "لە چاپەکەدا بە «سلیمانی»ەوە واژوو کراوە",
-     "ref": "ساڵ 5 ژمارە 9"
-    },
-    {
-     "fact": "بابەتەکانی: کەسایەتی، کۆمەڵایەتی، پەروەردە، گەلاوێژ خۆی، ئەدەبی کوردی",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "یەکەم دەرکەوتن: ساڵ 5 ژمارە 9؛ دوایین: ساڵ 5 ژمارە 9؛ کۆی بابەت: 1",
-     "ref": "کۆرپەس"
-    }
-   ],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 192
-  },
-  {
    "key": "ئ. خ.",
    "variants": [],
    "real_name": null,
@@ -5408,30 +5399,6 @@
    "n": 196
   },
   {
-   "key": "ئـ. ف. نادری",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "بابەتەکانی: فەلسەفە، کۆمەڵایەتی",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "یەکەم دەرکەوتن: ساڵ 3 ژمارە 11-12؛ دوایین: ساڵ 3 ژمارە 11-12؛ کۆی بابەت: 1",
-     "ref": "کۆرپەس"
-    }
-   ],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 197
-  },
-  {
    "key": "ئیبراهیم هۆشیار",
    "variants": [],
    "real_name": null,
@@ -5518,17 +5485,6 @@
    "t11": null,
    "cross_refs": [],
    "n": 200
-  },
-  {
-   "key": "ئەحمەد بەگی ساحێبقران",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 201
   },
   {
    "key": "ئەحمەد بەگی کۆماسی",
@@ -6070,13 +6026,29 @@
   },
   {
    "key": "تاهیر ئەحمەد حەویزی",
-   "variants": [],
+   "variants": [
+    "طاهیر ئەحمەد",
+    "طاهیر ئەحمەد حەوێزی"
+   ],
    "real_name": null,
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 1,
+   "articles_so_far": 2,
    "facts": [],
-   "in_journal": [],
+   "in_journal": [
+    {
+     "fact": "لە چاپەکەدا بە «قەڵادزێ»ەوە واژوو کراوە",
+     "ref": "ساڵ 5 ژمارە 3"
+    },
+    {
+     "fact": "بابەتەکانی: ئەدەبی کوردی، کەسایەتی، مێژوو، دڵداری",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "یەکەم دەرکەوتن: ساڵ 5 ژمارە 3؛ دوایین: ساڵ 5 ژمارە 3؛ کۆی بابەت: 1",
+     "ref": "کۆرپەس"
+    }
+   ],
    "n": 227
   },
   {
@@ -7527,36 +7499,6 @@
    "n": 298
   },
   {
-   "key": "طاهیر ئەحمەد",
-   "variants": [
-    "طاهیر ئەحمەد حەوێزی"
-   ],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "لە چاپەکەدا بە «قەڵادزێ»ەوە واژوو کراوە",
-     "ref": "ساڵ 5 ژمارە 3"
-    },
-    {
-     "fact": "بابەتەکانی: ئەدەبی کوردی، کەسایەتی، مێژوو، دڵداری",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "یەکەم دەرکەوتن: ساڵ 5 ژمارە 3؛ دوایین: ساڵ 5 ژمارە 3؛ کۆی بابەت: 1",
-     "ref": "کۆرپەس"
-    }
-   ],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 299
-  },
-  {
    "key": "طاهیر سەیدزادەی هاشمی",
    "variants": [],
    "real_name": null,
@@ -7637,17 +7579,6 @@
    "facts": [],
    "in_journal": [],
    "n": 303
-  },
-  {
-   "key": "ع . ع",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "وەرگێڕ",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 304
   },
   {
    "key": "ع . ع . ب",
@@ -7784,30 +7715,6 @@
    "facts": [],
    "in_journal": [],
    "n": 312
-  },
-  {
-   "key": "ع. گۆڤان",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "بابەتەکانی: زمان، ڕێنووس، پەروەردە، کورد و کوردستان",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "یەکەم دەرکەوتن: ساڵ 5 ژمارە 2؛ دوایین: ساڵ 5 ژمارە 2؛ کۆی بابەت: 1",
-     "ref": "کۆرپەس"
-    }
-   ],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 313
   },
   {
    "key": "عاصیم حەیدەری",
@@ -8651,21 +8558,6 @@
    "n": 359
   },
   {
-   "key": "م. ع. مەدهۆش",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 360
-  },
-  {
    "key": "م. ع. هەتاو",
    "variants": [],
    "real_name": null,
@@ -8695,11 +8587,13 @@
   },
   {
    "key": "م. ع. کوردی",
-   "variants": [],
+   "variants": [
+    "م. کوردی"
+   ],
    "real_name": null,
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 1,
+   "articles_so_far": 2,
    "facts": [],
    "in_journal": [],
    "n": 362
@@ -8729,30 +8623,6 @@
    "n": 363
   },
   {
-   "key": "م. مەدهۆش",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "بابەتەکانی: دڵداری، ئەدەبی کوردی",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "یەکەم دەرکەوتن: ساڵ 4 ژمارە 12؛ دوایین: ساڵ 4 ژمارە 12؛ کۆی بابەت: 1",
-     "ref": "کۆرپەس"
-    }
-   ],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 364
-  },
-  {
    "key": "م. کاروومی",
    "variants": [],
    "real_name": null,
@@ -8775,17 +8645,6 @@
    "t11": null,
    "cross_refs": [],
    "n": 365
-  },
-  {
-   "key": "م. کوردی",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 366
   },
   {
    "key": "مامۆستا بێخود",
@@ -12459,7 +12318,7 @@
  "numbering": {
   "scheme": "stable",
   "frozen_on": "2026-12-22",
-  "assigned": 450,
+  "assigned": 438,
   "max": 463,
   "next": 464,
   "rule": "Numbers are permanent identifiers, not a ranking. Never renumber. A new author takes numbering.next, which is then incremented. When two entries are merged, the surviving entry keeps its own number and the absorbed number is recorded in 'retired' pointing at the survivor, so an older note citing it still resolves. Numbers are never reused. Source-text authors (role=source_author) and institutional bylines are not numbered.",
@@ -12483,6 +12342,18 @@
   "414": "ئیبراهیم ئەحمەد",
   "348": "فەوزی دڵشاد",
   "57": "دڵشادی ڕەسووڵی",
-  "450": "ڕەشید نامیق"
+  "450": "ڕەشید نامیق",
+  "304": "ع. ع.",
+  "313": "گۆڤان",
+  "366": "م. ع. کوردی",
+  "364": "م. ع. مەدهۆش",
+  "192": "أ. ح. هەردی",
+  "119": "محەمەد ڕەمزی",
+  "182": "محەمەد ڕەمزی",
+  "299": "تاهیر ئەحمەد حەویزی",
+  "150": "فائیق هۆشیار",
+  "360": "م. عەلی مەدهۆش",
+  "197": "ئیبراهیم نادری",
+  "201": "حەمدی"
  }
 }
