@@ -190,7 +190,9 @@
    "dates": null,
    "status": "t11-derived",
    "articles_so_far": 39,
-   "facts": [],
+   "facts": [
+    "پەیوەندیی خێزانی: باوک بە #171 (ن. س (کچە کورد))ەوە بەستراوەتەوە"
+   ],
    "in_journal": [],
    "links": [],
    "open": [],
@@ -544,7 +546,9 @@
    "dates": null,
    "status": "t11-derived",
    "articles_so_far": 20,
-   "facts": [],
+   "facts": [
+    "پەیوەندیی خێزانی: باوک بە #16 (فائیق زێوەر)ەوە بەستراوەتەوە"
+   ],
    "in_journal": [
     {
      "fact": "ژیاننامەی زێوەر: ناوی مەلا عەبدوڵڵایە، خەڵکی سلێمانی، لە ١٢٩٠ی ڕوومیدا لە دایک بووە، لە ١٣٢٤ی ڕوومیدا بووەتە موعەللیمی ڕوشدییەی عەسکەریی سلێمانی، و لە ئەم کاتەدا خانەنشینە.",
@@ -589,7 +593,8 @@
      "fact": "بەرگی ١١ بە فائیق زێوەری ئەزانێ — واتە «بەختیار» ڕەنگە تەخەلوسێکی تازە بێ.",
      "ref": "ساڵ ٦ ژمارە ٨، ل٣٣–٣٤",
      "source": "t11"
-    }
+    },
+    "پەیوەندیی خێزانی: کوڕی زێوەر (#15)"
    ],
    "in_journal": [
     {
@@ -1920,12 +1925,13 @@
    "variants": [
     "ئەفەندیی ڕۆژبەیانی",
     "ج. ب. ڕۆژبەیانی",
-    "جەمیل بەندی ڕۆژبەیانی"
+    "جەمیل بەندی ڕۆژبەیانی",
+    "جەمیل بەنەی ڕۆژبەیانی"
    ],
    "real_name": null,
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 6,
+   "articles_so_far": 8,
    "facts": [],
    "in_journal": [
     {
@@ -2476,7 +2482,9 @@
    "dates": null,
    "status": "t11-derived",
    "articles_so_far": 4,
-   "facts": [],
+   "facts": [
+    "پەیوەندیی خێزانی: برا بە #146 (عەبدوڵڵا دەروێش)ەوە بەستراوەتەوە"
+   ],
    "in_journal": [],
    "links": [],
    "open": [],
@@ -3041,13 +3049,16 @@
     "دڵشاد ڕەسووڵی",
     "دلشادی رسولی",
     "دلشادی رەسولی",
-    "دڵشاد ڕەسولی"
+    "دڵشاد ڕەسولی",
+    "محەمەد عەبدولغەفوور دڵشاد"
    ],
    "real_name": null,
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 9,
-   "facts": [],
+   "articles_so_far": 11,
+   "facts": [
+    "بەرگی ١١: «محەمەد عەبدولغەفوور دڵشاد» هەر دڵشادی ڕەسووڵییە — بە ئەسڵ خەڵکی مەهاباد، لە کۆیە گەورە بووە"
+   ],
    "in_journal": [
     {
      "fact": "لە چاپەکەدا بە «سابلاخی موکریان»ەوە واژوو کراوە",
@@ -3291,7 +3302,8 @@
    "articles_so_far": 4,
    "facts": [
     "بەرگی ١١: «ل. ف. دڵشاد» = فەوزی ڕەشید نامیقە کە بە ناوی فەوزی دڵشادەوە نووسیوو",
-    "بەرگی ١١: «ل. ف. دڵشاد» = فەوزی ڕەشید نامیق، کە بە ناوی «فەوزی دڵشاد»ەوە نووسیویەتی"
+    "بەرگی ١١: «ل. ف. دڵشاد» = فەوزی ڕەشید نامیق، کە بە ناوی «فەوزی دڵشاد»ەوە نووسیویەتی",
+    "پەیوەندیی خێزانی: کوڕی ڕەشید نامیق (#118)"
    ],
    "in_journal": [
     {
@@ -3623,7 +3635,9 @@
    "dates": null,
    "status": "dossier-only",
    "articles_so_far": 4,
-   "facts": [],
+   "facts": [
+    "پەیوەندیی خێزانی: باوک بە #103 (فەوزی دڵشاد)ەوە بەستراوەتەوە"
+   ],
    "in_journal": [
     {
      "fact": "لە چاپەکەدا بە «رانیە»ەوە واژوو کراوە",
@@ -3916,17 +3930,6 @@
    "n": 132
   },
   {
-   "key": "جەمیل بەنەی ڕۆژبەیانی",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 2,
-   "facts": [],
-   "in_journal": [],
-   "n": 133
-  },
-  {
    "key": "حەریق",
    "variants": [],
    "real_name": null,
@@ -4213,7 +4216,9 @@
    "dates": null,
    "status": "partial",
    "articles_so_far": 2,
-   "facts": [],
+   "facts": [
+    "پەیوەندیی خێزانی: برای ئەخۆل (#72)"
+   ],
    "in_journal": [
     {
      "fact": "لە پێنجوێنەوە نووسیویەتی",
@@ -4525,11 +4530,14 @@
   },
   {
    "key": "محەمەد تۆفیق وێردی",
-   "variants": [],
+   "variants": [
+    "محەمەد تەوفیقی ووردی",
+    "محەمەد تەوفیق"
+   ],
    "real_name": null,
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 2,
+   "articles_so_far": 4,
    "facts": [],
    "in_journal": [],
    "links": [],
@@ -4543,19 +4551,6 @@
    },
    "cross_refs": [],
    "n": 159
-  },
-  {
-   "key": "محەمەد تەوفیقی ووردی",
-   "variants": [
-    "محەمەد تەوفیق"
-   ],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 2,
-   "facts": [],
-   "in_journal": [],
-   "n": 160
   },
   {
    "key": "محەمەد حەسەن بەرزۆیی فەیلی",
@@ -4614,27 +4609,6 @@
     }
    ],
    "n": 162
-  },
-  {
-   "key": "محەمەد عەبدولغەفوور دڵشاد",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "t11-derived",
-   "articles_so_far": 2,
-   "facts": [],
-   "in_journal": [],
-   "links": [],
-   "open": [],
-   "t11": {
-    "has_bio_text": true,
-    "chars": 546,
-    "page": 298,
-    "origin": "vol11",
-    "kind": "bio"
-   },
-   "cross_refs": [],
-   "n": 163
   },
   {
    "key": "محەمەد عەبدوڵڵا خۆشناو",
@@ -4850,7 +4824,8 @@
    "status": "unidentified",
    "articles_so_far": 4,
    "facts": [
-    "بەرگی ١١ (ل٣٢٨): «ن. س» = ناهیدە کچی شێخ سەلام کوڕی شێخ ئەحمەدی عازەبان، ١٩٢٢ لە سلێمانی"
+    "بەرگی ١١ (ل٣٢٨): «ن. س» = ناهیدە کچی شێخ سەلام کوڕی شێخ ئەحمەدی عازەبان، ١٩٢٢ لە سلێمانی",
+    "پەیوەندیی خێزانی: کچی سەلام (#4)"
    ],
    "in_journal": [],
    "n": 171
@@ -12203,7 +12178,7 @@
  "numbering": {
   "scheme": "stable",
   "frozen_on": "2026-12-22",
-  "assigned": 428,
+  "assigned": 425,
   "max": 463,
   "next": 467,
   "rule": "Numbers are permanent identifiers, not a ranking. Never renumber. A new author takes numbering.next, which is then incremented. When two entries are merged, the surviving entry keeps its own number and the absorbed number is recorded in 'retired' pointing at the survivor, so an older note citing it still resolves. Numbers are never reused. Source-text authors (role=source_author) and institutional bylines are not numbered.",
@@ -12252,6 +12227,9 @@
   "105": "قانع",
   "109": "محەمەد ڕەسووڵ هاوار",
   "444": "مامۆستا مەلا محەمەدی چۆڕەستانی",
-  "411": "مامۆستا مەلا محەمەدی چۆڕەستانی"
+  "411": "مامۆستا مەلا محەمەدی چۆڕەستانی",
+  "133": "بەندی ڕۆژبەیانی",
+  "160": "محەمەد تۆفیق وێردی",
+  "163": "دڵشادی ڕەسووڵی"
  }
 }
