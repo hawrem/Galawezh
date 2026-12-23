@@ -118,6 +118,11 @@ mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
 .arow:hover{background:var(--soft)}
 .arow .nm{font-weight:600;font-size:1.02rem}
 .pill.posth{background:#f6e7e3;border-color:#e0c3bb;color:#9b2c1c}
+.kbio{margin:10px 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:#fcfbf7}
+.kbio-h{font-weight:700;font-size:.82rem;color:var(--muted);margin-bottom:6px}
+.kbio-t{white-space:pre-wrap;line-height:1.9}
+.v11src{margin:0 0 14px;font-size:.88rem}
+.v11src summary{cursor:pointer;color:var(--muted);font-size:.8rem}
 .trow .wform{font-size:.72rem;color:var(--muted);margin-inline-start:6px}
 .trow .wtr{font-size:.72rem;color:#6a5526;margin-inline-start:6px;border:1px solid var(--line);border-radius:4px;padding:0 4px}
 .au.src{color:#6a5526;opacity:.9}
@@ -210,7 +215,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-22fj.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-22fk.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -523,7 +528,11 @@ function openAuthor(key){
     +(b&&b.note?'<div style="margin-top:6px;color:#6a5526">'+esc(b.note)+'</div>':'')
     +(b&&b.source_note?'<div style="margin-top:6px;color:#6a5526;font-size:.85rem">'+esc(b.source_note)+'</div>':'')
     +phHtml+srcHtml;
-  let body = b ? '<div style="white-space:pre-wrap">'+hl(b.text)+'</div>' : '';
+  const kb=(D.bio_ku&&D.bio_ku[main])||null;
+  let body = kb ? '<div class="kbio"><div class="kbio-h">ژیاننامە</div>'
+      +'<div class="kbio-t">'+hl(kb)+'</div></div>' : '';
+  if(b) body += '<details class="v11src"><summary>دەقی بەرگی ١١ (وەک خۆی، لە دەرهێنانەکەوە)</summary>'
+      +'<div style="white-space:pre-wrap">'+hl(b.text)+'</div></details>';
   if(b&&b.sources&&b.sources.length)
     body += '<div class="srcs"><b>سەرچاوەکان</b><ul>'
       + b.sources.map(x=>'<li>'+esc(x)+'</li>').join('') + '</ul></div>';
