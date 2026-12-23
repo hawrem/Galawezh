@@ -135,12 +135,15 @@
    "variants": [
     "ن. أ.",
     "ئیبراهیم ئەحمەدی محامی",
-    "ئیبراهیم ئەحمەدی موحامی"
+    "ئیبراهیم ئەحمەدی موحامی",
+    "بڵە",
+    "هـ. ل. ب",
+    "ن . ا . م"
    ],
    "real_name": "ئیبراهیم کوڕی ئەحمەدی فەتاح",
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 48,
+   "articles_so_far": 51,
    "facts": [
     {
      "fact": "ناسنامەی نووسەر: بەرگی ١١ (ل٢٤٧) ئەڵێ «فەرامەرز» ناسناوی ڕەشید نەجیبە — ئەندامی ئەو کۆمەڵەی ئیبراهیم ئەحمەد پێش دامەزراندنی گۆڤارەکە ڕاوێژی پێ کردن، و بەپێی ژیاننامەکەی فێری ئینگلیزی ببوو، کە لەگەڵ وەرگێڕانی گەشتنامەی فریزەرەوە ئەگونجێ.",
@@ -173,7 +176,12 @@
     "kind": "bio"
    },
    "cross_refs": [],
-   "n": 3
+   "n": 3,
+   "v11_identified": [
+    "بڵە",
+    "هـ. ل. ب",
+    "ن . ا . م"
+   ]
   },
   {
    "key": "سەلام",
@@ -800,30 +808,44 @@
   {
    "key": "ئەحمەد شاڵی",
    "variants": [
-    "ئەحمەد شالی"
+    "ئەحمەد شالی",
+    "ا. ش",
+    "أ. ش"
    ],
    "real_name": null,
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 15,
+   "articles_so_far": 17,
    "facts": [],
    "in_journal": [
     {
      "fact": "پارچەیەکی لێرمەنتۆف بە پەخشان، وەرگێڕانی ئەحمەد شاڵی. ئەرگومێنتەکە ناوازەیە بۆ ١٩٤٩: قسەکەر ڕوو لە ژنێک ئەکا و ئەڵێ خۆشەویستیی ڕاستەقینە خاوەندارێتی نییە — «دوور لە خودپەرستی، دوور لە داگیر کردن، دوور لە غیرەت هەستانێکی کوێرانە».",
      "ref": "ساڵ ١٠ ژمارە ١، ل٥٠–٥٣"
+    },
+    {
+     "fact": "بابەتەکانی: شەو، چینایەتی، ئازادی، هەژاری، خۆشەویستی",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "یەکەم دەرکەوتن: ساڵ 10 ژمارە 2؛ دوایین: ساڵ 10 ژمارە 3؛ کۆی بابەت: 2",
+     "ref": "کۆرپەس"
     }
    ],
-   "n": 22
+   "n": 22,
+   "v11_identified": [
+    "ا. ش"
+   ]
   },
   {
    "key": "محەمەد شاکر فەتاح",
    "variants": [
-    "محەمەدشاکر فەتاح"
+    "محەمەدشاکر فەتاح",
+    "شاکر فەتاح"
    ],
    "real_name": "شاکر فەتاح",
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 14,
+   "articles_so_far": 17,
    "facts": [],
    "in_journal": [],
    "links": [],
@@ -836,7 +858,10 @@
     "kind": "bio"
    },
    "cross_refs": [],
-   "n": 23
+   "n": 23,
+   "v11_identified": [
+    "شاکر فەتاح"
+   ]
   },
   {
    "key": "نالی",
@@ -1062,29 +1087,6 @@
    },
    "cross_refs": [],
    "n": 27
-  },
-  {
-   "key": "ق. قەزاز",
-   "variants": [
-    "عەبدولقادر قزاز"
-   ],
-   "real_name": null,
-   "dates": null,
-   "status": "t11-derived",
-   "articles_so_far": 12,
-   "facts": [],
-   "in_journal": [],
-   "links": [],
-   "open": [],
-   "t11": {
-    "has_bio_text": true,
-    "chars": 22,
-    "page": "بەرگی ١١، ل248",
-    "origin": "t11",
-    "kind": "ref"
-   },
-   "cross_refs": [],
-   "n": 28
   },
   {
    "key": "موسطەفا شێخ نیعمەتوڵڵا",
@@ -1549,11 +1551,14 @@
   },
   {
    "key": "عەبدولقادر قەزاز",
-   "variants": [],
+   "variants": [
+    "ق. قەزاز",
+    "عەبدولقادر قزاز"
+   ],
    "real_name": null,
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 8,
+   "articles_so_far": 20,
    "facts": [],
    "in_journal": [
     {
@@ -1577,7 +1582,10 @@
    "open": [],
    "t11": null,
    "cross_refs": [],
-   "n": 43
+   "n": 43,
+   "v11_identified": [
+    "ق. قەزاز"
+   ]
   },
   {
    "key": "کچە کورد",
@@ -1953,50 +1961,15 @@
    "n": 56
   },
   {
-   "key": "دڵشاد ڕەسووڵی",
-   "variants": [
-    "دلشادی رسولی",
-    "دلشادی رەسولی",
-    "دڵشاد ڕەسولی"
-   ],
-   "real_name": null,
-   "dates": null,
-   "status": "dossier-only",
-   "articles_so_far": 6,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "لە چاپەکەدا بە «سابلاخی موکریان»ەوە واژوو کراوە",
-     "ref": "ساڵ 6 ژمارە 2"
-    },
-    {
-     "fact": "لە چاپەکەدا بە «سابلاخ»ەوە واژوو کراوە",
-     "ref": "ساڵ 6 ژمارە 2"
-    },
-    {
-     "fact": "بابەتەکانی: خۆشەویستی، خەون، گەلاوێژ، زانست، ئازادی",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "یەکەم دەرکەوتن: ساڵ 6 ژمارە 2؛ دوایین: ساڵ 6 ژمارە 12؛ کۆی بابەت: 4",
-     "ref": "کۆرپەس"
-    }
-   ],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 57
-  },
-  {
    "key": "موسطەفا بەگی کوردی",
    "variants": [
-    "کوردی"
+    "کوردی",
+    "مستەفا بەگی کوردی"
    ],
    "real_name": "مستەفا بەگی ساحێبقران",
    "dates": null,
    "status": "web-sourced",
-   "articles_so_far": 6,
+   "articles_so_far": 7,
    "facts": [
     {
      "fact": "ئەمە نیشان ئەدا کە فەرهەنگ و ژیاننامەی ئەدەبیی کوردی لە ١٩٤٣دا بە هاوکاریی خوێنەرانی گۆڤارەکە کۆ ئەکرایەوە — واتە هەمان شێوازی کاری کە ئەم کۆرپەسەیە ئێستە بەرگی ١١ی بۆ بەکار ئەهێنێ.",
@@ -2020,7 +1993,10 @@
     "kind": "bio"
    },
    "cross_refs": [],
-   "n": 58
+   "n": 58,
+   "v11_identified": [
+    "مستەفا بەگی کوردی"
+   ]
   },
   {
    "key": "هاشم دوغرمەچی",
@@ -2238,13 +2214,20 @@
    "key": "محەمەد ئەمین کاردۆخی",
    "variants": [
     "م. کاردۆخی",
-    "محەمەد ئەمین کاردۆخی نەقشبەندی"
+    "محەمەد ئەمین کاردۆخی نەقشبەندی",
+    "کاردۆخی"
    ],
    "real_name": null,
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 5,
-   "facts": [],
+   "articles_so_far": 6,
+   "facts": [
+    {
+     "fact": "ئەم بەڵێنە دواتر خۆی بە جێی هێناوە: بە پێی ژیاننامەی بەرگی ١١، کاردۆخی لە ١٩٧١دا «دیوانی صەیدی هەورامی»ی لە سلێمانی چاپ کرد.",
+     "ref": "ساڵ ٣ ژمارە ٩-١٠، ل٤٦–٤٨",
+     "source": "t11"
+    }
+   ],
    "in_journal": [],
    "links": [],
    "open": [],
@@ -2256,7 +2239,10 @@
     "kind": "bio"
    },
    "cross_refs": [],
-   "n": 66
+   "n": 66,
+   "v11_identified": [
+    "کاردۆخی"
+   ]
   },
   {
    "key": "میرزا صارف",
@@ -2421,12 +2407,13 @@
    "variants": [
     "شیرو",
     "موفتی زادە",
-    "موفتی"
+    "موفتی",
+    "شێرکۆ موفتی"
    ],
    "real_name": "شیرۆ (مفتی زادە) — هەمان «مفتی»ی پێنجوێن",
    "dates": null,
    "status": "dossier-only",
-   "articles_so_far": 4,
+   "articles_so_far": 5,
    "facts": [
     {
      "fact": "غەزەلێکی کلاسیکی بە ڕەدیفی «ـینم»، بە تەخەلوسی «شیرۆ»ەوە. ئەمە هەمان «شیرۆ (موفتی زادە)»یە کە لە ژمارە ٣ی هەمان ساڵدا نامەیەکی هەبوو — و بەرگی ١١ لێرەدا ناوەکە بە «شیرۆ موفتیزادە» تۆمار ئەکا، کە پشتگیریی ئەو بڕیارەی پێشوو ئەکا کە «مفتی»ی پێنجوێن و «شیرۆ (مفتی زادە)» یەک کەسن.",
@@ -2464,7 +2451,10 @@
    "open": [],
    "t11": null,
    "cross_refs": [],
-   "n": 73
+   "n": 73,
+   "v11_identified": [
+    "شێرکۆ موفتی"
+   ]
   },
   {
    "key": "شەمال صائب",
@@ -2962,13 +2952,35 @@
   },
   {
    "key": "دڵشادی ڕەسووڵی",
-   "variants": [],
+   "variants": [
+    "دڵشاد ڕەسووڵی",
+    "دلشادی رسولی",
+    "دلشادی رەسولی",
+    "دڵشاد ڕەسولی"
+   ],
    "real_name": null,
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 3,
+   "articles_so_far": 9,
    "facts": [],
-   "in_journal": [],
+   "in_journal": [
+    {
+     "fact": "لە چاپەکەدا بە «سابلاخی موکریان»ەوە واژوو کراوە",
+     "ref": "ساڵ 6 ژمارە 2"
+    },
+    {
+     "fact": "لە چاپەکەدا بە «سابلاخ»ەوە واژوو کراوە",
+     "ref": "ساڵ 6 ژمارە 2"
+    },
+    {
+     "fact": "بابەتەکانی: خۆشەویستی، خەون، گەلاوێژ، زانست، ئازادی",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "یەکەم دەرکەوتن: ساڵ 6 ژمارە 2؛ دوایین: ساڵ 6 ژمارە 12؛ کۆی بابەت: 4",
+     "ref": "کۆرپەس"
+    }
+   ],
    "n": 92
   },
   {
@@ -2992,17 +3004,6 @@
    "facts": [],
    "in_journal": [],
    "n": 94
-  },
-  {
-   "key": "شاکر فەتاح",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 3,
-   "facts": [],
-   "in_journal": [],
-   "n": 95
   },
   {
    "key": "شەهابولدین موحی",
@@ -3195,12 +3196,17 @@
   },
   {
    "key": "فەوزی دڵشاد",
-   "variants": [],
-   "real_name": null,
+   "variants": [
+    "ل . ف . دڵشاد"
+   ],
+   "real_name": "فەوزی ڕەشید نامیق",
    "dates": null,
    "status": "dossier-only",
-   "articles_so_far": 3,
-   "facts": [],
+   "articles_so_far": 4,
+   "facts": [
+    "بەرگی ١١: «ل. ف. دڵشاد» = فەوزی ڕەشید نامیقە کە بە ناوی فەوزی دڵشادەوە نووسیوو",
+    "بەرگی ١١: «ل. ف. دڵشاد» = فەوزی ڕەشید نامیق، کە بە ناوی «فەوزی دڵشاد»ەوە نووسیویەتی"
+   ],
    "in_journal": [
     {
      "fact": "لە 1 بابەتی وەرگێڕدراودا ناوی هاتووە (وەرگێڕ یان نووسەری ئەسڵ — چاپەکە هەمیشە ڕوون ناکاتەوە)",
@@ -3533,11 +3539,13 @@
   },
   {
    "key": "ڕەشید نامیق",
-   "variants": [],
+   "variants": [
+    "ڕەشید نامق"
+   ],
    "real_name": null,
    "dates": null,
    "status": "dossier-only",
-   "articles_so_far": 3,
+   "articles_so_far": 4,
    "facts": [],
    "in_journal": [
     {
@@ -3664,32 +3672,6 @@
    "n": 122
   },
   {
-   "key": "ا. ش",
-   "variants": [
-    "أ. ش"
-   ],
-   "real_name": null,
-   "dates": null,
-   "status": "dossier-only",
-   "articles_so_far": 2,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "بابەتەکانی: شەو، چینایەتی، ئازادی، هەژاری، خۆشەویستی",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "یەکەم دەرکەوتن: ساڵ 10 ژمارە 2؛ دوایین: ساڵ 10 ژمارە 3؛ کۆی بابەت: 2",
-     "ref": "کۆرپەس"
-    }
-   ],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 123
-  },
-  {
    "key": "برژاو",
    "variants": [
     "برراو",
@@ -3719,22 +3701,6 @@
    "t11": null,
    "cross_refs": [],
    "n": 124
-  },
-  {
-   "key": "بێسارانی",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 2,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "میتۆدێکی مێژوویی پێشنیار ئەکا بۆ دیاری کردنی سەردەمی: ئەڵێ مەلا محەمەدی قاضیی جوانڕۆ (١٢٨٥ هـ.) بێسارانی بە باپیری حەوتەمی خۆی ئەزانێ، کەواتە ئەتوانرێ بە ژمێریاریی پشتاوپشت تەخمینی سەردەمەکەی بکرێ — پێشنیارێکی ڕێکخراوی ژیاننامەنووسی.",
-     "ref": "ساڵ ٤ ژمارە ٣، ل٢١–٢٣"
-    }
-   ],
-   "n": 125
   },
   {
    "key": "بەنگینە",
@@ -3851,11 +3817,13 @@
   {
    "key": "جیم",
    "variants": [],
-   "real_name": "جیم",
+   "real_name": "عەبدوڵڵا جەوهەر",
    "dates": null,
    "status": "t11-derived",
    "articles_so_far": 2,
-   "facts": [],
+   "facts": [
+    "بەرگی ١١: «جیم» = عەبدوڵڵا جەوهەر"
+   ],
    "in_journal": [],
    "links": [],
    "open": [],
@@ -4774,19 +4742,28 @@
   },
   {
    "key": "مەلا مستەفا بێسارانی",
-   "variants": [],
+   "variants": [
+    "بێسارانی"
+   ],
    "real_name": null,
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 2,
+   "articles_so_far": 4,
    "facts": [],
    "in_journal": [
     {
      "fact": "بێسارانی (مەلا مستەفا بێسارانی، ١٦٤٢–١٧٠٢) یەکێکە لە گەورە شاعیرانی گۆرانی.",
      "ref": "ساڵ ٦ ژمارە ٦، ل٣٤"
+    },
+    {
+     "fact": "میتۆدێکی مێژوویی پێشنیار ئەکا بۆ دیاری کردنی سەردەمی: ئەڵێ مەلا محەمەدی قاضیی جوانڕۆ (١٢٨٥ هـ.) بێسارانی بە باپیری حەوتەمی خۆی ئەزانێ، کەواتە ئەتوانرێ بە ژمێریاریی پشتاوپشت تەخمینی سەردەمەکەی بکرێ — پێشنیارێکی ڕێکخراوی ژیاننامەنووسی.",
+     "ref": "ساڵ ٤ ژمارە ٣، ل٢١–٢٣"
     }
    ],
-   "n": 169
+   "n": 169,
+   "v11_identified": [
+    "بێسارانی"
+   ]
   },
   {
    "key": "مەلا مستەفای بێسارانی",
@@ -5012,11 +4989,13 @@
    "variants": [
     "محەمەد قەرەداخی"
    ],
-   "real_name": null,
+   "real_name": "محەمەد قەرەداخی",
    "dates": null,
    "status": "unidentified",
    "articles_so_far": 2,
-   "facts": [],
+   "facts": [
+    "بەرگی ١١: «پشکۆ» = محەمەد قەرەداخی"
+   ],
    "in_journal": [
     {
      "fact": "لە چاپەکەدا بە «چەمچەماڵ»ەوە واژوو کراوە",
@@ -5883,17 +5862,6 @@
    "t11": null,
    "cross_refs": [],
    "n": 214
-  },
-  {
-   "key": "بڵە",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 215
   },
   {
    "key": "بێ شانس",
@@ -7372,17 +7340,6 @@
    "n": 289
   },
   {
-   "key": "شێرکۆ موفتی",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 290
-  },
-  {
    "key": "شێواو",
    "variants": [],
    "real_name": null,
@@ -8510,17 +8467,6 @@
    "n": 347
   },
   {
-   "key": "ل . ف . دڵشاد",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 348
-  },
-  {
    "key": "ل. ن.",
    "variants": [],
    "real_name": null,
@@ -9330,17 +9276,6 @@
    "n": 387
   },
   {
-   "key": "مستەفا بەگی کوردی",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 388
-  },
-  {
    "key": "مصطەفا صائیب",
    "variants": [],
    "real_name": null,
@@ -9891,17 +9826,6 @@
    "n": 413
   },
   {
-   "key": "ن . ا . م",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 414
-  },
-  {
    "key": "ن . خۆشناو",
    "variants": [],
    "real_name": null,
@@ -10292,17 +10216,6 @@
    "n": 434
   },
   {
-   "key": "هـ. ل. ب",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 435
-  },
-  {
    "key": "هێمن بێ ناو",
    "variants": [],
    "real_name": null,
@@ -10549,17 +10462,6 @@
    "n": 449
   },
   {
-   "key": "ڕەشید نامق",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 450
-  },
-  {
    "key": "ڕەفیق عەفراوی",
    "variants": [],
    "real_name": null,
@@ -10692,23 +10594,6 @@
    "t11": null,
    "cross_refs": [],
    "n": 455
-  },
-  {
-   "key": "کاردۆخی",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [
-    {
-     "fact": "ئەم بەڵێنە دواتر خۆی بە جێی هێناوە: بە پێی ژیاننامەی بەرگی ١١، کاردۆخی لە ١٩٧١دا «دیوانی صەیدی هەورامی»ی لە سلێمانی چاپ کرد.",
-     "ref": "ساڵ ٣ ژمارە ٩-١٠، ل٤٦–٤٨",
-     "source": "t11"
-    }
-   ],
-   "in_journal": [],
-   "n": 456
   },
   {
    "key": "کامل کاک ئەمین",
@@ -12574,7 +12459,7 @@
  "numbering": {
   "scheme": "stable",
   "frozen_on": "2026-12-22",
-  "assigned": 463,
+  "assigned": 450,
   "max": 463,
   "next": 464,
   "rule": "Numbers are permanent identifiers, not a ranking. Never renumber. A new author takes numbering.next, which is then incremented. When two entries are merged, the surviving entry keeps its own number and the absorbed number is recorded in 'retired' pointing at the survivor, so an older note citing it still resolves. Numbers are never reused. Source-text authors (role=source_author) and institutional bylines are not numbered.",
@@ -12585,5 +12470,19 @@
    "545"
   ]
  },
- "retired": {}
+ "retired": {
+  "95": "محەمەد شاکر فەتاح",
+  "290": "شیرۆ موفتیزادە",
+  "456": "محەمەد ئەمین کاردۆخی",
+  "125": "مەلا مستەفا بێسارانی",
+  "388": "موسطەفا بەگی کوردی",
+  "28": "عەبدولقادر قەزاز",
+  "123": "ئەحمەد شاڵی",
+  "215": "ئیبراهیم ئەحمەد",
+  "435": "ئیبراهیم ئەحمەد",
+  "414": "ئیبراهیم ئەحمەد",
+  "348": "فەوزی دڵشاد",
+  "57": "دڵشادی ڕەسووڵی",
+  "450": "ڕەشید نامیق"
+ }
 }

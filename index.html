@@ -207,7 +207,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-22ev.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-22ew.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -436,7 +436,10 @@ function paintBios(_ignored){
   let names=Object.keys(byKey);
   const nq=norm(Q);
   const qd=(Q||'').trim().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
-  if(/^[0-9]+$/.test(qd)){ const t=+qd; names=names.filter(k=>anum(k)===t); }
+  if(/^[0-9]+$/.test(qd)){
+    const t=+qd, RET=(D.retired_n||{}), surv=RET[String(t)];
+    names=surv?names.filter(k=>canon(k)===canon(surv)):names.filter(k=>anum(k)===t);
+  }
   else if(nq) names=names.filter(k=>{
     const b=bio(k);
     const vars=(MERGED_OF[k]||[]).join(' ');
