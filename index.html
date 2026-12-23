@@ -92,9 +92,9 @@ mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
 .ctag:hover{border-color:var(--accent);background:var(--soft)}
 .ctag .c{background:var(--panel);border-radius:10px;padding:0 7px;font-size:.76rem;
   color:var(--muted);font-weight:600}
-.ctag.big{font-size:1.02rem;font-weight:600}
+.ctag.big{font-size:1.02rem}
 .ctag.dl{background:#e8eef0;color:#2c5667}
-.ctag.trn{background:var(--soft);color:var(--accent);font-weight:600}
+.ctag.trn{background:var(--soft);color:var(--accent)}
 #rd .tlist{margin-top:4px}
 #rd .trow{display:flex;gap:10px;align-items:baseline;padding:9px 12px;
   border-radius:8px;cursor:pointer;border-bottom:1px solid var(--line)}
@@ -216,7 +216,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-23gg.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-23gh.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -357,7 +357,7 @@ function browse(arts){
     const full=done===issues.length;
     html+=`<details class="vol${done?'':' pend'}"${open||done?((open||Object.keys(byVol).length===1)?' open':''):''}>
       <summary>ساڵی ${v} <span style="color:var(--muted);font-weight:400">· ${yrs}</span>
-      ${full?'<span class="n ok">تەواو ✓</span>':`<span class="n">${done}/${issues.length} ژمارە</span>`}
+      ${full?'':`<span class="n">${done}/${issues.length} ژمارە</span>`}
       <span class="n">${vArts.filter(a=>a.src!=='t11').length} بابەت</span>
       ${vArts.some(a=>a.src==='t11')?`<span class="n ixn">${vArts.filter(a=>a.src==='t11').length} لە پێڕستەوە</span>`:''}
       ${(D.volumes||[]).some(x=>String(x.vol)===String(v)&&x.final)?'<span class="n fin">دوا ساڵ</span>':''}</summary>`;
