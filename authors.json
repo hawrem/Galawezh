@@ -579,12 +579,13 @@
     "فائیق (زێوەر)",
     "بەختیار زێوەر",
     "بەختیار : زیوەر",
-    "بەختیار"
+    "بەختیار",
+    "ش. ش"
    ],
    "real_name": null,
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 18,
+   "articles_so_far": 19,
    "facts": [
     {
      "fact": "دوو مانگ دوای مردنی زێوەر چاپ کراوە (٢٠/١١/١٩٤٨)، و بەرگی ١١ بە «بەختیار زێوەر» تۆماری ئەکا — واتە «بەختیار» وەک تەخەلوسی زێوەر.",
@@ -596,7 +597,8 @@
      "ref": "ساڵ ٦ ژمارە ٨، ل٣٣–٣٤",
      "source": "t11"
     },
-    "پەیوەندیی خێزانی: کوڕی زێوەر (#15)"
+    "پەیوەندیی خێزانی: کوڕی زێوەر (#15)",
+    "بەرگی ١١: واژووی «ش. ش» هی بەختیار زێوەرە — شیعری «مامۆستای دڵسۆز» لە دیوانە چاپکراوەکەیدا هەیە"
    ],
    "in_journal": [
     {
@@ -1812,7 +1814,9 @@
    "dates": null,
    "status": "t11-derived",
    "articles_so_far": 9,
-   "facts": [],
+   "facts": [
+    "پەیوەندیی خێزانی: زەلیل (#266) باپیرە (لە لایەن دایکەوە)یەتی"
+   ],
    "in_journal": [
     {
      "fact": "بابەتەکانی: دڵداری، ئەدەبی کوردی",
@@ -2521,12 +2525,14 @@
     "شیرو",
     "موفتی زادە",
     "موفتی",
-    "شێرکۆ موفتی"
+    "شێرکۆ موفتی",
+    "شیرۆ مفتیزادە",
+    "شیرۆ"
    ],
    "real_name": "شیرۆ (مفتی زادە) — هەمان «مفتی»ی پێنجوێن",
    "dates": null,
    "status": "dossier-only",
-   "articles_so_far": 5,
+   "articles_so_far": 6,
    "facts": [
     {
      "fact": "غەزەلێکی کلاسیکی بە ڕەدیفی «ـینم»، بە تەخەلوسی «شیرۆ»ەوە. ئەمە هەمان «شیرۆ (موفتی زادە)»یە کە لە ژمارە ٣ی هەمان ساڵدا نامەیەکی هەبوو — و بەرگی ١١ لێرەدا ناوەکە بە «شیرۆ موفتیزادە» تۆمار ئەکا، کە پشتگیریی ئەو بڕیارەی پێشوو ئەکا کە «مفتی»ی پێنجوێن و «شیرۆ (مفتی زادە)» یەک کەسن.",
@@ -2557,6 +2563,14 @@
     },
     {
      "fact": "یەکەم دەرکەوتن: ساڵ 5 ژمارە 12؛ دوایین: ساڵ 5 ژمارە 12؛ کۆی بابەت: 1",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "بابەتەکانی: ماتەم، کەسایەتی، گەلاوێژ",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "یەکەم دەرکەوتن: ساڵ 6 ژمارە 3؛ دوایین: ساڵ 6 ژمارە 3؛ کۆی بابەت: 1",
      "ref": "کۆرپەس"
     }
    ],
@@ -2637,12 +2651,13 @@
   {
    "key": "صافی",
    "variants": [
-    "کاک موسطەفا"
+    "کاک موسطەفا",
+    "صافی هیرانی"
    ],
-   "real_name": null,
+   "real_name": "صافی",
    "dates": "1873-1942",
    "status": "partial",
-   "articles_so_far": 4,
+   "articles_so_far": 5,
    "facts": [
     "بەرهەمەکانی دوای مردنی لە گەلاوێژدا بڵاو کراونەتەوە (1873-1942) — بەشداربووی گۆڤارەکە نەبووە"
    ],
@@ -4689,12 +4704,16 @@
   },
   {
    "key": "موسطەفا صەفوەت",
-   "variants": [],
+   "variants": [
+    "شێواو"
+   ],
    "real_name": null,
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 2,
-   "facts": [],
+   "articles_so_far": 3,
+   "facts": [
+    "بەرگی ١١ (بە پێی گۆڤاری هەتاو، ١٩٥٥): «شێواو» ناسناوی پێشووتری مەلا مستەفا صەفوەتە"
+   ],
    "in_journal": [
     {
      "fact": "لە چاپەکەدا بە «لوبنان»ەوە واژوو کراوە",
@@ -4706,6 +4725,18 @@
     },
     {
      "fact": "یەکەم دەرکەوتن: ساڵ 4 ژمارە 8؛ دوایین: ساڵ 4 ژمارە 11؛ کۆی بابەت: 2",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "لە چاپەکەدا بە «سلیمانی»ەوە واژوو کراوە",
+     "ref": "ساڵ 5 ژمارە 11"
+    },
+    {
+     "fact": "بابەتەکانی: نیشتمانپەروەری، پەروەردە، ئابووری، کورد و کوردستان",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "یەکەم دەرکەوتن: ساڵ 5 ژمارە 11؛ دوایین: ساڵ 5 ژمارە 11؛ کۆی بابەت: 1",
      "ref": "کۆرپەس"
     }
    ],
@@ -6685,7 +6716,9 @@
    "dates": null,
    "status": "unidentified",
    "articles_so_far": 1,
-   "facts": [],
+   "facts": [
+    "پەیوەندیی خێزانی: باپیرە (لە لایەن دایکەوە)ی م. عەلی مەدهۆش (#50)"
+   ],
    "in_journal": [],
    "n": 266
   },
@@ -6699,17 +6732,6 @@
    "facts": [],
    "in_journal": [],
    "n": 267
-  },
-  {
-   "key": "سابر حاجی فەتحوڵڵا",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 268
   },
   {
    "key": "سالار",
@@ -6910,24 +6932,15 @@
    "n": 277
   },
   {
-   "key": "ش. ش",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 278
-  },
-  {
    "key": "شوکری فەضلی",
    "variants": [],
    "real_name": "شوکری کوڕی مەحموود ئاغای کوڕی ئەحمەد ئاغا",
-   "dates": null,
+   "dates": "1882-1926",
    "status": "web-sourced",
    "articles_so_far": 1,
-   "facts": [],
+   "facts": [
+    "بەرهەمی دوای مردنی بڵاو کراوەتەوە (١٨٨٢–١٩٢٦) — سێزدە ساڵ پێش دەرچوونی گەلاوێژ"
+   ],
    "in_journal": [],
    "links": [],
    "open": [],
@@ -6939,7 +6952,8 @@
     "kind": "bio"
    },
    "cross_refs": [],
-   "n": 279
+   "n": 279,
+   "posthumous": true
   },
   {
    "key": "شکۆفە ن",
@@ -6972,32 +6986,6 @@
    "t11": null,
    "cross_refs": [],
    "n": 280
-  },
-  {
-   "key": "شیرۆ مفتیزادە",
-   "variants": [
-    "شیرۆ"
-   ],
-   "real_name": null,
-   "dates": null,
-   "status": "dossier-only",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "بابەتەکانی: ماتەم، کەسایەتی، گەلاوێژ",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "یەکەم دەرکەوتن: ساڵ 6 ژمارە 3؛ دوایین: ساڵ 6 ژمارە 3؛ کۆی بابەت: 1",
-     "ref": "کۆرپەس"
-    }
-   ],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 281
   },
   {
    "key": "شێخ ئەحمەد شێخ غەنی",
@@ -7162,34 +7150,6 @@
    "n": 289
   },
   {
-   "key": "شێواو",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "dossier-only",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "لە چاپەکەدا بە «سلیمانی»ەوە واژوو کراوە",
-     "ref": "ساڵ 5 ژمارە 11"
-    },
-    {
-     "fact": "بابەتەکانی: نیشتمانپەروەری، پەروەردە، ئابووری، کورد و کوردستان",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "یەکەم دەرکەوتن: ساڵ 5 ژمارە 11؛ دوایین: ساڵ 5 ژمارە 11؛ کۆی بابەت: 1",
-     "ref": "کۆرپەس"
-    }
-   ],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 291
-  },
-  {
    "key": "شەرول",
    "variants": [],
    "real_name": null,
@@ -7275,35 +7235,16 @@
   },
   {
    "key": "صابیر حاجی فەتحوڵڵا",
-   "variants": [],
+   "variants": [
+    "سابر حاجی فەتحوڵڵا"
+   ],
    "real_name": null,
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 1,
+   "articles_so_far": 2,
    "facts": [],
    "in_journal": [],
    "n": 296
-  },
-  {
-   "key": "صافی هیرانی",
-   "variants": [],
-   "real_name": "صافی",
-   "dates": null,
-   "status": "t11-derived",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "links": [],
-   "open": [],
-   "t11": {
-    "has_bio_text": true,
-    "chars": 598,
-    "page": "بەرگی ١١، ل195",
-    "origin": "t11",
-    "kind": "bio"
-   },
-   "cross_refs": [],
-   "n": 297
   },
   {
    "key": "صدقی",
@@ -12107,7 +12048,7 @@
  "numbering": {
   "scheme": "stable",
   "frozen_on": "2026-12-22",
-  "assigned": 420,
+  "assigned": 415,
   "max": 463,
   "next": 467,
   "rule": "Numbers are permanent identifiers, not a ranking. Never renumber. A new author takes numbering.next, which is then incremented. When two entries are merged, the surviving entry keeps its own number and the absorbed number is recorded in 'retired' pointing at the survivor, so an older note citing it still resolves. Numbers are never reused. Source-text authors (role=source_author) and institutional bylines are not numbered.",
@@ -12164,6 +12105,11 @@
   "127": "بەکر عومەر یەحیا",
   "211": "بەکر عومەر یەحیا",
   "212": "بەکر عومەر یەحیا",
-  "247": "حەسەن فەهمی جاف"
+  "247": "حەسەن فەهمی جاف",
+  "278": "فائیق زێوەر",
+  "291": "موسطەفا صەفوەت",
+  "297": "صافی",
+  "281": "شیرۆ موفتیزادە",
+  "268": "صابیر حاجی فەتحوڵڵا"
  }
 }
