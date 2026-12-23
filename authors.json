@@ -853,12 +853,13 @@
    "key": "محەمەد شاکر فەتاح",
    "variants": [
     "محەمەدشاکر فەتاح",
-    "شاکر فەتاح"
+    "شاکر فەتاح",
+    "م. شاکر فەتاح"
    ],
    "real_name": "شاکر فەتاح",
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 17,
+   "articles_so_far": 18,
    "facts": [],
    "in_journal": [],
    "links": [],
@@ -1773,11 +1774,13 @@
   },
   {
    "key": "بێخود",
-   "variants": [],
+   "variants": [
+    "مامۆستا بێخود"
+   ],
    "real_name": "مەلا مەحموودی پیرحەسەن (١٨٧٩–١٩٥٥)",
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 7,
+   "articles_so_far": 8,
    "facts": [],
    "in_journal": [],
    "links": [],
@@ -8116,7 +8119,9 @@
    "dates": null,
    "status": "unidentified",
    "articles_so_far": 1,
-   "facts": [],
+   "facts": [
+    "⚠ لەوانەیە شاعیری هەمەوەندی سەدەی ١٩ بێت؛ ئەگەر وابێت دووبارە بڵاوکراوەیە نەک بەشداربوو — بەڵگە نییە"
+   ],
    "in_journal": [],
    "n": 344
   },
@@ -8194,11 +8199,13 @@
   {
    "key": "م . شارباژێڕی",
    "variants": [],
-   "real_name": null,
+   "real_name": "کاکەی فەڵاح",
    "dates": null,
    "status": "unidentified",
    "articles_so_far": 1,
-   "facts": [],
+   "facts": [
+    "بەرگی ١١: «م. شارباژێڕی» کاکەی فەڵاحی شاعیرە لە چوارتای شارباژێڕ — بەڵگە: سروودی «خۆشم ئەوێ وڵاتەکەم»"
+   ],
    "in_journal": [],
    "n": 350
   },
@@ -8212,17 +8219,6 @@
    "facts": [],
    "in_journal": [],
    "n": 351
-  },
-  {
-   "key": "م . ع . پشدەری",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 352
   },
   {
    "key": "م. أ. هێمن",
@@ -8344,17 +8340,6 @@
    "n": 358
   },
   {
-   "key": "م. شاکر فەتاح",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 359
-  },
-  {
    "key": "م. ع. هەتاو",
    "variants": [],
    "real_name": null,
@@ -8385,13 +8370,16 @@
   {
    "key": "م. ع. کوردی",
    "variants": [
-    "م. کوردی"
+    "م. کوردی",
+    "م . ع . پشدەری"
    ],
-   "real_name": null,
+   "real_name": "محەمەد عەلی کوردی",
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 2,
-   "facts": [],
+   "articles_so_far": 3,
+   "facts": [
+    "بەرگی ١١: «م. ع. پشدەری» بێ هیچ گومانێک هەر محەمەد عەلی کوردییە"
+   ],
    "in_journal": [],
    "n": 362
   },
@@ -8418,17 +8406,6 @@
    "t11": null,
    "cross_refs": [],
    "n": 365
-  },
-  {
-   "key": "مامۆستا بێخود",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 367
   },
   {
    "key": "مامۆستا مەلا ئەحمەد",
@@ -8506,13 +8483,16 @@
   {
    "key": "محەمەد ئەمین بەگی کەریم بەگ",
    "variants": [
-    "محەمەدئەمین کەریم بەگی جاف"
+    "محەمەدئەمین کەریم بەگی جاف",
+    "محەمەد ئەمین کەریم بەگ جاف"
    ],
-   "real_name": null,
+   "real_name": "محەمەد ئەمین بەگی کەریم بەگی جاف («مینە جاف»)",
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
+   "articles_so_far": 2,
+   "facts": [
+    "بەرگی ١١: ناسراو بە «مینە جاف»، لەدایکبووی ١٩١١"
+   ],
    "in_journal": [
     {
      "fact": "بابەتەکانی: پەروەردە، نیشتمانپەروەری، کورد و کوردستان، کۆمەڵایەتی",
@@ -8520,6 +8500,14 @@
     },
     {
      "fact": "یەکەم دەرکەوتن: ساڵ 5 ژمارە 5؛ دوایین: ساڵ 5 ژمارە 5؛ کۆی بابەت: 1",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "بابەتەکانی: نیشتمانپەروەری، کورد و کوردستان، سیاسەت",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "یەکەم دەرکەوتن: ساڵ 5 ژمارە 2؛ دوایین: ساڵ 5 ژمارە 2؛ کۆی بابەت: 1",
      "ref": "کۆرپەس"
     }
    ],
@@ -8536,7 +8524,9 @@
    "dates": null,
    "status": "dossier-only",
    "articles_so_far": 1,
-   "facts": [],
+   "facts": [
+    "بەرگی ١١: شاعیرێکی گەلی نەخوێندەوار لە ناوچەی هەڵەبجە — شیعرەکەی بە ڕێگەی دیکتەوە تۆمار کراوە"
+   ],
    "in_journal": [
     {
      "fact": "بابەتەکانی: شیعر، منداڵ، خوێندن، فۆلکلۆر",
@@ -8591,30 +8581,6 @@
    "t11": null,
    "cross_refs": [],
    "n": 374
-  },
-  {
-   "key": "محەمەد ئەمین کەریم بەگ جاف",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "بابەتەکانی: نیشتمانپەروەری، کورد و کوردستان، سیاسەت",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "یەکەم دەرکەوتن: ساڵ 5 ژمارە 2؛ دوایین: ساڵ 5 ژمارە 2؛ کۆی بابەت: 1",
-     "ref": "کۆرپەس"
-    }
-   ],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 375
   },
   {
    "key": "محەمەد بەدبەخت",
@@ -8824,7 +8790,9 @@
    "dates": null,
    "status": "dossier-only",
    "articles_so_far": 1,
-   "facts": [],
+   "facts": [
+    "بەرگی ١١: پزیشکی شۆڕشی لە بزووتنەوەی شێخ مەحموود، لە «ژین»یشدا نووسیویەتی — بە تەواوی ناسراو نەکراوە"
+   ],
    "in_journal": [
     {
      "fact": "لە 1 بابەتی وەرگێڕدراودا ناوی هاتووە (وەرگێڕ یان نووسەری ئەسڵ — چاپەکە هەمیشە ڕوون ناکاتەوە)",
@@ -12065,7 +12033,7 @@
  "numbering": {
   "scheme": "stable",
   "frozen_on": "2026-12-22",
-  "assigned": 415,
+  "assigned": 411,
   "max": 463,
   "next": 467,
   "rule": "Numbers are permanent identifiers, not a ranking. Never renumber. A new author takes numbering.next, which is then incremented. When two entries are merged, the surviving entry keeps its own number and the absorbed number is recorded in 'retired' pointing at the survivor, so an older note citing it still resolves. Numbers are never reused. Source-text authors (role=source_author) and institutional bylines are not numbered.",
@@ -12127,6 +12095,10 @@
   "291": "موسطەفا صەفوەت",
   "297": "صافی",
   "281": "شیرۆ موفتیزادە",
-  "268": "صابیر حاجی فەتحوڵڵا"
+  "268": "صابیر حاجی فەتحوڵڵا",
+  "359": "محەمەد شاکر فەتاح",
+  "367": "بێخود",
+  "375": "محەمەد ئەمین بەگی کەریم بەگ",
+  "352": "م. ع. کوردی"
  }
 }
