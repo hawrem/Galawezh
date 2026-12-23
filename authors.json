@@ -1387,12 +1387,13 @@
    "key": "ئاری",
    "variants": [
     "ئە. ئاری",
-    "ناری"
+    "ناری",
+    "ن. ئاری"
    ],
    "real_name": null,
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 9,
+   "articles_so_far": 10,
    "facts": [
     {
      "fact": "و تۆمارەکانی بەرگی ١١ ئەمە پشتڕاست ئەکەنەوە: واژووی «ناری» بە تەنیا تەنیا لە ١٩٤٥ەوە بەدواوە دێت (ساڵی ٦ ژمارە ٩، ساڵی ٩ ژمارەی ٩–١٠، ساڵی ١٠ ژمارە ٧) — واتە دوای مردنی، کەواتە بڵاوکردنەوەی دوای مەرگە؛",
@@ -2268,14 +2269,24 @@
   {
    "key": "میرزا صارف",
    "variants": [
-    "میرزا مارف"
+    "میرزا مارف",
+    "م. م. عارف"
    ],
    "real_name": null,
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 5,
+   "articles_so_far": 6,
    "facts": [],
-   "in_journal": [],
+   "in_journal": [
+    {
+     "fact": "بابەتەکانی: نیشتمان، کورد و کوردستان",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "یەکەم دەرکەوتن: ساڵ 6 ژمارە 2؛ دوایین: ساڵ 6 ژمارە 2؛ کۆی بابەت: 1",
+     "ref": "کۆرپەس"
+    }
+   ],
    "links": [],
    "open": [],
    "t11": {
@@ -2494,12 +2505,13 @@
   {
    "key": "شەمال صائب",
    "variants": [
-    "شەماڵ صائیب"
+    "شەماڵ صائیب",
+    "شەماڵ سائیب"
    ],
    "real_name": null,
    "dates": null,
    "status": "dossier-only",
-   "articles_so_far": 4,
+   "articles_so_far": 5,
    "facts": [],
    "in_journal": [
     {
@@ -3329,13 +3341,39 @@
   },
   {
    "key": "محەمەد قەرەداغی",
-   "variants": [],
-   "real_name": null,
+   "variants": [
+    "پشکۆ",
+    "محەمەد قەرەداخی"
+   ],
+   "real_name": "محەمەد قەرەداخی",
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 3,
-   "facts": [],
-   "in_journal": [],
+   "articles_so_far": 5,
+   "facts": [
+    "بەرگی ١١: «پشکۆ» = محەمەد قەرەداخی"
+   ],
+   "in_journal": [
+    {
+     "fact": "لە چاپەکەدا بە «چەمچەماڵ»ەوە واژوو کراوە",
+     "ref": "ساڵ 5 ژمارە 2"
+    },
+    {
+     "fact": "لە چاپەکەدا بە «چەمچەمال»ەوە واژوو کراوە",
+     "ref": "ساڵ 5 ژمارە 2"
+    },
+    {
+     "fact": "لە 2 بابەتی وەرگێڕدراودا ناوی هاتووە (لە تورکیەوە) (وەرگێڕ یان نووسەری ئەسڵ — چاپەکە هەمیشە ڕوون ناکاتەوە)",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "بابەتەکانی: سیاسەت، مێژوو، کورد و کوردستان، زمان، ژن",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "یەکەم دەرکەوتن: ساڵ 5 ژمارە 2؛ دوایین: ساڵ 6 ژمارە 3؛ کۆی بابەت: 2",
+     "ref": "کۆرپەس"
+    }
+   ],
    "links": [],
    "open": [],
    "t11": {
@@ -5011,46 +5049,6 @@
    "n": 179
   },
   {
-   "key": "پشکۆ",
-   "variants": [
-    "محەمەد قەرەداخی"
-   ],
-   "real_name": "محەمەد قەرەداخی",
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 2,
-   "facts": [
-    "بەرگی ١١: «پشکۆ» = محەمەد قەرەداخی"
-   ],
-   "in_journal": [
-    {
-     "fact": "لە چاپەکەدا بە «چەمچەماڵ»ەوە واژوو کراوە",
-     "ref": "ساڵ 5 ژمارە 2"
-    },
-    {
-     "fact": "لە چاپەکەدا بە «چەمچەمال»ەوە واژوو کراوە",
-     "ref": "ساڵ 5 ژمارە 2"
-    },
-    {
-     "fact": "لە 2 بابەتی وەرگێڕدراودا ناوی هاتووە (لە تورکیەوە) (وەرگێڕ یان نووسەری ئەسڵ — چاپەکە هەمیشە ڕوون ناکاتەوە)",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "بابەتەکانی: سیاسەت، مێژوو، کورد و کوردستان، زمان، ژن",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "یەکەم دەرکەوتن: ساڵ 5 ژمارە 2؛ دوایین: ساڵ 6 ژمارە 3؛ کۆی بابەت: 2",
-     "ref": "کۆرپەس"
-    }
-   ],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 180
-  },
-  {
    "key": "پەروین",
    "variants": [],
    "real_name": null,
@@ -5186,17 +5184,6 @@
    "t11": null,
    "cross_refs": [],
    "n": 186
-  },
-  {
-   "key": "(ص) مزووری",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 187
   },
   {
    "key": "أ. شاکرلی",
@@ -6805,30 +6792,6 @@
    "n": 264
   },
   {
-   "key": "رەنجەرۆ ش",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "dossier-only",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "بابەتەکانی: خۆشەویستی، بێوەفایی، زیندان، خەم، مردن",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "یەکەم دەرکەوتن: ساڵ 10 ژمارە 4؛ دوایین: ساڵ 10 ژمارە 4؛ کۆی بابەت: 1",
-     "ref": "کۆرپەس"
-    }
-   ],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 265
-  },
-  {
    "key": "زەلیل",
    "variants": [],
    "real_name": null,
@@ -7394,17 +7357,6 @@
    "t11": null,
    "cross_refs": [],
    "n": 293
-  },
-  {
-   "key": "شەماڵ سائیب",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 294
   },
   {
    "key": "ص. ئەمین مزووری باڵا",
@@ -8599,30 +8551,6 @@
    "n": 362
   },
   {
-   "key": "م. م. عارف",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "dossier-only",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "بابەتەکانی: نیشتمان، کورد و کوردستان",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "یەکەم دەرکەوتن: ساڵ 6 ژمارە 2؛ دوایین: ساڵ 6 ژمارە 2؛ کۆی بابەت: 1",
-     "ref": "کۆرپەس"
-    }
-   ],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 363
-  },
-  {
    "key": "م. کاروومی",
    "variants": [],
    "real_name": null,
@@ -9107,12 +9035,13 @@
   {
    "key": "مزوری",
    "variants": [
-    "موصل: مزوری"
+    "موصل: مزوری",
+    "(ص) مزووری"
    ],
    "real_name": null,
    "dates": null,
    "status": "dossier-only",
-   "articles_so_far": 1,
+   "articles_so_far": 2,
    "facts": [],
    "in_journal": [
     {
@@ -9694,17 +9623,6 @@
    "facts": [],
    "in_journal": [],
    "n": 415
-  },
-  {
-   "key": "ن. ئاری",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 416
   },
   {
    "key": "ن. ئاوی",
@@ -10380,11 +10298,13 @@
   },
   {
    "key": "ڕەنجەڕۆ",
-   "variants": [],
+   "variants": [
+    "رەنجەرۆ ش"
+   ],
    "real_name": null,
    "dates": null,
    "status": "dossier-only",
-   "articles_so_far": 1,
+   "articles_so_far": 2,
    "facts": [],
    "in_journal": [
     {
@@ -10393,6 +10313,14 @@
     },
     {
      "fact": "یەکەم دەرکەوتن: ساڵ 10 ژمارە 2؛ دوایین: ساڵ 10 ژمارە 2؛ کۆی بابەت: 1",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "بابەتەکانی: خۆشەویستی، بێوەفایی، زیندان، خەم، مردن",
+     "ref": "کۆرپەس"
+    },
+    {
+     "fact": "یەکەم دەرکەوتن: ساڵ 10 ژمارە 4؛ دوایین: ساڵ 10 ژمارە 4؛ کۆی بابەت: 1",
      "ref": "کۆرپەس"
     }
    ],
@@ -12318,7 +12246,7 @@
  "numbering": {
   "scheme": "stable",
   "frozen_on": "2026-12-22",
-  "assigned": 438,
+  "assigned": 432,
   "max": 463,
   "next": 464,
   "rule": "Numbers are permanent identifiers, not a ranking. Never renumber. A new author takes numbering.next, which is then incremented. When two entries are merged, the surviving entry keeps its own number and the absorbed number is recorded in 'retired' pointing at the survivor, so an older note citing it still resolves. Numbers are never reused. Source-text authors (role=source_author) and institutional bylines are not numbered.",
@@ -12354,6 +12282,12 @@
   "150": "فائیق هۆشیار",
   "360": "م. عەلی مەدهۆش",
   "197": "ئیبراهیم نادری",
-  "201": "حەمدی"
+  "201": "حەمدی",
+  "180": "محەمەد قەرەداغی",
+  "416": "ئاری",
+  "294": "شەمال صائب",
+  "265": "ڕەنجەڕۆ",
+  "187": "مزوری",
+  "363": "میرزا صارف"
  }
 }
