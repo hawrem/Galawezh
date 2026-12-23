@@ -117,6 +117,8 @@ mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
 .arow:last-child{border-bottom:none}
 .arow:hover{background:var(--soft)}
 .arow .nm{font-weight:600;font-size:1.02rem}
+.arow .anum{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.8rem;min-width:3.4em;text-align:end;opacity:.75;flex:none}
+.arow .anum b{color:var(--accent);font-weight:700}
 .arow .alias{color:var(--muted);font-size:.84rem}
 .att{font-style:normal;color:var(--muted);opacity:.7;font-size:.86em}
 .arow .alt{color:var(--muted);font-size:.86rem;font-weight:400;opacity:.78;margin-inline-start:6px;line-height:1.5}
@@ -199,7 +201,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-22er.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-22et.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -420,11 +422,14 @@ function paintBios(_ignored){
   const L=$('list');
   const byKey={};
   D.articles.forEach(a=>{ if(a.author_key){const c=canon(a.author_key);(byKey[c]=byKey[c]||[]).push(a);} });
+  const anum=k=>(D.author_n&&D.author_n[k])||null;
   const bio=k=>D.bios.find(b=>b.author_key===k)
             ||D.bios.find(b=>(b.names||[]).indexOf(k)>=0);
   let names=Object.keys(byKey);
   const nq=norm(Q);
-  if(nq) names=names.filter(k=>{
+  const qd=(Q||'').trim().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+  if(/^[0-9]+$/.test(qd)){ const t=+qd; names=names.filter(k=>anum(k)===t); }
+  else if(nq) names=names.filter(k=>{
     const b=bio(k);
     const vars=(MERGED_OF[k]||[]).join(' ');
     return norm(k+' '+vars).includes(nq) || (b && norm(b.text+' '+(b.real_name||'')).includes(nq));
@@ -443,6 +448,7 @@ function paintBios(_ignored){
     const alias=b&&b.names?b.names.filter(x=>{const z=norm(x); if(seenV[z])return false; seenV[z]=1; return true;}):[];
     const allAlt=vshow.concat(alias);
     html+=`<div class="arow" onclick="openAuthor('${k.replace(/'/g,"\\'")}')">
+      <span class="anum">${anum(k)?('#'+anum(k)):''}</span>
       <span><span class="nm">${hl(k)}</span>${allAlt.length
         ?`<span class="alt">(${allAlt.map(x=>hl(x)).join('، ')})</span>`:''}</span>
       <span class="right">
