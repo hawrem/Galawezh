@@ -1060,13 +1060,16 @@
   {
    "key": "ع. چالاک",
    "variants": [
-    "عەبدوڵڵا جەوهەر"
+    "عەبدوڵڵا جەوهەر",
+    "جیم"
    ],
-   "real_name": null,
+   "real_name": "عەبدوڵڵا جەوهەر",
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 12,
-   "facts": [],
+   "articles_so_far": 14,
+   "facts": [
+    "بەرگی ١١: «جیم» = عەبدوڵڵا جەوهەر"
+   ],
    "in_journal": [
     {
      "fact": "پێنجەم بابەتی چالاک (عەبدوڵڵا جەوهەر، ١٩٢٠–١٩٨٢، دامەزرێنەری هاوبەشی کۆمەڵەی نهێنیی دارکەر لە کەرکووک).",
@@ -1601,18 +1604,15 @@
   {
    "key": "کچە کورد",
    "variants": [
-    "شن. شەماڵ",
-    "ن. س",
-    "کچە کورد (ب. س.)",
-    "گەلاوێژ ئەحمەد خواجە",
-    "کچەکورد",
-    "کچە کورد: ن. س"
+    "کچەکورد"
    ],
    "real_name": null,
    "dates": null,
    "status": "t11-derived",
-   "articles_so_far": 8,
-   "facts": [],
+   "articles_so_far": 4,
+   "facts": [
+    "«کچە کورد» واژووێکی هاوبەشە نەک کەسێکی دیاریکراو — چەند کەس بەم ناوەوە نووسیویانە"
+   ],
    "in_journal": [
     {
      "fact": "یەکەم دەرکەوتنی «کچە کورد» لەم کۆرپوسەدا — لە دووەم ژمارەی گەلاوێژدا، کانوونی دووەمی ١٩٤٠.",
@@ -2267,12 +2267,12 @@
    ]
   },
   {
-   "key": "میرزا صارف",
+   "key": "میرزا مارف",
    "variants": [
-    "میرزا مارف",
-    "م. م. عارف"
+    "م. م. عارف",
+    "میرزا صارف"
    ],
-   "real_name": null,
+   "real_name": "محەمەد مەعرووف (مارف) کوڕی مەلا ئەحمەد مووختار",
    "dates": null,
    "status": "t11-derived",
    "articles_so_far": 6,
@@ -3886,29 +3886,6 @@
    "n": 129
   },
   {
-   "key": "جیم",
-   "variants": [],
-   "real_name": "عەبدوڵڵا جەوهەر",
-   "dates": null,
-   "status": "t11-derived",
-   "articles_so_far": 2,
-   "facts": [
-    "بەرگی ١١: «جیم» = عەبدوڵڵا جەوهەر"
-   ],
-   "in_journal": [],
-   "links": [],
-   "open": [],
-   "t11": {
-    "has_bio_text": true,
-    "chars": 29,
-    "page": "بەرگی ١١، ل138",
-    "origin": "t11",
-    "kind": "bio"
-   },
-   "cross_refs": [],
-   "n": 130
-  },
-  {
    "key": "جەلال سەعید خەیلانی",
    "variants": [],
    "real_name": null,
@@ -4863,12 +4840,18 @@
   },
   {
    "key": "ن. س (کچە کورد)",
-   "variants": [],
-   "real_name": null,
+   "variants": [
+    "ن. س",
+    "کچە کورد: ن. س",
+    "ن. س. (کچە کوردێک)"
+   ],
+   "real_name": "ناهیدەی شێخ سەلام",
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 2,
-   "facts": [],
+   "articles_so_far": 4,
+   "facts": [
+    "بەرگی ١١ (ل٣٢٨): «ن. س» = ناهیدە کچی شێخ سەلام کوڕی شێخ ئەحمەدی عازەبان، ١٩٢٢ لە سلێمانی"
+   ],
    "in_journal": [],
    "n": 171
   },
@@ -9653,30 +9636,6 @@
    "n": 417
   },
   {
-   "key": "ن. س. (کچە کوردێک)",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "بابەتەکانی: هەمەڕەنگ، ژنان",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "یەکەم دەرکەوتن: ساڵ 3 ژمارە 1-2؛ دوایین: ساڵ 3 ژمارە 1-2؛ کۆی بابەت: 1",
-     "ref": "کۆرپەس"
-    }
-   ],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 418
-  },
-  {
    "key": "ن. ساریژ",
    "variants": [],
    "real_name": null,
@@ -10541,6 +10500,39 @@
    "facts": [],
    "in_journal": [],
    "n": 463
+  },
+  {
+   "key": "گەلاوێژ ئەحمەد خواجە",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": null,
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "n": 464
+  },
+  {
+   "key": "شن. شەماڵ",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": null,
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "n": 465
+  },
+  {
+   "key": "کچە کورد (ب. س.)",
+   "variants": [],
+   "real_name": null,
+   "dates": null,
+   "status": null,
+   "articles_so_far": 1,
+   "facts": [],
+   "in_journal": [],
+   "n": 466
   },
   {
    "key": "لیۆ تۆڵستۆی",
@@ -12246,9 +12238,9 @@
  "numbering": {
   "scheme": "stable",
   "frozen_on": "2026-12-22",
-  "assigned": 432,
+  "assigned": 433,
   "max": 463,
-  "next": 464,
+  "next": 467,
   "rule": "Numbers are permanent identifiers, not a ranking. Never renumber. A new author takes numbering.next, which is then incremented. When two entries are merged, the surviving entry keeps its own number and the absorbed number is recorded in 'retired' pointing at the survivor, so an older note citing it still resolves. Numbers are never reused. Source-text authors (role=source_author) and institutional bylines are not numbered.",
   "superseded": [
    "557",
@@ -12288,6 +12280,8 @@
   "294": "شەمال صائب",
   "265": "ڕەنجەڕۆ",
   "187": "مزوری",
-  "363": "میرزا صارف"
+  "363": "میرزا صارف",
+  "130": "ع. چالاک",
+  "418": "ن. س (کچە کورد)"
  }
 }
