@@ -15,7 +15,9 @@
    "dates": null,
    "status": "t11-derived",
    "articles_so_far": 66,
-   "facts": [],
+   "facts": [
+    "پەیوەندیی خێزانی: پەروین (#181) نەوەیەتی"
+   ],
    "in_journal": [
     {
      "fact": "ئەڵێ نزیکەی ١٩١١ ژمارەیەکی «بانگی کورد»ی بینیوە و ئەو کاتە بە تورکی ئەینووسی",
@@ -1628,7 +1630,8 @@
    "status": "t11-derived",
    "articles_so_far": 4,
    "facts": [
-    "«کچە کورد» واژووێکی هاوبەشە نەک کەسێکی دیاریکراو — چەند کەس بەم ناوەوە نووسیویانە"
+    "«کچە کورد» واژووێکی هاوبەشە نەک کەسێکی دیاریکراو — چەند کەس بەم ناوەوە نووسیویانە",
+    "بەرگی ١١ و لێکۆڵینەوە: باوکان بە ناوی ڕۆڵەکانیانەوە بڵاوکردنەوە لە گەلاوێژدا دوو نموونەی تۆمارکراوی هەیە"
    ],
    "in_journal": [
     {
@@ -4755,12 +4758,13 @@
   {
    "key": "مەلا مستەفا بێسارانی",
    "variants": [
-    "بێسارانی"
+    "بێسارانی",
+    "مەلا مستەفای بێسارانی"
    ],
    "real_name": null,
    "dates": "1642-1701",
    "status": "unidentified",
-   "articles_so_far": 4,
+   "articles_so_far": 6,
    "facts": [
     "بەرهەمەکانی دوای مردنی لە گەلاوێژدا بڵاو کراونەتەوە (1642-1701) — بەشداربووی گۆڤارەکە نەبووە"
    ],
@@ -4779,38 +4783,6 @@
     "بێسارانی"
    ],
    "posthumous": true
-  },
-  {
-   "key": "مەلا مستەفای بێسارانی",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "dossier-only",
-   "articles_so_far": 2,
-   "facts": [],
-   "in_journal": [
-    {
-     "fact": "بابەتەکانی: دڵداری، ئەدەبی کلاسیک، زمان، زاراوە",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "یەکەم دەرکەوتن: ساڵ 5 ژمارە 9؛ دوایین: ساڵ 5 ژمارە 11؛ کۆی بابەت: 2",
-     "ref": "کۆرپەس"
-    },
-    {
-     "fact": "مەلا مستەفای بێسارانی (مردوو ١٧٦٠، نێژراو لە دێی دوروە)؛",
-     "ref": "ساڵ ٥ ژمارە ٨، ل١–١٦"
-    },
-    {
-     "fact": "هەمان پەتەرنی ئەختەر دووبارە ئەبێتەوە، و ئەم جارە لە یەک ژمارەی نێوانیاندا: ژمارە ٨ پێڕستی شاعیرانی گۆرانی بڵاو ئەکاتەوە کە مەلا مستەفای بێسارانی (مردوو ١٧٦٠، نێژراو لە دێی دوروە)ی تێدایە؛",
-     "ref": "ساڵ ٥ ژمارە ٩، ل٤٠–٤١"
-    }
-   ],
-   "links": [],
-   "open": [],
-   "t11": null,
-   "cross_refs": [],
-   "n": 170
   },
   {
    "key": "ن. س (کچە کورد)",
@@ -4949,7 +4921,9 @@
    "dates": null,
    "status": "t11-derived",
    "articles_so_far": 2,
-   "facts": [],
+   "facts": [
+    "بەرگی ١١: عەبدوڵڵا عەزیز عەبدولڕەحیمی هەولێری بە ناوی کوڕەکەی «نەژاد»ەوە بڵاوی کردووەتەوە"
+   ],
    "in_journal": [],
    "links": [],
    "open": [],
@@ -4998,11 +4972,14 @@
   {
    "key": "هەژار",
    "variants": [],
-   "real_name": null,
+   "real_name": "صاڵح کوڕی سەعید کوڕی باپیر",
    "dates": null,
    "status": "unidentified",
    "articles_so_far": 2,
-   "facts": [],
+   "facts": [
+    "بەرگی ١١ (ل٧٢): «هەژار»ی گەلاوێژ صاڵح کوڕی سەعید کوڕی باپیرە، ١٩٢٧ لە دێی دوانزەئیمامی نزیک هەڵەبجە",
+    "⚠ ئەمە «هەژاری موکریانی» (عەبدولڕەحمان شەرەفکەندی) نییە — ژیاننامەیەکی هەڵە پێشتر بەم ناوەوە بەستبوویەوە"
+   ],
    "in_journal": [],
    "n": 179
   },
@@ -5013,7 +4990,9 @@
    "dates": null,
    "status": "t11-derived",
    "articles_so_far": 2,
-   "facts": [],
+   "facts": [
+    "پەیوەندیی خێزانی: نەوەی پیرەمێرد (#1)"
+   ],
    "in_journal": [],
    "links": [],
    "open": [],
@@ -5501,10 +5480,12 @@
    "key": "ئەحمەدی خانی",
    "variants": [],
    "real_name": "ئەحمەدێ خانی",
-   "dates": null,
+   "dates": "1650-1707",
    "status": "web-sourced",
    "articles_so_far": 1,
-   "facts": [],
+   "facts": [
+    "بەرهەمی دوای مردنی بڵاو کراوەتەوە (١٦٥٠–١٧٠٧) — بەشداربووی گۆڤارەکە نەبووە"
+   ],
    "in_journal": [
     {
      "fact": "شەرەفنامە (١٠٠٥ک) و ئەحمەدی خانی (١١٠٠ک) بە سەرچاوە بەکار ئەهێنێ؛",
@@ -5521,7 +5502,8 @@
     "kind": "bio"
    },
    "cross_refs": [],
-   "n": 205
+   "n": 205,
+   "posthumous": true
   },
   {
    "key": "ئەختەر",
@@ -12178,7 +12160,7 @@
  "numbering": {
   "scheme": "stable",
   "frozen_on": "2026-12-22",
-  "assigned": 425,
+  "assigned": 424,
   "max": 463,
   "next": 467,
   "rule": "Numbers are permanent identifiers, not a ranking. Never renumber. A new author takes numbering.next, which is then incremented. When two entries are merged, the surviving entry keeps its own number and the absorbed number is recorded in 'retired' pointing at the survivor, so an older note citing it still resolves. Numbers are never reused. Source-text authors (role=source_author) and institutional bylines are not numbered.",
@@ -12230,6 +12212,7 @@
   "411": "مامۆستا مەلا محەمەدی چۆڕەستانی",
   "133": "بەندی ڕۆژبەیانی",
   "160": "محەمەد تۆفیق وێردی",
-  "163": "دڵشادی ڕەسووڵی"
+  "163": "دڵشادی ڕەسووڵی",
+  "170": "مەلا مستەفا بێسارانی"
  }
 }
