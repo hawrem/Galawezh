@@ -386,7 +386,9 @@
    "dates": null,
    "status": "t11-derived",
    "articles_so_far": 23,
-   "facts": [],
+   "facts": [
+    "پەیوەندیی خێزانی: پەیوەست بە ڕەشید مەستی (#449)"
+   ],
    "in_journal": [
     {
      "fact": "جەلادەت بەدرخان بە ئامانجی ئەوە ئەلفوبێکەی داڕشت کە دوو پیت بۆ یەک دەنگ بەکار نەهێنرێ، و تۆفیق وەهبی ئەلفوبێی خۆی لە سەرەتای ١٩٢٠ەکاندا داڕشتبوو کە زۆرتر پشتی بە نەریتی ئینگلیزی ئەبەست، لە کاتێکدا بەدرخان پشتی بە فەرەنسی و تورکی ئەبەست.",
@@ -3502,7 +3504,8 @@
    "status": "t11-derived",
    "articles_so_far": 8,
    "facts": [
-    "بەرگی ١١: «ڕەمزی مەعرووف»، «ڕەمزی وەهبی» و «م. ڕەمزی» یەک کەسن"
+    "بەرگی ١١: «ڕەمزی مەعرووف»، «ڕەمزی وەهبی» و «م. ڕەمزی» یەک کەسن",
+    "پەیوەندیی خێزانی: پەیوەست بە کەمال ڕەمزی (#462)"
    ],
    "in_journal": [
     {
@@ -3674,11 +3677,13 @@
   },
   {
    "key": "ڕەشید محێدین",
-   "variants": [],
+   "variants": [
+    "ڕەشید محیەدین"
+   ],
    "real_name": null,
    "dates": null,
    "status": "unidentified",
-   "articles_so_far": 3,
+   "articles_so_far": 4,
    "facts": [],
    "in_journal": [
     {
@@ -5025,7 +5030,8 @@
    "articles_so_far": 2,
    "facts": [
     "بەرگی ١١ (ل٧٢): «هەژار»ی گەلاوێژ صاڵح کوڕی سەعید کوڕی باپیرە، ١٩٢٧ لە دێی دوانزەئیمامی نزیک هەڵەبجە",
-    "⚠ ئەمە «هەژاری موکریانی» (عەبدولڕەحمان شەرەفکەندی) نییە — ژیاننامەیەکی هەڵە پێشتر بەم ناوەوە بەستبوویەوە"
+    "⚠ ئەمە «هەژاری موکریانی» (عەبدولڕەحمان شەرەفکەندی) نییە — ژیاننامەیەکی هەڵە پێشتر بەم ناوەوە بەستبوویەوە",
+    "بەرگی ١١: هەژاری موکریانی لە گەلاوێژدا بە ناسناوی «پەشێو» نووسیویەتی — ئەم تۆمارە کەسێکی دیکەیە"
    ],
    "in_journal": [],
    "n": 179
@@ -9869,11 +9875,14 @@
   {
    "key": "پەشێو",
    "variants": [],
-   "real_name": null,
+   "real_name": "عەبدولڕەحمان شەرەفکەندی (هەژاری موکریانی)",
    "dates": null,
    "status": "unidentified",
    "articles_so_far": 1,
-   "facts": [],
+   "facts": [
+    "بەرگی ١١: «پەشێو» لە گەلاوێژدا هەژاری موکریانییە (١٩٢١–١٩٩١) — نەک عەبدوڵڵا پەشێوی دواتر",
+    "شیعری «لایلایە» (ساڵی ٨) لە کۆمەڵەی «ئالەکۆک»ەوە دووبارە بڵاو کراوەتەوە"
+   ],
    "in_journal": [],
    "n": 443
   },
@@ -9923,17 +9932,6 @@
    "n": 446
   },
   {
-   "key": "ڕەشید محیەدین",
-   "variants": [],
-   "real_name": null,
-   "dates": null,
-   "status": "unidentified",
-   "articles_so_far": 1,
-   "facts": [],
-   "in_journal": [],
-   "n": 447
-  },
-  {
    "key": "ڕەشید محەمەدعەلی",
    "variants": [],
    "real_name": null,
@@ -9951,7 +9949,9 @@
    "dates": null,
    "status": "t11-derived",
    "articles_so_far": 1,
-   "facts": [],
+   "facts": [
+    "پەیوەندیی خێزانی: خاڵی تۆفیق وەهبی (#10)"
+   ],
    "in_journal": [],
    "links": [],
    "open": [],
@@ -10123,7 +10123,7 @@
   {
    "key": "کەریم محەمەد",
    "variants": [],
-   "real_name": null,
+   "real_name": "کەریم زەند (١٩٢٤–٢٠١٧)",
    "dates": null,
    "status": "dossier-only",
    "articles_so_far": 1,
@@ -10237,7 +10237,9 @@
    "dates": null,
    "status": "dossier-only",
    "articles_so_far": 1,
-   "facts": [],
+   "facts": [
+    "پەیوەندیی خێزانی: کوڕی محەمەد ڕەمزی (#110)"
+   ],
    "in_journal": [
     {
      "fact": "لە چاپەکەدا بە «سلیمانی»ەوە واژوو کراوە",
@@ -12006,7 +12008,7 @@
  "numbering": {
   "scheme": "stable",
   "frozen_on": "2026-12-22",
-  "assigned": 408,
+  "assigned": 407,
   "max": 463,
   "next": 467,
   "rule": "Numbers are permanent identifiers, not a ranking. Never renumber. A new author takes numbering.next, which is then incremented. When two entries are merged, the surviving entry keeps its own number and the absorbed number is recorded in 'retired' pointing at the survivor, so an older note citing it still resolves. Numbers are never reused. Source-text authors (role=source_author) and institutional bylines are not numbered.",
@@ -12075,6 +12077,7 @@
   "352": "م. ع. کوردی",
   "399": "میرزا محەمەد ئەمین مەنگوڕی",
   "392": "شیرۆ موفتیزادە",
-  "433": "جەمال خەفاف"
+  "433": "جەمال خەفاف",
+  "447": "ڕەشید محێدین"
  }
 }
