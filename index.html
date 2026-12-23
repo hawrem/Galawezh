@@ -117,6 +117,7 @@ mark{background:#ffe9a8;padding:0 1px;border-radius:2px}
 .arow:last-child{border-bottom:none}
 .arow:hover{background:var(--soft)}
 .arow .nm{font-weight:600;font-size:1.02rem}
+.pill.posth{background:#f6e7e3;border-color:#e0c3bb;color:#9b2c1c}
 .au.src{color:#6a5526;opacity:.9}
 .au .rolelab,.au.src .rolelab{font-size:.68rem;color:var(--muted);margin-inline-start:6px;
   border:1px solid var(--line);border-radius:4px;padding:0 4px;white-space:nowrap}
@@ -207,7 +208,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-22ez.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-22fa.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -425,6 +426,7 @@ function buildMerges(){
   });
 }
 const canon=k=>MERGE[k]||k;
+const posth=k=>(D.posthumous&&D.posthumous[k])||null;
 
 function paintBios(_ignored){
   const L=$('list');
@@ -464,6 +466,7 @@ function paintBios(_ignored){
         ?`<span class="alt">(${allAlt.map(x=>hl(x)).join('، ')})</span>`:''}</span>
       <span class="right">
         <span class="pill">${n} بابەت</span>
+    ${posth(k)?`<span class="pill posth" title="بەرهەمی دوای مردن بڵاوکراوەتەوە">دووبارە بڵاوکراوە</span>`:''}
         <span class="pill ${b?(b.kind==='bio'?'has':'part'):'no'}">${b
           ?(b.kind==='unidentified'?(b.origin==='web'?'ناسراو نەکرا':'بەرگی ١١: نەناسرایەوە')
             :b.kind==='dossier'?'فاکتی گەلاوێژ'
@@ -490,6 +493,9 @@ function openAuthor(key){
   $('rdT').innerHTML=esc(main)+(vs.length
       ?` <span class="alt" style="font-size:.7em">(${vs.map(esc).join('، ')})</span>`:'');
   $('rdA').textContent=b&&b.real_name&&b.real_name!==key?b.real_name:'';
+  const ph=posth(main);
+  const phHtml=ph?`<div class="srcbox" style="color:#9b2c1c"><b>بەشداربووی گەلاوێژ نەبووە.</b> `
+      +`ئەم کەسە (${esc(ph)}) پێش دەرچوونی گۆڤارەکە کۆچی دوایی کردووە؛ بەرهەمەکانی لە لایەن ئیدارەوە دووبارە بڵاو کراونەتەوە.</div>`:'';
   const srcs=[...new Set(arts.filter(a=>a.src_author).map(a=>a.src_author))];
   const srcHtml=srcs.length
     ?`<div class="srcbox"><b>نووسەرانی دەقی سەرچاوە کە ئەم کەسە وەرگێڕاونیەتی (${srcs.length}):</b> `
@@ -512,7 +518,7 @@ function openAuthor(key){
       : '<span style="color:#9b2c1c">لە ژیاننامەکانی بەرگی ١١دا ژیاننامەی ئەم نووسەرە نەدۆزرایەوە</span>')
     +(b&&b.note?'<div style="margin-top:6px;color:#6a5526">'+esc(b.note)+'</div>':'')
     +(b&&b.source_note?'<div style="margin-top:6px;color:#6a5526;font-size:.85rem">'+esc(b.source_note)+'</div>':'')
-    +srcHtml;
+    +phHtml+srcHtml;
   let body = b ? '<div style="white-space:pre-wrap">'+hl(b.text)+'</div>' : '';
   if(b&&b.sources&&b.sources.length)
     body += '<div class="srcs"><b>سەرچاوەکان</b><ul>'
