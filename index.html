@@ -217,7 +217,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-23go.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-24gp.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -238,6 +238,7 @@ details.vol.pend{border-left-color:var(--muted)}
 
 <script>
 let D={articles:[],issues:[],bios:[]}, MODE='browse', Q='';
+let HASHLOCK=false;
 const $=i=>document.getElementById(i);
 const DROP=/[\u064B-\u0652\u0640\u200c\u200d]/g;
 function norm(s){return (s||'').replace(DROP,'')
@@ -269,6 +270,7 @@ fetch('corpus.json?v=' + (document.body.dataset.build || 'dz'))
     a.dial,a.note,a.year,a.month].join(' '));});
   D.bios.forEach(b=>{b._s=norm(b.author_key+' '+b.real_name+' '+b.text);});
   buildTags();
+  routeHash();
   const nTx=D.articles.filter(a=>a.src!=='t11').length;
   const nIx=D.articles.length-nTx;
   $('nA').textContent=nTx+(nIx?' + '+nIx:'');
@@ -706,8 +708,18 @@ function openRd(id){const a=D.articles.find(x=>x.id===id);if(!a)return;
       +(a.alt_names&&a.alt_names.length?'<br><br><b>ناوەکانی تری پێڕستەکە:</b> '+esc(a.alt_names.join('، ')):'')
       +'</div>'
     : hl(a.text));
-  $('ov').classList.add('on');document.body.style.overflow='hidden';}
-function closeRd(){$('ov').classList.remove('on');document.body.style.overflow='';}
+  $('ov').classList.add('on');document.body.style.overflow='hidden';
+  HASHLOCK=true; try{location.hash='a/'+id;}catch(e){} HASHLOCK=false;}
+function closeRd(){$('ov').classList.remove('on');document.body.style.overflow='';
+  if(/^#a\//.test(location.hash)){HASHLOCK=true;
+    try{history.replaceState(null,'',location.pathname+location.search);}catch(e){location.hash='';}
+    HASHLOCK=false;}}
+function routeHash(){
+  const m=/^#a\/(\d+)$/.exec(location.hash||'');
+  if(!m||!D.articles.length)return;
+  openRd(parseInt(m[1],10));}
+window.addEventListener('hashchange',()=>{if(HASHLOCK)return;
+  if(/^#a\/\d+$/.test(location.hash||''))routeHash(); else closeRd();});
 $('ov').onclick=e=>{if(e.target.id==='ov')closeRd();};
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeRd();});
 </script>
