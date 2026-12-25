@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this corpus, please cite it as below."
+type: dataset
+title: "Gelawêj Corpus (1939–1949): a hand-tagged corpus of the Kurdish journal Gelawêj"
+abstract: >-
+  A working corpus of the Kurdish journal Gelawêj (Baghdad, 1939–1949), built
+  issue by issue from transcriptions, with every article read in full and
+  tagged by hand. Includes the corpus itself, a concordance of translation
+  terms, contributor biographies, and a browsing and search interface.
+authors:
+  - family-names: "Majeed"
+    given-names: "Harem Abdalla"
+    orcid: "https://orcid.org/0009-0004-3205-1440"
+    affiliation: "Kent State University"
+version: "0.1.0"
+date-released: "2026-12-25"
+license: CC-BY-4.0
+repository-code: "https://github.com/hawrem/galawezh"
+keywords:
+  - Kurdish
+  - Sorani
+  - Gelawêj
+  - corpus linguistics
+  - translation studies
+  - translation history
+  - digital humanities

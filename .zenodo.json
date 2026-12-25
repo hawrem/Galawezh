@@ -1,0 +1,27 @@
+{
+  "title": "Gelawêj Corpus (1939–1949): a hand-tagged corpus of the Kurdish journal Gelawêj",
+  "description": "<p>A working corpus of the Kurdish journal <em>Gelaw&#234;j</em> (Baghdad, 1939&#8211;1949), built issue by issue from transcriptions, with every article read in full and tagged by hand. The repository holds the corpus itself (<code>corpus.json</code>), a concordance of translation terms, contributor biographies, and a self-contained browsing and search interface.</p><p>This release covers Year 5, no. 6 (June 1944): 26 items, roughly 68,000 characters, and 7 contributor biographies. Further issues will be added in later releases.</p><p>Compiled by Harem Abdalla Majeed, PhD student in Translation Studies, Kent State University.</p>",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "kur",
+  "creators": [
+    {
+      "name": "Majeed, Harem Abdalla",
+      "orcid": "0009-0004-3205-1440",
+      "affiliation": "Kent State University"
+    }
+  ],
+  "keywords": [
+    "Kurdish",
+    "Sorani",
+    "Gelawêj",
+    "corpus linguistics",
+    "translation studies",
+    "translation history",
+    "periodicals",
+    "Iraq",
+    "digital humanities",
+    "low-resource languages"
+  ]
+}
