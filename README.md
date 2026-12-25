@@ -1,5 +1,7 @@
 # Gelawêj Corpus — کۆرپوسی گۆڤاری گەلاوێژ
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25643282.svg)](https://doi.org/10.5281/zenodo.25643282)
+
 A corpus of the Kurdish journal *Gelawêj* (Baghdad, 1939–1949), built issue by
 issue from transcriptions, with every article read in full and tagged by hand.
 Compiled by Harem Abdalla Majeed.
@@ -93,6 +95,20 @@ The scripts live in `tools/`.
   Hoshyar's recollection and are treated here as an estimate. This corpus
   follows the index: 99.
 
+## How to cite
+
+Majeed, H. A. (2026). *Gelawêj Corpus (1939–1949): a hand-tagged corpus of the
+Kurdish journal Gelawêj* (Version 1.0.0) [Data set]. Zenodo.
+https://doi.org/10.5281/zenodo.25643282
+
+- **10.5281/zenodo.25643282** — all versions. Use this one. It always resolves
+  to the newest release and gathers citations across every version.
+- **10.5281/zenodo.25643283** — version 1.0.0 only. Use it when you need the
+  exact state of the data you worked from.
+
+`CITATION.cff` carries the same, so GitHub's "Cite this repository" button and
+most reference managers can read it directly.
+
 ## Licence
 
-CC BY 4.0. See `LICENSE`. Cite with `CITATION.cff`.
+CC BY 4.0. See `LICENSE`.

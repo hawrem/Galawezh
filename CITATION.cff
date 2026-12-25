@@ -13,6 +13,14 @@ authors:
     given-names: "Harem Abdalla"
     orcid: "https://orcid.org/0009-0004-3205-1440"
     affiliation: "Kent State University"
+doi: "10.5281/zenodo.25643282"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25643282"
+    description: "Concept DOI — always resolves to the latest version"
+  - type: doi
+    value: "10.5281/zenodo.25643283"
+    description: "DOI for version 1.0.0"
 version: "1.0.0"
 date-released: "2026-12-25"
 license: CC-BY-4.0
