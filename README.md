@@ -21,14 +21,13 @@ Compiled by Harem Abdalla Majeed.
 ### Processing stage
 
 `issues[].status` records how far each issue has come through this project's own
-workflow. All 99 carry full article text and tags regardless of the value.
+workflow. All 99 carry full article text and tags.
 
+- **done** — 85 issues
 - **complete** — 14 issues: vol. 1 entire, 3 of vol. 2, 1 of vol. 5
-- **done** — 69 issues: 4 of vol. 4, then vols. 5 through 10
-- **uploaded** — 16 issues: 2 of vol. 2, all 6 of vol. 3, 8 of vol. 4
 
-`volumes[].issues_done` counts only the issues at **complete**, so it reads 14
-of 99. It is not a count of how much text is in the corpus.
+`volumes[].issues_done` counts issues at **done** or **complete**, so every
+volume now reads as finished.
 
 ## Deploy
 
