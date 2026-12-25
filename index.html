@@ -189,6 +189,48 @@ details.vol.pend{border-left-color:var(--muted)}
     Compiled by Harem Abdalla Majeed.</div>
 </div></header>
 
+<style>
+#intro{background:var(--card,#fffdf8);border-bottom:1px solid var(--line,#e2d6c0)}
+#intro .wrap{padding:20px 0 18px}
+#intro h2{margin:0 0 10px;font-size:1.08rem;font-weight:600}
+#intro p{margin:0 0 11px;max-width:74ch;line-height:1.85}
+#intro .q{border-inline-start:3px solid var(--accent,#9a6b1f);padding-inline-start:12px;
+          margin:0 0 13px;color:var(--accent,#9a6b1f)}
+#intro .cite{font-size:.88rem;color:#7d6b50;border-top:1px dashed var(--line,#e2d6c0);
+             padding-top:10px;margin-top:4px}
+#intro .fig{font-weight:600}
+#intro summary{cursor:pointer;font-size:.9rem;color:var(--accent,#9a6b1f);
+               list-style:none;padding:4px 0}
+#intro summary::-webkit-details-marker{display:none}
+#intro summary::before{content:"▾ ";font-size:.8rem}
+#intro details[open] summary::before{content:"▴ "}
+</style>
+<section id="intro"><div class="wrap">
+  <h2>لە ئاوێنەی ژمارەی یەکەمەوە</h2>
+  <p class="q">لە کانوونی یەکەمی ١٩٣٩، ئیبراهیم ئەحمەد لە پێشەکیی یەکەم ژمارەی گەلاوێژدا نووسی کە
+  لە سەردەمی ڕووناکی و خوێندن و زانیندا «لە ڕووی زەمینا گۆڤارێکی کوردی نییە!»</p>
+  <p>٨٧ ساڵ دواتر، ئەو گۆڤارە هەیە و ئەم کۆرپوسەش لە سەر بنەمای ئەو دروست بووە. بەڵام گلەییەکە
+  شێوەی گۆڕیوە: ئەمڕۆ لە سەردەمی کۆرپوس و ئامار و وەرگێڕانی مەکینەییدا، بۆ زمانی کوردی ئەو
+  کۆرپوسە مێژووییانەی کە ئامادەن بۆ گەڕان و ژماردن زۆر کەمن. ئەم کارە هەوڵێکە بۆ پڕکردنەوەی
+  بەشێکی بچووک لەو بۆشاییە.</p>
+
+  <details>
+    <summary>زیاتر دەربارەی کۆرپوسەکە</summary>
+    <p>گەلاوێژ (بەغدا، ١٩٣٩–١٩٤٩) یەکێکە لە گرنگترین گۆڤارە ئەدەبی و ڕۆشنبیرییەکانی کوردی
+    سەردەمی خۆی. ئەم کۆرپوسە هەر <span class="fig">٩٩</span> ژمارەکەی لەخۆ دەگرێت:
+    <span class="fig">٢٬٧٦٦</span> تۆمار، <span class="fig">٤٠٩</span> نووسەری ژمارەدار،
+    نزیکەی <span class="fig">١٫٢٧</span> ملیۆن وشە، و <span class="fig">٨٦٠</span> وەرگێڕان.
+    هەر بابەتێک بە تەواوی خوێندراوەتەوە و بە دەست تاگ کراوە: جۆری نووسین، بابەت، شێوەزار،
+    و ئەوەی وەرگێڕانە یان نا.</p>
+    <p>لە هەمان پێشەکیدا ئیبراهیم ئەحمەد باسی پشێویی ڕێنووسیشی کرد و وتی لەو ژمارەیەدا
+    «هەر نووسەرە خۆی چۆنی نووسی بێ هەروا لە چاپ درا». ئەو پشێوییە هێشتا لە دەقەکاندا دیارە.
+    پیتەکان نوێ کراونەتەوە، بەڵام یەکخستنی ڕێنووس هێشتا لە ژێر کاردایە.</p>
+    <p class="cite">ئاماژەپێکردن · Cite as: Harem Abdalla Majeed, <i>کۆرپوسی گۆڤاری گەلاوێژ
+    / A working corpus of Gelawêj (1939–1949)</i>.
+    ORCID <a href="https://orcid.org/0009-0004-3205-1440">0009-0004-3205-1440</a>.</p>
+  </details>
+</div></section>
+
 <div class="searchbar"><div class="wrap">
   <input id="q" type="search" placeholder="گەڕان لە ناونیشان، نووسەر، دەق و بابەتدا…" autocomplete="off">
 </div></div>
@@ -200,6 +242,7 @@ details.vol.pend{border-left-color:var(--muted)}
     <button class="tab" data-m="bio">نووسەران · Authors <span class="b" id="cBio"></span></button>
     <button class="tab" data-m="topic">بابەتەکان · Topics</button>
     <button class="tab" data-m="trn">وەرگێڕان · Translators <span class="b" id="cTrn"></span></button>
+    <button class="tab" data-m="conc">کۆنکۆردانس · Concordance</button>
   </div>
   <div class="stats" id="stats" hidden></div>
   <div class="bar">
@@ -217,7 +260,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-24gp.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-25gq.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -332,6 +375,7 @@ function run(){
   if(MODE==='browse') return browse(arts);
   if(MODE==='topic')  return paintTopics();
   if(MODE==='trn')    return paintTrn();
+  if(MODE==='conc')   return paintConc();
   if(MODE==='bio')    return paintBios();
   return paintArts(arts, true);
 }
@@ -634,6 +678,22 @@ function paintTrn(){
   $('n').textContent=AD(shown); $('nlab').textContent='وەرگێڕ';
 }
 
+function paintConc(){
+  $('n').textContent=AD(1116); $('nlab').textContent='ئەنجامی کۆنکۆردانس';
+  $('list').innerHTML=`<div class="ixbox" style="line-height:1.85">
+    <b>کۆنکۆردانسی زاراوەکانی وەرگێڕان — بە زووی لێرە دەبێت.</b><br><br>
+    کۆنکۆردانسێکی KWIC بۆ زاراوەکانی وەرگێڕان لە هەموو ${AD(2766)} تۆمارەکەدا ئامادە کراوە:
+    ${AD(1116)} ئەنجام، لەگەڵ ${AD(10)} وشە لە هەر دوو لای هەر ئەنجامێک، ساڵ و ژمارە و
+    لاپەڕە و نووسەر، و تێبینی بۆ هەر حاڵەتێکی دوودڵ.<br><br>
+    زاراوەکان: وەرگێڕ، تەرجەمە، «لە …ەوە وەرگیراوە»، «کراوە بە کوردی»، دەستکاری، نەقڵ،
+    «لە ئەدەبیاتی …ەوە»، ئیقتیباس، هەڵگێڕانەوە، «لە زمانی …ەوە»، «هێنانە سەر شێوەی»،
+    و شێوازەکانی زمانی سەرچاوە.<br><br>
+    تا ئەو کاتە، فایلەکان لە کۆگای پڕۆژەکەدان:
+    <code>concordance.csv</code>، <code>concordance_counts.csv</code> و
+    <code>concordance_excluded.csv</code> لە
+    <a href="https://github.com/hawrem/Galawezh">github.com/hawrem/Galawezh</a>.
+  </div>`;
+}
 function paintTopics(){
   const L=$('list');
   const nq=norm(Q);
