@@ -1,19 +1,38 @@
 # Gelawêj Corpus — کۆرپوسی گۆڤاری گەلاوێژ
 
-A working corpus of the Kurdish journal *Gelawêj* (Baghdad, 1939–1949), built
-issue by issue from transcriptions, with every article read in full and tagged
-by hand. Compiled by Harem Abdalla Majeed.
+A corpus of the Kurdish journal *Gelawêj* (Baghdad, 1939–1949), built issue by
+issue from transcriptions, with every article read in full and tagged by hand.
+Compiled by Harem Abdalla Majeed.
 
-**Currently in the corpus:** Year 5, no. 6 (June 1944) — 26 items, 68,000
-characters, 7 contributor biographies.
+**Coverage: the complete run.** All 10 volumes, all 99 issues, 1939 to 1949.
+
+| | |
+|---|---|
+| Volumes | 10 |
+| Issues | 99 — every one represented |
+| Articles | 2,766 — every one with its full text |
+| Characters of article text | 7,332,965 |
+| Carrying a printed page range | 2,755 (99%) |
+| Carrying a named author | 1,571, across 415 contributors |
+| Marked as translations | 860 (plus 17 marked uncertain) |
+| Contributor biographies | 729 written; 32 contributors still without one |
+| Concordance rows | 1,116 |
+
+### Processing stage
+
+`issues[].status` records how far each issue has come through this project's own
+workflow. All 99 carry full article text and tags regardless of the value.
+
+- **complete** — 14 issues: vol. 1 entire, 3 of vol. 2, 1 of vol. 5
+- **done** — 69 issues: 4 of vol. 4, then vols. 5 through 10
+- **uploaded** — 16 issues: 2 of vol. 2, all 6 of vol. 3, 8 of vol. 4
+
+`volumes[].issues_done` counts only the issues at **complete**, so it reads 14
+of 99. It is not a count of how much text is in the corpus.
 
 ## Deploy
 
 Put `index.html` and `corpus.json` in the repo root. That is the whole site.
-
-The earlier files — `data.json`, `bios.json`, `articles.json` — are no longer
-used and can be deleted. This is a different site: it indexes **your own
-corpus**, not the Zheen Centre's index of the whole run.
 
 ## The four tabs
 
@@ -37,31 +56,44 @@ Assigned by reading each article, not taken from the 1944 or 2016 editors.
 - **subj** (subject): ئەدەبی کوردی، ئەدەبی بێگانە، نیشتمانپەروەری، مێژوو،
   کۆمەڵناسی، عەشیرەت و ئەتنۆگرافیا، ژنان، ئایین و فەلسەفە، زمان، زانست،
   جوگرافیا، فۆلکلۆر، بازرگانی، لاوان، گەلاوێژ خۆی
-- **dial** (language variety): سۆرانی، کەڵهوڕی، هەورامی، کورمانجی
+- **dial** (language variety): سۆرانی، کەڵهوڕی، هەورامی، کورمانجی and finer
+  labels. Filled in for 795 articles; left empty where the variety is plain
+  Sorani prose or was not judged.
 - **tr** (translation): نا / ڕەنگە / دڵنیا نیم / بەڵێ / بەڵێ — بێ ناوهێنان
 
 `note` carries anything that needed saying about an individual article.
 
-## Adding the next issue
+## Adding an issue
+
+The scripts live in `tools/`.
 
 1. Transcribe the issue as a `.docx` in the same shape: Heading 1 per numbered
    article, Heading 2 for sub-items, contents table with `TITLE — AUTHOR`.
-2. `parse_issue.py` turns it into article records.
-3. Read each article and extend `tags_y5i6.py` with its tags.
-4. `extract_bios.py` finds the new authors' biographies in vol. 11 and attaches
-   them. It only accepts a match anchored on the person's own heading line in
-   the biography section — a wrong biography is worse than none.
+2. `tools/parse_issue.py` turns it into article records.
+3. Read each article and tag it.
+4. `tools/extract_bios.py` finds the new authors' biographies in vol. 11 and
+   attaches them. It only accepts a match anchored on the person's own heading
+   line in the biography section — a wrong biography is worse than none.
 5. Rebuild `corpus.json`.
 
 ## What to be careful about
 
 - **Article text is a normalised reading edition.** Modern Kurdish orthography
-  (ڵ ڕ ێ ۆ) throughout; the 1944 printing used none of it. Fine for reading and
-  searching, not for quotation. Quote from the scan.
+  (ڵ ڕ ێ ۆ) throughout; the original printing used none of it. Fine for reading
+  and searching, not for quotation. Quote from the scan.
 - **Biographies are the Zheen Centre's work**, quoted from vol. 11 with the page
   number given each time. They are not part of what is original here.
-- **7 of 20 contributors have a biography.** Several genuinely have none in
-  vol. 11; the Biographies tab lists who is missing rather than hiding it.
-- Printed page ranges come from vol. 11's index and are present for 15 of the
-  26 items. Comparing an article's length against its page range is a cheap
-  check for dropped text when importing a new issue.
+- **32 contributors have no biography.** Several genuinely have none in vol. 11;
+  the Biographies tab lists who is missing rather than hiding it.
+- **The dialect tag is partial** — 795 of 2,766 articles. Absence of a tag does
+  not mean the article is Sorani.
+- Printed page ranges come from vol. 11's index. Comparing an article's length
+  against its page range is a cheap check for dropped text when importing.
+- Vol. 11's own preface claims the run was 118 numbers in 105 booklets, while
+  its index yields 99 booklets and 116 numbers. The preface figures are Faiq
+  Hoshyar's recollection and are treated here as an estimate. This corpus
+  follows the index: 99.
+
+## Licence
+
+CC BY 4.0. See `LICENSE`. Cite with `CITATION.cff`.
