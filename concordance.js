@@ -4,7 +4,7 @@
    (ك/ک, ي/ى/ی, أآإ/ا, ؤ/و, ة/ە, word-final ه/ە, tatweel, harakat). Variant spellings stay distinct
    words unless the reader ticks "ignore spelling differences", which uses the site's norm(). */
 let CX=null, CHITS=[], CSHOW=100, CTAB=null, CSEQ=0;
-const CO={tool:'kwic',q:'',mode:'start',sort:'year',loose:false,w:10,span:5,stat:'ll',min:3,hide:true,n:2,
+const CO={tool:'kwic',q:'',mode:'start',sort:'year',loose:false,w:10,span:5,stat:'ll',min:3,hide:true,n:2,kmin:5,ktx:10,
   y1:'1939',y2:'1949',set:'all',form:'',subj:'',au:''};
 const WORD=/[\p{L}\p{M}\p{N}\u0640\u200c\u200d]+/gu, QWORD=/[\p{L}\p{M}\p{N}\u0640\u200c\u200d*?]+/gu;
 const TOOLS=[['kwic','کۆنکۆردانس','Concordance'],['dist','دابەشبوون','Distribution'],['coll','هاوڕێوشەکان','Collocates'],
@@ -16,7 +16,7 @@ const HINT={
  comp:'چەند وشەیەک بە کۆما جیا بکەوە · Up to five words, separated by commas, compared year by year.',
  list:'هەموو وشەکان بەپێی ژمارە؛ دەتوانیت سەرەتای وشەیەک بنووسیت · Every word form by frequency. Type a beginning to narrow it, or leave it empty.',
  ngram:'ئەو وشانەی زۆرجار پێکەوە دێن · Word sequences that repeat. Type a word to see only sequences with it, or leave it empty.',
- key:'ئەو بەشەی هەڵیدەبژێریت لەگەڵ باقی کۆرپوسەکە بەراورد دەکرێت · Words typical of the part you choose, against the rest of the corpus.'};
+ key:'بەشێک هەڵبژێرە؛ ئەو وشانە دەبینیت کە لەوێ زیاتر یان کەمتر لە باقی کۆرپوسەکە بەکار هاتوون · Choose a part of the corpus to see which words it uses more, or less, than the rest.'};
 const en=x=>'<bdi dir="ltr">'+x+'</bdi>', bi=s=>{const i=s.indexOf(' · ');return i<0?s:s.slice(0,i+3)+en(s.slice(i+3));};
 const cn=x=>Number(x).toLocaleString('en');
 const cIsTr=a=>String(a.tr||'').indexOf('بەڵێ')===0;
@@ -87,8 +87,9 @@ function cLL(a,b,n1,n2){ // Dunning's log-likelihood: a of n1 words here, b of n
 /* ---- running a tool ---- */
 function cHash(){const h=CO.q||CO.tool!=='kwic'?'#c/'+encodeURIComponent(CO.q)+(CO.tool!=='kwic'?'/'+CO.tool:''):'';
   HASHLOCK=true;try{history.replaceState(null,'',location.pathname+location.search+h);}catch(e){}HASHLOCK=false;}
+function cX(){const b=$('cx'); if(b) b.hidden=!$('cq').value;}
 function cRun(q){
-  if(q!==undefined){CO.q=q;$('cq').value=q;} else CO.q=$('cq').value.trim();
+  if($('cq')){ if(q!==undefined){CO.q=q;$('cq').value=q;} else CO.q=$('cq').value.trim(); cX(); }
   CSHOW=100; CHITS=[]; CTAB=null; const R=$('cres'), my=++CSEQ; cHash();
   if(!CO.q&&!/^(list|ngram|key)$/.test(CO.tool)){R.innerHTML='';$('n').textContent=AD(0);return;}
   const wait=x=>{R.innerHTML='<div class="empty" role="status">دەقەکان ئامادە دەکرێن · Working on the texts'+x+'</div>';};
@@ -204,18 +205,30 @@ function cNgram(P){
   $('cres').innerHTML=rows.length?cTable('',[['دەستەواژە · Sequence','w'],[HT,'n'],[TX,'n'],[PT,'n']],rows)+'<p class="chint">ئەوانەی تەنیا لە یەک دوو دەقدان لەوانەیە ناونیشان یان دووبارەبوونەوە بن · <bdi dir="ltr">A sequence found in only one or two texts may be a heading or a refrain, so check the Texts column.</bdi></p>':'<div class="empty">هیچ نەدۆزرایەوە · Nothing repeats that often.</div>';
   CTAB=['ngrams',[['sequence','hits','texts','per_10000']].concat(rows.map(r=>[r[0],r[1],r[2],r[3].toFixed(4)]))];
 }
+const PART=['y1','y2','set','form','subj','au'], ALL={y1:'1939',y2:'1949',set:'all',form:'',subj:'',au:''};
+const PRESET=[['وەرگێڕان · Translations',{set:'tr'}],['شیعر · Poetry',{form:'شیعر'}],['چیرۆک · Stories',{form:'چیرۆک'}],['زانست · Science',{subj:'زانست'}],['ژنان · Women',{subj:'ژنان'}],['مێژوو · History',{subj:'مێژوو'}],['1939–1942',{y2:'1942'}],['1946–1949',{y1:'1946'}]];
+const cPick=o=>{const x={};PART.forEach(k=>x[k]=o[k]);return x;};
+let cOther={...ALL,set:'tr'}; // keywords keeps its own part, so it never narrows the other tools
+function cTool(t){ if((t==='key')!==(CO.tool==='key')){const now=cPick(CO);Object.assign(CO,cOther);cOther=now;} CO.tool=t; }
 function cKey(P){
-  if(cWhole()){ $('n').textContent=AD(0);
-    $('cres').innerHTML=`<div class="empty">سەرەتا بەشێک هەڵبژێرە · First choose a part of the corpus above, or start with one of these:<br><br><button class="ghost" data-p="tr">وەرگێڕانەکان بەرامبەر باقی · Translations against the rest</button> <button class="ghost" data-p="a">١٩٣٩–١٩٤٢</button> <button class="ghost" data-p="b">١٩٤٦–١٩٤٩</button></div>`;
-    document.querySelectorAll('#cres [data-p]').forEach(b=>b.onclick=()=>{const p=b.dataset.p;if(p==='tr')CO.set='tr';if(p==='a')CO.y2='1942';if(p==='b')CO.y1='1946';paintConc();$('cpart').open=true;}); return;}
-  const F=new Uint32Array(CX.vocab.length); CX.docs.forEach(d=>{for(const w of d.t) F[w]++;});
-  const N2=CX.N-P.N, rng=cTexts(P), ok=CO.q?cMatch(CO.q.split(/[\s،,|]/)[0],CO.loose)[0]:null, rows=[];
-  P.f.forEach((a,i)=>{const b=F[i]-a; if(a<Math.max(CO.min,1)||(ok&&!ok[i])) return; const r1=a/P.N, r2=b/N2; if(r1<=r2) return;
-    rows.push([CX.vocab[i],a,b,rng[i],cLL(a,b,P.N,N2),Math.log2((a+.5)/P.N/((b+.5)/N2))]);});
-  rows.sort((x,y)=>y[4]-x[4]); $('n').textContent=AD(rows.length); $('nlab').textContent='وشە';
-  $('cres').innerHTML=`<div class="stats">${en(`${cn(P.N)} words in ${cn(P.T)} texts, against the other ${cn(N2)} words`)}</div>`+cTable('',[[WD,'w'],['لێرە · Here','n'],['لە باقیدا · In the rest','n'],[TX,'n'],['Log-likelihood','n'],['Log ratio','n']],rows)+
-   '<p class="chint">Log ratio 1 = دوو هێندە · twice as frequent here, 2 = چوار هێندە · four times. ڕێنووسی گۆڤارەکە لە ساڵێکەوە بۆ ساڵێکی تر گۆڕاوە، بۆیە کاتێک ساڵەکان بەراورد دەکەیت هەندێک جیاوازی تەنیا ڕێنووسن · <bdi dir="ltr">Spelling is not the same in every year of the corpus, so when you compare years some differences are only spelling. A word found in one or two texts is about those texts, not the whole part.</bdi></p>';
-  CTAB=['keywords',[['word','here','rest','texts_here','log_likelihood','log_ratio']].concat(rows.map(r=>r.map(v=>typeof v==='number'&&!Number.isInteger(v)?v.toFixed(3):v)))];
+  if(cWhole()||!(CX.N-P.N)){ $('n').textContent=AD(0); $('cres').innerHTML='<div class="empty">بەشێک هەڵبژێرە · Choose a part of the corpus above. The whole corpus has nothing to be compared with.</div>'; return;}
+  const V=CX.vocab.length, F=new Uint32Array(V), TT=new Uint32Array(V), last=new Int32Array(V).fill(-1);
+  CX.docs.forEach((d,i)=>{for(const w of d.t){F[w]++;if(last[w]!==i){last[w]=i;TT[w]++;}}});
+  const N2=CX.N-P.N, rng=cTexts(P), top=new Set(), more=[], less=[];
+  if(CO.hide) [...F.keys()].sort((x,y)=>F[y]-F[x]).slice(0,100).forEach(x=>top.add(x));
+  for(let i=0;i<V;i++){ if(top.has(i)||!F[i]) continue; const a=P.f[i], b=F[i]-a, up=a/P.N>b/N2;
+    if((up?a:b)<CO.kmin||(up?rng[i]:TT[i]-rng[i])<CO.ktx) continue;
+    const ll=cLL(a,b,P.N,N2); if(ll<15.13) continue;
+    (up?more:less).push([CX.vocab[i],a,b,up?rng[i]:TT[i]-rng[i],1e4*a/P.N,1e4*b/N2,ll,Math.log2((a+.5)/P.N/((b+.5)/N2))]);}
+  [more,less].forEach(x=>x.sort((p,q)=>q[6]-p[6]));
+  $('n').textContent=AD(more.length+less.length); $('nlab').textContent='وشە';
+  const cols=t=>[[WD,'w'],['لێرە · Here','n'],['لە باقیدا · Rest','n'],[t,'n'],['لێرە، ١٠٬٠٠٠ · Here per 10k','n'],['باقی، ١٠٬٠٠٠ · Rest per 10k','n'],['Log-likelihood','n'],['Log ratio','n']];
+  const none='<div class="ctab"><p class="chint">هیچ · None at these limits.</p></div>';
+  $('cres').innerHTML=`<div class="stats">${en(`${cn(P.N)} words in ${cn(P.T)} texts, compared with the other ${cn(N2)} words in ${cn(CX.docs.length-P.T)} texts`)}</div>`+
+   '<h3 class="ch">لێرە زیاترن · Used more here</h3>'+(more.length?cTable('',cols('دەق لێرە · Texts here'),more,60):none)+
+   '<h3 class="ch">لێرە کەمترن · Used less here</h3>'+(less.length?cTable('',cols('دەقی باقی · Texts in rest'),less,60):none)+
+   '<p class="chint">تەنیا ئەو وشانەی جیاوازییەکەیان بە ڕێکەوت نییە (p &lt; 0.0001) · <bdi dir="ltr">Only differences very unlikely to be chance are listed (p &lt; 0.0001), strongest evidence first. Log ratio 1 means twice as frequent here, 2 four times, −1 half.</bdi> <bdi dir="ltr">Spelling and word division are not the same in every year (لەسەر and لە سەر), so when you compare years some keywords are only spelling.</bdi></p>';
+  CTAB=['keywords',[['word','here','rest','texts','here_per_10000','rest_per_10000','log_likelihood','log_ratio']].concat(more.concat(less).map(r=>r.map(v=>typeof v==='number'&&!Number.isInteger(v)?v.toFixed(3):v)))];
 }
 
 /* ---- opening a hit, download ---- */
@@ -240,33 +253,36 @@ function paintConc(){
   const Y=[];for(let y=1939;y<=1949;y++)Y.push([y,y]);
   $('nlab').textContent='ئەنجام'; $('n').textContent=AD(CHITS.length);
   $('list').innerHTML=`<div class="ctools" role="group" aria-label="Tools">${TOOLS.map(t=>`<button data-t="${t[0]}" aria-pressed="${t[0]===T}">${t[1]}<small>${t[2]}</small></button>`).join('')}</div>
-   <form class="cform" id="cf"><label class="big" for="cq">${bi(HINT[T])}</label>
-    <div class="cline"><input id="cq" type="search" autocomplete="off" enterkeyhint="search" value="${esc(CO.q).replace(/"/g,'&quot;')}" placeholder="${T==='comp'?'وەرگێڕ، تەرجەمە':'وشەیەک بنووسە · Type a word'}"><button id="cgo">بگەڕێ · Search</button></div>
+   <form class="cform" id="cf">${T==='key'?`<div class="big">${bi(HINT[T])}</div><div class="cex cpre">${PRESET.map((p,i)=>`<button type="button" data-p="${i}" aria-pressed="${JSON.stringify(cPick(CO))===JSON.stringify({...ALL,...p[1]})}">${p[0]}</button>`).join('')}</div>`:`<label class="big" for="cq">${bi(HINT[T])}</label>
+    <div class="cline"><span class="cbox"><input id="cq" type="search" autocomplete="off" enterkeyhint="search" value="${esc(CO.q).replace(/"/g,'&quot;')}" placeholder="${T==='comp'?'وەرگێڕ، تەرجەمە':'وشەیەک بنووسە · Type a word'}"><button type="button" id="cx" aria-label="سڕینەوە · Clear" title="سڕینەوە · Clear">✕</button></span><button id="cgo">بگەڕێ · Search</button></div>`}
     <div class="copts">
-     ${sel('mode','',[['start','وشەکە بەمە دەست پێ بکات · Starts with'],['whole','تەنیا ئەم وشەیە · Whole word'],['any','لە هەر شوێنێکی وشەکەدا · Anywhere in the word']])}
+     ${T==='key'?'':sel('mode','',[['start','وشەکە بەمە دەست پێ بکات · Starts with'],['whole','تەنیا ئەم وشەیە · Whole word'],['any','لە هەر شوێنێکی وشەکەدا · Anywhere in the word']])}
      ${uses('kwic')?sel('sort','',[['year','ڕیزکردن بە ساڵ · Sort by year'],['before','بە وشەی پێشتر · By word before'],['after','بە وشەی دواتر · By word after'],['random','هەڕەمەکی · Random order']])+sel('w','وشە لە هەر لایەک · Words each side',nums([5,10,20])):''}
      ${uses('coll')?sel('span','دووری · Distance',nums([1,2,3,4,5,10]))+sel('stat','ڕیزکردن · Rank by',[['ll','Log-likelihood'],['dice','logDice'],['mi','MI'],['f','جار · Hits']]):''}
      ${uses('ngram')?sel('n','درێژی · Length',nums([2,3,4,5])):''}
-     ${uses('coll list ngram key')?sel('min','کەمترین جار · At least',nums([1,2,3,5,10,20])):''}
-     ${uses('coll')?`<label><input type="checkbox" id="chi"${CO.hide?' checked':''}> ١٠٠ وشە باوەکە بشارەوە · Hide the 100 commonest words</label>`:''}
-     <label><input type="checkbox" id="clo"${CO.loose?' checked':''}> جیاوازیی ڕێنووس پشتگوێ بخە · Ignore spelling differences (ڕ/ر، ێ/ی، ۆ/و)</label>
+     ${uses('coll list ngram')?sel('min','کەمترین جار · At least',nums([1,2,3,5,10,20])):''}
+     ${uses('key')?sel('kmin','کەمترین جار · At least, hits',nums([3,5,10,20,50]))+sel('ktx','کەمترین دەق · At least, texts',nums([1,2,3,5,10,20])):''}
+     ${uses('coll key')?`<label><input type="checkbox" id="chi"${CO.hide?' checked':''}> ١٠٠ وشە باوەکە بشارەوە · Hide the 100 commonest words</label>`:''}
+     ${T==='key'?'':`<label><input type="checkbox" id="clo"${CO.loose?' checked':''}> جیاوازیی ڕێنووس پشتگوێ بخە · Ignore spelling differences (ڕ/ر، ێ/ی، ۆ/و)</label>`}
      <button type="button" class="ghost" id="ccsv">داگرتنی CSV · Download</button></div>
-    <details class="cpart" id="cpart"${cWhole()&&T!=='key'?'':' open'}><summary>بەشێک لە کۆرپوسەکە هەڵبژێرە · Choose part of the corpus</summary><div class="copts">
+    <details class="cpart" id="cpart"${cWhole()||T==='key'?'':' open'}><summary>بەشێک لە کۆرپوسەکە هەڵبژێرە · Choose part of the corpus</summary><div class="copts">
      ${sel('y1','لە · From',Y)}${sel('y2','تا · To',Y)}
      ${sel('set','',[['all','هەموو دەقەکان · All texts'],['tr','تەنیا وەرگێڕان · Translations only'],['or','بێ وەرگێڕان · Without translations']])}
      ${sel('form','جۆر · Genre',[['','هەموو · All']].concat(vals('form')))}${sel('subj','بابەت · Subject',[['','هەموو · All']].concat(vals('subj')))}${sel('au','نووسەر · Author',[['','هەموو · All']].concat(paintConc.au))}
-     ${cWhole()?'':'<button type="button" class="ghost" id="call">هەموو کۆرپوسەکە · Whole corpus</button>'}</div></details>
-    <div class="cex"><span>نموونە · Try:</span>${(T==='comp'?['وەرگێڕ، تەرجەمە','ئازادی، نیشتمان']:['زمان','وەرگێڕ','تەرجەمە','نیشتمان','*نامە','زمانی کوردی']).map(w=>`<button type="button" data-w="${w}">${w}</button>`).join('')}<span>* = هەر چەند پیتێک · any letters &nbsp; ? = یەک پیت · one letter</span></div></form><div id="cres"></div>`;
-  const again=()=>{CO.q=$('cq').value.trim();paintConc();};
-  $('cf').onsubmit=e=>{e.preventDefault();$('cq').blur();cRun();if(innerWidth<=700)$('cres').scrollIntoView({block:'start'});};
-  document.querySelectorAll('.ctools button').forEach(b=>b.onclick=()=>{CO.tool=b.dataset.t;again();const x=document.querySelector('.ctools [aria-pressed=true]');if(x)x.focus({preventScroll:true});});
-  document.querySelectorAll('[data-c]').forEach(s=>s.onchange=()=>{const k=s.dataset.c;CO[k]=/^(w|span|min|n)$/.test(k)?+s.value:s.value;
+     ${cWhole()||T==='key'?'':'<button type="button" class="ghost" id="call">هەموو کۆرپوسەکە · Whole corpus</button>'}</div></details>
+    ${T==='key'?'':`<div class="cex"><span>نموونە · Try:</span>${(T==='comp'?['وەرگێڕ، تەرجەمە','ئازادی، نیشتمان']:['زمان','وەرگێڕ','تەرجەمە','نیشتمان','*نامە','زمانی کوردی']).map(w=>`<button type="button" data-w="${w}">${w}</button>`).join('')}<span>* = هەر چەند پیتێک · any letters &nbsp; ? = یەک پیت · one letter</span></div>`}</form><div id="cres"></div>`;
+  const again=()=>{if($('cq'))CO.q=$('cq').value.trim();paintConc();};
+  if($('cx')){cX(); $('cq').addEventListener('input',cX); $('cx').onclick=()=>{cRun('');$('cq').focus();};}
+  $('cf').onsubmit=e=>{e.preventDefault();if($('cq'))$('cq').blur();cRun();if(innerWidth<=700)$('cres').scrollIntoView({block:'start'});};
+  document.querySelectorAll('.ctools button').forEach(b=>b.onclick=()=>{if($('cq'))CO.q=$('cq').value.trim();cTool(b.dataset.t);paintConc();const x=document.querySelector('.ctools [aria-pressed=true]');if(x)x.focus({preventScroll:true});});
+  document.querySelectorAll('[data-c]').forEach(s=>s.onchange=()=>{const k=s.dataset.c;CO[k]=/^(w|span|min|n|kmin|ktx)$/.test(k)?+s.value:s.value;
     if(CO.y1>CO.y2){if(k==='y1')CO.y2=CO.y1;else CO.y1=CO.y2;} const op=$('cpart').open; again(); $('cpart').open=op; const z=document.querySelector('[data-c="'+k+'"]'); if(z)z.focus({preventScroll:true});});
-  $('clo').onchange=e=>{CO.loose=e.target.checked;cRun();}; if($('chi')) $('chi').onchange=e=>{CO.hide=e.target.checked;cRun();};
-  if($('call')) $('call').onclick=()=>{Object.assign(CO,{y1:'1939',y2:'1949',set:'all',form:'',subj:'',au:''});again();};
+  document.querySelectorAll('.cpre [data-p]').forEach(b=>b.onclick=()=>{const op=$('cpart').open;Object.assign(CO,ALL,PRESET[+b.dataset.p][1]);paintConc();$('cpart').open=op;});
+  if($('clo')) $('clo').onchange=e=>{CO.loose=e.target.checked;cRun();}; if($('chi')) $('chi').onchange=e=>{CO.hide=e.target.checked;cRun();};
+  if($('call')) $('call').onclick=()=>{Object.assign(CO,ALL);again();};
   $('ccsv').onclick=cCsv;
   document.querySelectorAll('.cex [data-w]').forEach(b=>b.onclick=()=>{cRun(b.dataset.w);if(innerWidth<=700)$('cres').scrollIntoView({block:'start'});});
   $('cres').onclick=e=>{const b=e.target.closest('.kr'),k=e.target.closest('[data-k]'); if(b) cOpen(+b.dataset.h);
-    else if(k){CO.tool='kwic';CO.mode='whole';CO.q=k.dataset.k;paintConc();scrollTo(0,$('list').getBoundingClientRect().top+scrollY-10);}};
+    else if(k){if(CO.tool==='key') cOther=cPick(CO); CO.tool='kwic';CO.mode='whole';CO.q=k.dataset.k;paintConc();scrollTo(0,$('list').getBoundingClientRect().top+scrollY-10);}};
   if(CO.q||/^(list|ngram|key)$/.test(T)) cRun(CO.q); else cHash();
 }

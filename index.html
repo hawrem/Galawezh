@@ -190,7 +190,10 @@ details.vol.pend{border-left-color:var(--muted)}
 .cform{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:16px;margin-bottom:12px}
 .cform label.big{display:block;font-weight:600;margin-bottom:8px}
 .cline{display:flex;gap:8px}
-#cq{flex:1;min-width:0;padding:12px 14px;font:inherit;font-size:1.15rem;border:1px solid var(--line);border-radius:9px;background:var(--bg)}
+.cbox{flex:1;min-width:0;position:relative;display:flex}#cq::-webkit-search-cancel-button{display:none}
+#cx{position:absolute;inset-inline-end:6px;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;border-radius:8px;background:none;color:var(--muted);font-size:1.1rem;cursor:pointer}#cx:hover{background:var(--soft);color:var(--accent)}#cx[hidden]{display:none}
+.cpre [aria-pressed=true]{background:var(--accent)!important;color:#fff}.cform .big{font-weight:600}.ch{font-size:1.05rem;margin:18px 0 8px}
+#cq{padding-inline-end:52px!important;flex:1;min-width:0;padding:12px 14px;font:inherit;font-size:1.15rem;border:1px solid var(--line);border-radius:9px;background:var(--bg)}
 #cq:focus{outline:2px solid var(--accent);outline-offset:1px}
 #cgo{background:var(--accent);color:#fff;border:0;border-radius:9px;padding:0 20px;font:inherit;font-weight:600;cursor:pointer}
 .copts{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px;align-items:center;font-size:.88rem}
@@ -294,7 +297,7 @@ circle.s0{fill:#8c2f23}circle.s1{fill:#1f5f8b}circle.s2{fill:#8a6d1b}circle.s3{f
     <button class="tab" data-m="bio">نووسەران · Authors <span class="b" id="cBio"></span></button>
     <button class="tab" data-m="topic">بابەتەکان · Topics</button>
     <button class="tab" data-m="trn">وەرگێڕان · Translators <span class="b" id="cTrn"></span></button>
-    <button class="tab" data-m="conc">کۆنکۆردانس · Concordance</button>
+    <button class="tab" data-m="conc">ئامرازەکانی کۆرپوس · Corpus Tools</button>
   </div>
   <div class="stats" id="stats" hidden></div>
   <div class="bar">
@@ -312,7 +315,7 @@ circle.s0{fill:#8c2f23}circle.s1{fill:#1f5f8b}circle.s2{fill:#8a6d1b}circle.s3{f
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-27c.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-27d.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -331,7 +334,7 @@ circle.s0{fill:#8c2f23}circle.s1{fill:#1f5f8b}circle.s2{fill:#8a6d1b}circle.s3{f
   Biographies are quoted from Gelawêj vol. 11 (Zheen Centre, 2016) with the page given.</p>
 </footer>
 
-<script src="concordance.js?v=20261227b"></script>
+<script src="concordance.js?v=20261227c"></script>
 <script>
 let D={articles:[],issues:[],bios:[]}, MODE='browse', Q='';
 let HASHLOCK=false, OPENID=null;
@@ -816,7 +819,7 @@ function closeRd(){OPENID=null;$('ov').classList.remove('on');document.body.styl
 function routeHash(){
   const m=/^#a\/(\d+)$/.exec(location.hash||'');
   const c=/^#c\/([^\/]*)(?:\/(\w+))?$/.exec(location.hash||'');
-  if(c&&D.articles.length){ closeRd(); try{CO.q=decodeURIComponent(c[1]).slice(0,80); CO.tool=(TOOLS.find(x=>x[0]===c[2])||TOOLS[0])[0];}catch(e){return;} CHITS=[];
+  if(c&&D.articles.length){ closeRd(); try{CO.q=decodeURIComponent(c[1]).slice(0,80); cTool((TOOLS.find(x=>x[0]===c[2])||TOOLS[0])[0]);}catch(e){return;} CHITS=[];
     MODE='conc'; document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x.dataset.m==='conc')); run(); return; }
   if(!m||!D.articles.length)return;
   if(OPENID===+m[1]&&$('ov').classList.contains('on')) return;

@@ -115,7 +115,7 @@ CC BY 4.0. See `LICENSE`.
 
 ## Corpus tools
 
-The Concordance tab (`concordance.js`) runs entirely in the reader's browser on `corpus.json`: a concordance
+The Corpus Tools tab (`concordance.js`) runs entirely in the reader's browser on `corpus.json`: a concordance
 for any word or phrase, distribution, collocates, comparison over time, word list, n-grams and keywords, each
 limited to any part of the corpus and downloadable as CSV. Search follows `orthography_map.json`: letter-encoding
 variants are equal, spelling variants are not, unless the reader asks. There is no lemma or part-of-speech
