@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>کۆرپوسی گۆڤاری گەلاوێژ | Gelawêj Corpus</title>
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Gelawêj">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
 <style>
 :root{--bg:#faf8f4;--panel:#fff;--ink:#1d1a16;--muted:#6b6459;--line:#e3ddd2;
   --accent:#8c2f23;--soft:#f3e7e4;--chip:#efeae1;--gold:#8a6d3b}
@@ -179,6 +187,50 @@ details.vol.pend{border-left-color:var(--muted)}
 .srcs{margin-top:16px;padding-top:12px;border-top:1px solid #d9cfae;font-size:.85rem;color:#5a4a22}
 .srcs ul{margin:6px 0 0;padding-inline-start:20px}
 .srcs li{margin:3px 0}
+.cform{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:16px;margin-bottom:12px}
+.cform label.big{display:block;font-weight:600;margin-bottom:8px}
+.cline{display:flex;gap:8px}
+#cq{flex:1;min-width:0;padding:12px 14px;font:inherit;font-size:1.15rem;border:1px solid var(--line);border-radius:9px;background:var(--bg)}
+#cq:focus{outline:2px solid var(--accent);outline-offset:1px}
+#cgo{background:var(--accent);color:#fff;border:0;border-radius:9px;padding:0 20px;font:inherit;font-weight:600;cursor:pointer}
+.copts{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px;align-items:center;font-size:.88rem}
+.copts select{font:inherit;font-size:.88rem;padding:6px 8px;border:1px solid var(--line);border-radius:7px;background:var(--panel);color:var(--ink);max-width:100%}
+.copts label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.cex{margin-top:12px;font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cex button{background:var(--chip);border:0;border-radius:20px;padding:4px 12px;font:inherit;font-size:.92rem;cursor:pointer;color:var(--ink)}
+.cex button:hover{background:var(--soft)}
+.cyr{display:grid;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:14px 16px 10px;margin-bottom:12px;direction:ltr}
+.cyr div{text-align:center;font-size:.76rem;color:var(--muted);display:flex;flex-direction:column;justify-content:flex-end}
+.cyr i{display:block;background:var(--accent);border-radius:3px 3px 0 0;margin:2px auto 0;width:70%;min-height:1px}
+.cyr b{color:var(--ink);font-size:.84rem}
+.kw{background:var(--panel);border:1px solid var(--line);border-radius:11px;overflow:hidden}
+.kr{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) 170px;gap:8px;align-items:baseline;width:100%;padding:7px 14px;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;color:inherit;text-align:start;cursor:pointer}
+.kr:hover,.kr:focus-visible{background:var(--soft)}
+.kr .b,.kr .a{white-space:nowrap;overflow:hidden}
+.kr .b{display:flex;justify-content:flex-end}.kr .b span{flex:none}
+.kr .k{color:var(--accent);font-weight:700;white-space:nowrap}
+.kr .m{font-size:.76rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kr .m b{color:var(--ink)}
+.cmore{display:block;margin:14px auto;padding:9px 22px}
+.ctools{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.ctools button{font:inherit;font-size:.95rem;line-height:1.3;padding:7px 13px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);cursor:pointer}
+.ctools small{display:block;font-size:.72rem;color:var(--muted)}
+.ctools [aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}.ctools [aria-pressed=true] small{color:#fff}
+.cpart{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}.cpart summary{cursor:pointer;color:var(--accent);font-size:.9rem;font-weight:600}
+.chint{color:var(--muted);font-size:.82rem;margin:0 0 12px}
+.ctab{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:12px 16px;margin-bottom:12px;min-width:0}.ctab h3{font-size:.95rem;margin:0 0 8px}
+.cscr{overflow-x:auto}.ctab table{width:100%;border-collapse:collapse;font-size:.92rem}.ctab th{font-size:.76rem;color:var(--muted);font-weight:600;text-align:start;padding:4px 8px;border-bottom:1px solid var(--line)}
+.ctab td{padding:4px 8px;border-bottom:1px solid var(--line)}.ctab .n{text-align:left;font-variant-numeric:tabular-nums;background:none;border-radius:0;color:inherit;font-weight:inherit}
+.ctab th.n{color:var(--muted)}.ctab td button{background:none;border:0;font:inherit;font-weight:600;color:var(--accent);cursor:pointer;padding:0;text-align:start}.ctab td button:hover{text-decoration:underline}
+.cg2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 12px;align-items:start}
+.cbar{width:100%;height:40px;background:var(--chip);border-radius:4px;display:block;transform:scaleX(-1)}.cbar path{stroke:var(--accent);stroke-width:1;vector-effect:non-scaling-stroke;opacity:.6}
+.cleg{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:8px;font-weight:600}.cleg span{display:flex;gap:7px;align-items:center}
+.cline5{width:100%;display:block;direction:ltr}.cline5 text{font:12px sans-serif;fill:var(--muted)}.cline5 .g{stroke:var(--line)}
+polyline.s0,line.s0{stroke:#8c2f23}polyline.s1,line.s1{stroke:#1f5f8b}polyline.s2,line.s2{stroke:#8a6d1b}polyline.s3,line.s3{stroke:#5b3a8c}polyline.s4,line.s4{stroke:#2f6b52}polyline{fill:none}polyline,.cleg line{stroke-width:2.5}
+circle.s0{fill:#8c2f23}circle.s1{fill:#1f5f8b}circle.s2{fill:#8a6d1b}circle.s3{fill:#5b3a8c}circle.s4{fill:#2f6b52}
+#rd mark.here{background:var(--accent);color:#fff}
+@media(max-width:700px){.kr{display:block;padding:10px 14px}.kr .b,.kr .a,.kr .k{display:inline;white-space:normal}.kr .m{display:block;margin-top:3px}
+ .cyr{gap:2px;padding:12px 8px 8px}.cyr div{font-size:.64rem}.cyr b{font-size:.7rem}}
 </style>
 </head>
 <body>
@@ -260,7 +312,7 @@ details.vol.pend{border-left-color:var(--muted)}
 </div></div>
 
 <footer>
-  <p><b>build 2026-12-25gq.</b> Articles marked ✓ have been checked against outside
+  <p><b>build 2026-12-27c.</b> Articles marked ✓ have been checked against outside
   sources; open one to see what was verified and what did not hold up. Each article here was read in full and tagged by hand:
   genre, subject, language variety, and translation status. Tags are the compiler's,
   not the 1944 editors'.</p>
@@ -279,9 +331,10 @@ details.vol.pend{border-left-color:var(--muted)}
   Biographies are quoted from Gelawêj vol. 11 (Zheen Centre, 2016) with the page given.</p>
 </footer>
 
+<script src="concordance.js?v=20261227b"></script>
 <script>
 let D={articles:[],issues:[],bios:[]}, MODE='browse', Q='';
-let HASHLOCK=false;
+let HASHLOCK=false, OPENID=null;
 const $=i=>document.getElementById(i);
 const DROP=/[\u064B-\u0652\u0640\u200c\u200d]/g;
 function norm(s){return (s||'').replace(DROP,'')
@@ -372,6 +425,8 @@ function run(){
   $('cBio').textContent=Q?'('+bios.length+')':'';
   stats(arts,bios);
   $('expand').style.display=MODE==='browse'?'':'none';
+  $('intro').style.display=$('clear').style.display=document.querySelector('.searchbar').style.display=MODE==='conc'?'none':'';
+  if(MODE==='conc') $('stats').hidden=true;
   if(MODE==='browse') return browse(arts);
   if(MODE==='topic')  return paintTopics();
   if(MODE==='trn')    return paintTrn();
@@ -678,22 +733,6 @@ function paintTrn(){
   $('n').textContent=AD(shown); $('nlab').textContent='وەرگێڕ';
 }
 
-function paintConc(){
-  $('n').textContent=AD(1116); $('nlab').textContent='ئەنجامی کۆنکۆردانس';
-  $('list').innerHTML=`<div class="ixbox" style="line-height:1.85">
-    <b>کۆنکۆردانسی زاراوەکانی وەرگێڕان — بە زووی لێرە دەبێت.</b><br><br>
-    کۆنکۆردانسێکی KWIC بۆ زاراوەکانی وەرگێڕان لە هەموو ${AD(2766)} تۆمارەکەدا ئامادە کراوە:
-    ${AD(1116)} ئەنجام، لەگەڵ ${AD(10)} وشە لە هەر دوو لای هەر ئەنجامێک، ساڵ و ژمارە و
-    لاپەڕە و نووسەر، و تێبینی بۆ هەر حاڵەتێکی دوودڵ.<br><br>
-    زاراوەکان: وەرگێڕ، تەرجەمە، «لە …ەوە وەرگیراوە»، «کراوە بە کوردی»، دەستکاری، نەقڵ،
-    «لە ئەدەبیاتی …ەوە»، ئیقتیباس، هەڵگێڕانەوە، «لە زمانی …ەوە»، «هێنانە سەر شێوەی»،
-    و شێوازەکانی زمانی سەرچاوە.<br><br>
-    تا ئەو کاتە، فایلەکان لە کۆگای پڕۆژەکەدان:
-    <code>concordance.csv</code>، <code>concordance_counts.csv</code> و
-    <code>concordance_excluded.csv</code> لە
-    <a href="https://github.com/hawrem/Galawezh">github.com/hawrem/Galawezh</a>.
-  </div>`;
-}
 function paintTopics(){
   const L=$('list');
   const nq=norm(Q);
@@ -749,7 +788,7 @@ function t11Block(a){
   if(a.t11.replace(/\s+/g,'')===a.title.replace(/\s+/g,'')) return '';
   return '<div class="t11"><b>ناونیشان لە پێڕستی بەرگی ١١دا:</b> '+esc(a.t11)+'</div>';
 }
-function openRd(id){const a=D.articles.find(x=>x.id===id);if(!a)return;
+function openRd(id){const a=D.articles.find(x=>x.id===id);if(!a)return; OPENID=+id;
   $('rdT').textContent=a.title;
   $('rdA').textContent=a.author||'';
   const chips=(a.form||[]).map(f=>tagChip('form',f)).join('')
@@ -770,16 +809,20 @@ function openRd(id){const a=D.articles.find(x=>x.id===id);if(!a)return;
     : hl(a.text));
   $('ov').classList.add('on');document.body.style.overflow='hidden';
   HASHLOCK=true; try{location.hash='a/'+id;}catch(e){} HASHLOCK=false;}
-function closeRd(){$('ov').classList.remove('on');document.body.style.overflow='';
+function closeRd(){OPENID=null;$('ov').classList.remove('on');document.body.style.overflow='';
   if(/^#a\//.test(location.hash)){HASHLOCK=true;
     try{history.replaceState(null,'',location.pathname+location.search);}catch(e){location.hash='';}
-    HASHLOCK=false;}}
+    HASHLOCK=false; if(MODE==='conc') cHash();}}
 function routeHash(){
   const m=/^#a\/(\d+)$/.exec(location.hash||'');
+  const c=/^#c\/([^\/]*)(?:\/(\w+))?$/.exec(location.hash||'');
+  if(c&&D.articles.length){ closeRd(); try{CO.q=decodeURIComponent(c[1]).slice(0,80); CO.tool=(TOOLS.find(x=>x[0]===c[2])||TOOLS[0])[0];}catch(e){return;} CHITS=[];
+    MODE='conc'; document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x.dataset.m==='conc')); run(); return; }
   if(!m||!D.articles.length)return;
-  openRd(parseInt(m[1],10));}
+  if(OPENID===+m[1]&&$('ov').classList.contains('on')) return;
+  const aid=D.articles.find(x=>+x.id===+m[1]); if(aid) openRd(aid.id);}
 window.addEventListener('hashchange',()=>{if(HASHLOCK)return;
-  if(/^#a\/\d+$/.test(location.hash||''))routeHash(); else closeRd();});
+  if(/^#(a\/\d+$|c\/.)/.test(location.hash||''))routeHash(); else closeRd();});
 $('ov').onclick=e=>{if(e.target.id==='ov')closeRd();};
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeRd();});
 </script>
