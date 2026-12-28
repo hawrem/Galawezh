@@ -1,4 +1,4 @@
-# Gelawêj Corpus — کۆرپوسی گۆڤاری گەلاوێژ
+# Gelawêj Corpus — کۆرپەسی گۆڤاری گەلاوێژ
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25643282.svg)](https://doi.org/10.5281/zenodo.25643282)
 

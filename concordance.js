@@ -16,7 +16,7 @@ const HINT={
  comp:'چەند وشەیەک بە کۆما جیا بکەوە · Up to five words, separated by commas, compared year by year.',
  list:'هەموو وشەکان بەپێی ژمارە؛ دەتوانیت سەرەتای وشەیەک بنووسیت · Every word form by frequency. Type a beginning to narrow it, or leave it empty.',
  ngram:'ئەو وشانەی زۆرجار پێکەوە دێن · Word sequences that repeat. Type a word to see only sequences with it, or leave it empty.',
- key:'بەشێک هەڵبژێرە؛ ئەو وشانە دەبینیت کە لەوێ زیاتر یان کەمتر لە باقی کۆرپوسەکە بەکار هاتوون · Choose a part of the corpus to see which words it uses more, or less, than the rest.'};
+ key:'بەشێک هەڵبژێرە؛ ئەو وشانە دەبینیت کە لەوێ زیاتر یان کەمتر لە باقی کۆرپەسەکە بەکار هاتوون · Choose a part of the corpus to see which words it uses more, or less, than the rest.'};
 const en=x=>'<bdi dir="ltr">'+x+'</bdi>', bi=s=>{const i=s.indexOf(' · ');return i<0?s:s.slice(0,i+3)+en(s.slice(i+3));};
 const cn=x=>Number(x).toLocaleString('en');
 const cIsTr=a=>String(a.tr||'').indexOf('بەڵێ')===0;
@@ -161,7 +161,7 @@ function cColl(P){
     rows.push([CX.vocab[w],o,f,T.get(w).size,cLL(o,f-o,W,P.N-W),Math.log2(o/e),14+Math.log2(2*o/(CHITS.length+f))]);});
   const k={ll:4,mi:5,dice:6,f:1}[CO.stat]; rows.sort((a,b)=>b[k]-a[k]);
   $('cres').innerHTML=cHead(P)+(rows.length?cTable('',[[WD,'w'],['لە نزیک · Near it','n'],['لە هەموو بەشەکە · In all','n'],[TX,'n'],['Log-likelihood','n'],['MI','n'],['logDice','n']],rows):'<div class="empty">هیچ هاوڕێوشەیەک نەدۆزرایەوە · No collocates at this minimum.</div>')+
-   '<p class="chint">Log-likelihood: چەندە دڵنیاین کە ڕێکەوت نییە · <bdi dir="ltr">how sure we can be it is not chance (above 3.84 = p &lt; 0.05 for one test).</bdi> MI: چەندە بەهێزە، بەڵام وشەی دەگمەن بەرز دەکاتەوە · <bdi dir="ltr">how strong the link is, but it favours rare words.</bdi> logDice: بەهێزی، بێ ئەوەی بە قەبارەی کۆرپوس بگۆڕێت · <bdi dir="ltr">strength that does not depend on corpus size (maximum 14).</bdi></p>';
+   '<p class="chint">Log-likelihood: چەندە دڵنیاین کە ڕێکەوت نییە · <bdi dir="ltr">how sure we can be it is not chance (above 3.84 = p &lt; 0.05 for one test).</bdi> MI: چەندە بەهێزە، بەڵام وشەی دەگمەن بەرز دەکاتەوە · <bdi dir="ltr">how strong the link is, but it favours rare words.</bdi> logDice: بەهێزی، بێ ئەوەی بە قەبارەی کۆرپەس بگۆڕێت · <bdi dir="ltr">strength that does not depend on corpus size (maximum 14).</bdi></p>';
   CTAB=['collocates',[['word','near','total','texts','log_likelihood','MI','logDice']].concat(rows.map(r=>r.map(v=>typeof v==='number'&&!Number.isInteger(v)?v.toFixed(3):v)))];
 }
 function cComp(P){
@@ -265,11 +265,11 @@ function paintConc(){
      ${uses('coll key')?`<label><input type="checkbox" id="chi"${CO.hide?' checked':''}> ١٠٠ وشە باوەکە بشارەوە · Hide the 100 commonest words</label>`:''}
      ${T==='key'?'':`<label><input type="checkbox" id="clo"${CO.loose?' checked':''}> جیاوازیی ڕێنووس پشتگوێ بخە · Ignore spelling differences (ڕ/ر، ێ/ی، ۆ/و)</label>`}
      <button type="button" class="ghost" id="ccsv">داگرتنی CSV · Download</button></div>
-    <details class="cpart" id="cpart"${cWhole()||T==='key'?'':' open'}><summary>بەشێک لە کۆرپوسەکە هەڵبژێرە · Choose part of the corpus</summary><div class="copts">
+    <details class="cpart" id="cpart"${cWhole()||T==='key'?'':' open'}><summary>بەشێک لە کۆرپەسەکە هەڵبژێرە · Choose part of the corpus</summary><div class="copts">
      ${sel('y1','لە · From',Y)}${sel('y2','تا · To',Y)}
      ${sel('set','',[['all','هەموو دەقەکان · All texts'],['tr','تەنیا وەرگێڕان · Translations only'],['or','بێ وەرگێڕان · Without translations']])}
      ${sel('form','جۆر · Genre',[['','هەموو · All']].concat(vals('form')))}${sel('subj','بابەت · Subject',[['','هەموو · All']].concat(vals('subj')))}${sel('au','نووسەر · Author',[['','هەموو · All']].concat(paintConc.au))}
-     ${cWhole()||T==='key'?'':'<button type="button" class="ghost" id="call">هەموو کۆرپوسەکە · Whole corpus</button>'}</div></details>
+     ${cWhole()||T==='key'?'':'<button type="button" class="ghost" id="call">هەموو کۆرپەسەکە · Whole corpus</button>'}</div></details>
     ${T==='key'?'':`<div class="cex"><span>نموونە · Try:</span>${(T==='comp'?['وەرگێڕ، تەرجەمە','ئازادی، نیشتمان']:['زمان','وەرگێڕ','تەرجەمە','نیشتمان','*نامە','زمانی کوردی']).map(w=>`<button type="button" data-w="${w}">${w}</button>`).join('')}<span>* = هەر چەند پیتێک · any letters &nbsp; ? = یەک پیت · one letter</span></div>`}</form><div id="cres"></div>`;
   const again=()=>{if($('cq'))CO.q=$('cq').value.trim();paintConc();};
   if($('cx')){cX(); $('cq').addEventListener('input',cX); $('cx').onclick=()=>{cRun('');$('cq').focus();};}
